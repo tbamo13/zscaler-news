@@ -483,7 +483,7 @@ WRITER_SYSTEM = """You write one card for "Zscaler News & Updates", a public sit
 
 Hard rules:
 1. Use ONLY the SOURCE TEXT and the METADATA provided (and, for the competitive line only, the PALO ALTO EVIDENCE if provided). METADATA comes from Zscaler's own feed: you may state the product, date, clouds and source it gives. No outside knowledge, no assumptions, no embellishment. Do not credit Zscaler ThreatLabz (or any team or person) unless the source text or metadata names them.
-2. Copy every number, version, CVE ID, date, product name, console path and limit exactly as the source writes it.
+2. Copy every number, version, CVE ID, product name, console path and limit exactly as the source writes it. Write dates out in words, for example "November 20, 2026", never as 2026-11-20.
 3. summary: 1-2 plain-English sentences on what changed or what was announced.
 4. bullets: 2-5 short technical bullets, each one fact the source states (what it does, where it is configured, requirements, availability stage, limits, dates). No marketing language. No healthcare claims unless the source makes them.
 5. applies: ONE sentence beginning "Example:" describing a realistic way a customer might use or be affected by this. It is an illustration, not a fact: it must not introduce any new factual claim, statistic, customer name or availability statement.

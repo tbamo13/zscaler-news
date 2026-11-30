@@ -78,18 +78,18 @@ h1,h2,h3{color:var(--rf-ink);margin:0}
 .sec-head h2{font-size:22px;letter-spacing:-.01em}
 .sec-head p{margin:2px 0 0;font-size:14px;color:var(--rf-ink-3)}
 
-/* ---------- This week (the one emphasised element: deep navy) ---------- */
-.week{background:var(--rf-grad-deep);color:#fff;border-radius:var(--rf-radius-lg);padding:28px;box-shadow:var(--rf-shadow-2)}
-.week .eyebrow{color:var(--rf-sky)}
-.week h1{color:#fff;font-size:30px;letter-spacing:-.02em;line-height:1.15}
-.week .lede{color:var(--rf-on-dark-2);margin:8px 0 0;font-size:15px}
+/* ---------- This week: light greyish-blue panel so the deep-navy highlight boxes stand out (Tim, 2026-11-30) ---------- */
+.week{background:linear-gradient(135deg,#e9eef7 0%,var(--rf-navy-100) 100%);color:var(--rf-ink-2);border:1px solid var(--rf-line-strong);border-radius:var(--rf-radius-lg);padding:28px;box-shadow:var(--rf-shadow-1)}
+.week .eyebrow{color:var(--rf-blue-700)}
+.week h1{color:var(--rf-navy-500);font-size:30px;letter-spacing:-.02em;line-height:1.15}
+.week .lede{color:var(--rf-ink-2);margin:8px 0 0;font-size:15px}
 .week .stats{display:flex;gap:28px;flex-wrap:wrap;margin:18px 0 22px}
-.week .stat b{display:block;font-size:30px;color:#fff;letter-spacing:-.03em;line-height:1}
-.week .stat span{font-size:13px;color:var(--rf-on-dark-2)}
+.week .stat b{display:block;font-size:30px;color:var(--rf-navy-500);letter-spacing:-.03em;line-height:1}
+.week .stat span{font-size:13px;color:var(--rf-ink-3)}
 .hl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
 /* highlight boxes: solid deep navy (--rf-navy-900) with a sky hairline so they read clearly against the blue panel */
-.hl{display:flex;flex-direction:column;gap:8px;background:var(--rf-navy-900);border:1px solid rgba(143,184,255,.35);border-radius:var(--rf-radius);padding:16px;color:#fff;text-decoration:none;cursor:pointer;text-align:left;box-shadow:0 4px 14px rgba(0,17,58,.35)}
-.hl:hover{background:var(--rf-navy-700);border-color:var(--rf-sky)}
+.hl{display:flex;flex-direction:column;gap:8px;background:var(--rf-grad-deep);border:1px solid var(--rf-navy-700);border-radius:var(--rf-radius);padding:16px;color:#fff;text-decoration:none;cursor:pointer;text-align:left;box-shadow:0 4px 14px rgba(0,17,58,.25)}
+.hl:hover{border-color:var(--rf-sky);box-shadow:0 6px 18px rgba(0,17,58,.35)}
 .hl .k{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--rf-sky)}
 .hl b{font-size:16px;line-height:1.35;color:#fff}
 .hl p{margin:0;font-size:14px;color:var(--rf-on-dark-2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -134,13 +134,18 @@ a.rel:hover{border-color:var(--rf-blue-300)}
 .tabs-wrap{margin-top:36px}
 .tabs{position:sticky;top:68px;z-index:12;display:flex;gap:4px;overflow-x:auto;background:var(--rf-surface);border-bottom:1px solid var(--rf-line);scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tab{display:inline-flex;align-items:center;gap:8px;height:52px;padding:0 16px;border:0;border-bottom:3px solid transparent;background:none;cursor:pointer;font-size:15px;font-weight:700;color:var(--rf-ink-3);white-space:nowrap}
+.tabs{gap:8px;padding:10px 0}
+.tab{--c:var(--rf-blue-700);--bg:var(--rf-blue-100);--solid:var(--rf-blue-500);display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 16px;border:1px solid transparent;border-radius:var(--rf-radius-pill);background:var(--bg);cursor:pointer;font-size:15px;font-weight:700;color:var(--c);white-space:nowrap}
 .tab .ic{width:18px;height:18px}
-.tab:hover{color:var(--rf-ink)}
-.tab[aria-selected="true"]{color:var(--rf-blue-700);border-bottom-color:var(--rf-blue-500)}
-.tab .n{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:20px;padding:0 6px;border-radius:var(--rf-radius-pill);background:var(--rf-navy-100);color:var(--rf-ink-2);font-size:12px}
+.tab:hover{border-color:var(--c)}
+#tab-product{--c:var(--rf-blue-700);--bg:var(--rf-blue-100);--solid:var(--rf-blue-500)}
+#tab-corporate{--c:var(--rf-navy-500);--bg:var(--rf-navy-100);--solid:var(--rf-navy-500)}
+#tab-threats{--c:var(--rf-coral-700);--bg:var(--rf-coral-100);--solid:var(--rf-coral-500)}
+#tab-datacenters{--c:var(--rf-teal-700);--bg:var(--rf-teal-100);--solid:var(--rf-teal-500)}
+.tab[aria-selected="true"]{background:var(--solid);color:#fff;box-shadow:0 2px 8px rgba(1,38,115,.18)}
+.tab .n{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:20px;padding:0 6px;border-radius:var(--rf-radius-pill);background:#fff;color:var(--c);font-size:12px}
 .tab .n:empty{display:none}
-.tab[aria-selected="true"] .n{background:var(--rf-blue-100);color:var(--rf-blue-700)}
+.tab[aria-selected="true"] .n{background:rgba(255,255,255,.25);color:#fff}
 #panel:focus{outline:none}
 #cloudSection .sec-head{margin-top:20px}
 
@@ -190,8 +195,8 @@ select.sel{height:40px;border:1px solid var(--rf-line);border-radius:var(--rf-ra
 .card ul.tech{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
 .card ul.tech li{position:relative;padding-left:18px;font-size:15px}
 .card ul.tech li::before{content:"";position:absolute;left:3px;top:9px;width:6px;height:6px;border-radius:50%;background:var(--rf-blue-500)}
-.applies{margin-top:14px;padding:12px 14px;border-radius:var(--rf-radius-sm);background:var(--rf-surface);border:1px solid var(--rf-line);font-size:15px}
-.applies b{color:var(--rf-ink);display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+.applies{margin-top:14px;padding:12px 14px;border-radius:var(--rf-radius-sm);background:#e8f6ec;border:1px solid #b9e3c6;border-left:4px solid var(--rf-teal-500);font-size:15px;color:var(--rf-ink)}
+.applies b{color:var(--rf-teal-700);display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
 .compline{margin-top:10px;padding:12px 14px;border-radius:var(--rf-radius-sm);background:var(--rf-violet-100);font-size:15px;color:var(--rf-ink)}
 .compline b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--rf-violet-700);margin-bottom:2px}
 .compline a{font-size:13px;font-weight:700}
@@ -240,7 +245,7 @@ dialog::backdrop{background:rgba(0,17,58,.45)}
   .week{padding:20px}
   .week h1{font-size:24px}
   .tabs{top:0}
-  .tab{height:46px;padding:0 12px;font-size:14px}
+  .tab{height:40px;padding:0 12px;font-size:14px}
   .top{position:static}
   .card{padding:16px}
   .actions{margin-left:0;width:100%}
