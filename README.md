@@ -47,6 +47,16 @@ On the **Run workflow** page (the site's Refresh now button):
 - **Effort comparison**: also writes the week's cards at medium effort and saves a side-by-side report in `runs/` (one-time cost check).
 - **Look back N days**: rebuild from further back than the last run.
 
+## Email digest
+
+After you merge a weekly pull request and the site publishes, `.github/workflows/digest.yml` emails the week's digest (highlights, competitive edge vs. Palo Alto, your clouds and New York data centers). It's built by `scripts/digest.py` from the approved `news.json` only, with no AI step. It sends only when the publish brought in a new weekly run, so design changes and re-publishes don't send anything. Run **Email digest** by hand to resend this week's.
+
+It sends from Gmail to the same address over `smtp.gmail.com:465` using two repository secrets (the address is kept out of this public repo):
+- `DIGEST_GMAIL_ADDRESS`: the Gmail address.
+- `DIGEST_GMAIL_APP_PASSWORD`: a Google app password (needs 2-Step Verification). Changing your Google password revokes it, so make a new one if that happens.
+
+Without the secrets, the workflow skips sending and leaves a warning.
+
 ## Good to know
 
 - **Held cards** (couldn't be confirmed) are listed in the pull request and saved in `runs/held.json`. They are never published automatically.

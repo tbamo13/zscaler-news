@@ -1,0 +1,34 @@
+name: Email digest
+
+# Sends the weekly digest email right after an approved weekly update is published.
+# It runs when "Publish site" finishes, and only sends if that publish brought in a new weekly run
+# (site design changes and re-publishes don't send anything). Run it by hand to send this week's digest again.
+on:
+  workflow_run:
+    workflows: ["Publish site"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: digest
+  cancel-in-progress: false
+
+jobs:
+  send:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout the published commit
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          fetch-depth: 2
+      - name: Build and send the digest
+        env:
+          DIGEST_GMAIL_ADDRESS: ${{ secrets.DIGEST_GMAIL_ADDRESS }}
+          DIGEST_GMAIL_APP_PASSWORD: ${{ secrets.DIGEST_GMAIL_APP_PASSWORD }}
+          ONLY_NEW: ${{ github.event_name == 'workflow_run' && '--only-if-new-run' || '' }}
+        run: python3 scripts/digest.py site/data/news.json --send $ONLY_NEW
