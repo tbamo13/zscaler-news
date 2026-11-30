@@ -1,0 +1,36 @@
+{
+ "items": [
+  {
+   "runId": "2026-11-30-1738",
+   "title": "Support for VPN (For Legacy Apps) Border Gateway Protocol Configuration",
+   "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=private.zscaler.com&deployment_date=2026-11-17&id=1541401",
+   "published": "2026-11-17",
+   "category": "release-notes",
+   "reason": "Summary not supported by the source: The source does not mention ZPA or 'VPN (For Legacy Apps)'. It only describes enhanced BGP routing options in general."
+  },
+  {
+   "runId": "2026-11-30-1738",
+   "title": "Additional Predefined Applications",
+   "url": "https://help.zscaler.com/zdx/release-upgrade-summary-2026?applicable_category=zdxcloud.net&deployment_date=2026-11-18&id=1547141",
+   "published": "2026-11-18",
+   "category": "release-notes",
+   "reason": "Summary not supported by the source: The source text gives no date; the claim that the update appears in a ZDX release summary dated 2026-11-18 is not in the source."
+  },
+  {
+   "runId": "2026-11-30-1738",
+   "title": "MTLS Inspection Policy Enhancement",
+   "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026?applicable_category=zscalertwo.net&deployment_date=2026-11-26&id=1541958",
+   "published": "2026-11-26",
+   "category": "release-notes",
+   "reason": "Summary not supported by the source: The source text never names the product 'ZIA'; that attribution goes beyond the source."
+  },
+  {
+   "runId": "2026-11-30-1738",
+   "title": "CVE-2026-114938: OpenJDK Base64 Decoder Vulnerable To Pre-Authentication RCE (Java4Shell)",
+   "url": "https://www.zscaler.com/blogs/security-research/cve-2026-114938-openjdk-base64-decoder-vulnerable-pre-authentication-rce",
+   "published": "2026-11-19",
+   "category": "threatlabz",
+   "reason": "Summary not supported by the source: The source never names 'ThreatLabz'. It is a Zscaler Blog security research post by Rubin Azad, so attributing it to Zscaler ThreatLabz goes beyond the source. The rest of the summary is supported."
+  }
+ ]
+}
