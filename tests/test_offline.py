@@ -41,7 +41,25 @@ IR_FEED = f"""<?xml version="1.0"?><rss version="2.0"><channel><title>IR</title>
 <link>https://ir.zscaler.com/news-releases/news-release-details/q1</link><description>Revenue grew 20% to $949.3 million.</description><pubDate>{D(6)}</pubDate></item>
 </channel></rss>"""
 
+TRUST_ADV = f"""<?xml version="1.0"?><rss version="2.0"><channel><title>Trust</title>
+<item><title>Zscaler Update on CVE-2026-114938 - Java4Shell Flaw in OpenJDK - zscaler.net, zscalertwo.net, zscalerthree.net, private.zscaler.com, zpatwo.net, zdxcloud.net</title>
+<link>https://trust.zscaler.com/zscaler.net/posts/32751</link><description>Zscaler has patched or is patching its systems against CVE-2026-114938, a Java4Shell flaw in OpenJDK, and has found no evidence of abuse in its cloud environments.</description><pubDate>{D(4)}</pubDate></item>
+<item><title>Maintenance only for other clouds - zscaler.net, zscloud.net</title>
+<link>https://trust.zscaler.com/zscaler.net/posts/1</link><description>Other clouds.</description><pubDate>{D(4)}</pubDate></item>
+</channel></rss>"""
+
+SITEMAP = f"""<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://www.zscaler.com/press/crowdstrike-acquire-zscaler</loc><lastmod>{DD(6)}T10:44:05+00:00</lastmod></url>
+<url><loc>https://www.zscaler.com/press/old-release-re-edited</loc><lastmod>{DD(5)}T09:19:41+00:00</lastmod></url>
+<url><loc>https://www.zscaler.com/press/featured</loc><lastmod>{DD(1)}T00:00:00+00:00</lastmod></url>
+</urlset>"""
+NEWDATE = (NOW - dt.timedelta(days=6)).strftime("%B %d, %Y").replace(" 0", " ")
+
 PAGES = {
+    "https://www.zscaler.com/press/crowdstrike-acquire-zscaler":
+        f"<html><body><main><h1>CrowdStrike to Acquire Zscaler, Bringing Network Security and Zero Trust to the Falcon Platform</h1><p>{NEWDATE}</p><p>CrowdStrike announced it will acquire Zscaler.</p></main></body></html>",
+    "https://www.zscaler.com/press/old-release-re-edited":
+        "<html><body><main><h1>Zscaler Extends Cloud DLP Service With Inline Exact Data Match</h1><p>October 22, 2018</p><p>Old news.</p></main></body></html>",
     "https://www.zscaler.com/blogs/security-research/ransomware-2026":
         "<html><body><article><h1>Ransomware</h1><p>Ransomware data theft increased more than 275% year over year, reaching 896.2 terabytes of exfiltrated data. Manager-level titles and above accounted for 62% of victims.</p></article></body></html>",
     "https://ir.zscaler.com/news-releases/news-release-details/q1":
@@ -69,9 +87,11 @@ def fake_get(url, timeout=0, **kw):
     if url == refresh.sources.IR_FEED:
         return Resp(IR_FEED, ctype="text/xml")
     if url == refresh.sources.TRUST_FEED:
-        return Resp("<rss><channel></channel></rss>", ctype="text/xml")
+        return Resp(TRUST_ADV, ctype="text/xml")
     if url == refresh.sources.TRUST_ALL_FEED:
         return Resp((FIX / "trust-feed.xml").read_bytes(), ctype="text/xml")
+    if url == refresh.sources.SITEMAP:
+        return Resp(SITEMAP, ctype="text/xml")
     if url in PAGES:
         return Resp(PAGES[url])
     return Resp("", 404)
@@ -97,7 +117,7 @@ class FakeMessages:
             for k in keys:
                 t = titles[k]
                 action = "digest" if "Filter SaaS" in t else "card"
-                dec.append({"key": k, "action": action, "section": ("DLP" if "Claude" in t else "ZIA") if ("Claude" in t or "Filter" in t) else "None", "category": "threatlabz" if "ThreatLabz" in t else ("corporate" if "Financial" in t else "release-notes"),
+                dec.append({"key": k, "action": action, "section": ("DLP" if "Claude" in t else "ZIA") if ("Claude" in t or "Filter" in t) else "None", "category": "threatlabz" if "ThreatLabz" in t else ("corporate" if ("Financial" in t or "CrowdStrike" in t) else ("advisories" if "Java4Shell" in t else "release-notes")),
                             "products": ["ZIA"] if "Claude" in t or "Filter" in t else [], "highlight": "Claude" in t,
                             "competitive_candidate": "ThreatLabz" in t, "reason": "test"})
             out = {"decisions": dec, "headline": "Test headline"}
@@ -105,6 +125,14 @@ class FakeMessages:
             if "Claude" in user:
                 out = {"summary": "ZIA now supports DLP and Malware Scanning policies for Claude.", "bullets": ["Onboard under Data Security > DSPM > SaaS Application Tenants.", "Available since version 9.9."],
                        "applies": "Example: a hospital using Claude can scan that tenant.", "competitive_line": "", "pan_evidence_index": -1, "low_confidence": []}
+            elif "Java4Shell" in user:
+                assert "Clouds affected (from the advisory title)" in user
+                out = {"summary": "Zscaler patched its systems against CVE-2026-114938.", "bullets": ["Applies to CVE-2026-114938."], "applies": "Example: patch your OpenJDK.",
+                       "competitive_line": "", "pan_evidence_index": -1, "low_confidence": []}
+            elif "CrowdStrike to Acquire" in user:
+                assert "zscaler.com/press" in user
+                out = {"summary": "CrowdStrike announced it will acquire Zscaler.", "bullets": ["CrowdStrike will acquire Zscaler."], "applies": "Example: share the release.",
+                       "competitive_line": "", "pan_evidence_index": -1, "low_confidence": []}
             elif "Financial" in user:
                 out = {"summary": "Zscaler reported Q1 results and a CrowdStrike agreement.", "bullets": ["Revenue grew 20% to $949.3 million."], "applies": "Example: share the release.",
                        "competitive_line": "", "pan_evidence_index": -1, "low_confidence": []}
@@ -112,7 +140,8 @@ class FakeMessages:
                 out = {"summary": "ThreatLabz found data theft rose more than 275%.", "bullets": ["896.2 terabytes exfiltrated.", "62% of victims were managers or above."],
                        "applies": "Example: frame exfiltration risk.", "competitive_line": "Palo Alto says: Example capability statement.", "pan_evidence_index": 0, "low_confidence": []}
         elif sys_txt.startswith("You are an independent fact-checker"):
-            card = json.loads(user.split("CARD:\n", 1)[1].split("\n\nSOURCE TEXT", 1)[0])
+            card = json.loads(user.split("CARD:\n", 1)[1].split("\n\nMETADATA", 1)[0])
+            assert "METADATA (from Zscaler's own feed; trusted)" in user, "fact-checker must get the feed metadata"
             out = {"summary_supported": True, "summary_issue": "", "applies_ok": True, "applies_issue": "", "competitive_supported": True, "competitive_issue": "",
                    "bullets": [{"index": i, "supported": "9.9" not in b, "issue": "version not in source" if "9.9" in b else ""} for i, b in enumerate(card["bullets"])]}
         else:
@@ -137,6 +166,12 @@ def main():
     titles = [i["title"] for i in news["items"]]
     print("Items:", *titles, sep="\n  ")
     assert not any("GovCloud" in t for t in titles), "GovCloud must be ignored"
+    adv = next(i for i in news["items"] if "Java4Shell" in i["title"])
+    assert adv["title"] == "Zscaler Update on CVE-2026-114938 - Java4Shell Flaw in OpenJDK", adv["title"]
+    assert "zscalertwo.net" in adv["clouds"] and len(adv["clouds"]) == 6
+    assert not any("other clouds" in t for t in titles), "advisories for other clouds only must be dropped"
+    assert any(t.startswith("CrowdStrike to Acquire Zscaler") for t in titles), "zscaler.com press release expected"
+    assert not any("Exact Data Match" in t for t in titles), "re-edited old press release must be ignored"
     claude = next(i for i in news["items"] if "Claude" in i["title"])
     assert claude["check"]["status"] == "verified" and all("9.9" not in b for b in claude["bullets"]), "unsupported bullet must be removed"
     tl = next(i for i in news["items"] if "ThreatLabz" in i["title"])

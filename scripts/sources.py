@@ -88,7 +88,11 @@ BLOG_PATH_CATEGORY = {
 }
 BLOG_DEFAULT_CATEGORY = "announcements"
 
-IR_FEED = "https://ir.zscaler.com/rss/news-releases.xml"  # press releases: corporate unless triage reclassifies
+IR_FEED = "https://ir.zscaler.com/rss/news-releases.xml"  # press releases (blocks cloud IPs with HTTP 403; kept as a backup)
+# zscaler.com/press carries the same press releases and is readable; found through the public sitemap
+SITEMAP = "https://www.zscaler.com/sitemap.xml"
+PRESS_PATH = "/press/"
+PRESS_MAX_PAGES = 40  # sitemap "lastmod" includes edits to old releases, so each page's own publish date is checked
 TRUST_FEED = "https://trust.zscaler.com/rss-feed/advisories"  # service advisories
 
 # ---- Tim's customers' clouds and data centers (2026-11-30) ----

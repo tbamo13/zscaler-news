@@ -153,6 +153,29 @@ def clean_text(fragment: str) -> str:
     return txt.strip()
 
 
+PAGE_CACHE: dict[str, str] = {}
+_MONTHS = "january february march april may june july august september october november december".split()
+
+
+def date_strings_full(text: str) -> list[dt.date]:
+    out = []
+    for m in re.finditer(r"\b(" + "|".join(_MONTHS) + r")\s+(\d{1,2}),\s+(\d{4})\b", text, re.I):
+        try:
+            out.append(dt.date(int(m.group(3)), _MONTHS.index(m.group(1).lower()) + 1, int(m.group(2))))
+        except ValueError:
+            pass
+    return out
+
+
+def press_title(page: str, url: str) -> str:
+    """The page's first substantial line that isn't site chrome; falls back to the URL slug."""
+    for line in page.split("\n"):
+        t = line.strip()
+        if len(t) > 25 and not re.match(r"(?i)(news and announcements|press release|skip to|menu)", t):
+            return t[:300]
+    return urlparse(url).path.rstrip("/").rsplit("/", 1)[-1].replace("-", " ").capitalize()
+
+
 def fetch_page_text(url: str) -> str:
     try:
         r = SESSION.get(url, timeout=40)
@@ -218,7 +241,7 @@ def collect(since: dt.date, until: dt.date, seen: dict) -> tuple[list[dict], lis
             gov_skipped[0] += 1
             return
         if kw["source"] == "trust":  # service advisories: only ones that touch Tim's customers' clouds
-            clouds = sources.clouds_in_title(kw["title"])
+            clouds = kw.get("clouds") or []
             if clouds and not set(clouds) & set(sources.MY_CLOUDS):
                 return
         k = item_key(kw["url"], kw["title"])
@@ -257,6 +280,30 @@ def collect(since: dt.date, until: dt.date, seen: dict) -> tuple[list[dict], lis
                 feed_text=clean_text(e.get("description", "") or e.get("summary", "")), blog_section=seg[1] if len(seg) > 1 else "")
         log.append(f"- Zscaler blogs: {len(out) - n0} new")
 
+    # press releases from zscaler.com (sitemap -> each page's own publish date)
+    n0 = len(out)
+    try:
+        import xml.etree.ElementTree as ETree
+        r = SESSION.get(sources.SITEMAP, timeout=60)
+        r.raise_for_status()
+        ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        rows = [(u.findtext("s:loc", namespaces=ns) or "", (u.findtext("s:lastmod", namespaces=ns) or "")[:10])
+                for u in ETree.fromstring(r.content).findall("s:url", ns)]
+        recent = sorted([(loc, lm) for loc, lm in rows if sources.PRESS_PATH in loc and not loc.rstrip("/").endswith("/featured")
+                         and lm and lm >= since.isoformat()], key=lambda x: x[1], reverse=True)[:sources.PRESS_MAX_PAGES]
+        for loc, _ in recent:
+            page = fetch_page_text(loc)
+            if not page:
+                continue
+            ds = date_strings_full(page)
+            pub = ds[0] if ds else None
+            PAGE_CACHE[loc] = page
+            add(source="press", category="corporate", product="", title=press_title(page, loc), url=loc, date=pub,
+                feed_text=page[:1500])
+        log.append(f"- Press releases (zscaler.com/press): {len(out) - n0} new ({len(recent)} recently edited pages checked)")
+    except Exception as ex:
+        log.append(f"- Press releases (zscaler.com/press): not read ({type(ex).__name__})")
+
     for name, url, cat, src in (("Press releases (ir.zscaler.com)", sources.IR_FEED, "corporate", "ir"),
                                 ("Trust advisories", sources.TRUST_FEED, "advisories", "trust")):
         f, err = read_feed(url)
@@ -265,7 +312,10 @@ def collect(since: dt.date, until: dt.date, seen: dict) -> tuple[list[dict], lis
             continue
         n0 = len(out)
         for e in f.entries:
-            add(source=src, category=cat, product="", title=clean_text(e.get("title", "")), url=e.get("link", ""),
+            raw_title = re.sub(r"\s+", " ", clean_text(e.get("title", ""))).strip()
+            clouds = sources.clouds_in_title(raw_title) if src == "trust" else []
+            add(source=src, category=cat, product="", title=(raw_title.rsplit(" - ", 1)[0].strip() if clouds else raw_title),
+                raw_title=raw_title, clouds=clouds, url=e.get("link", ""),
                 date=entry_date(e), feed_text=clean_text(e.get("description", "") or e.get("summary", "")))
         log.append(f"- {name}: {len(out) - n0} new")
     log.append(f"- GovCloud items ignored: {gov_skipped[0]}")
@@ -377,7 +427,7 @@ def source_text(item: dict) -> str:
     if item["source"] == "help":
         txt = item["feed_text"]
     else:
-        page = fetch_page_text(item["url"])
+        page = PAGE_CACHE.get(item["url"]) or fetch_page_text(item["url"])
         txt = page if len(page) > len(item.get("feed_text", "")) else item.get("feed_text", "")
         if page and item.get("feed_text") and item["feed_text"] not in page:
             txt = page + "\n\n[Feed description]\n" + item["feed_text"]
@@ -392,6 +442,7 @@ TRIAGE_SYSTEM = """You triage Zscaler's own published updates for "Zscaler News 
 For each candidate decide:
 - action "card": deserves its own card. Use for new capabilities or products, general availability, notable enhancements, security-relevant changes, deprecations or anything that requires customer action, ThreatLabz research, press releases, earnings/M&A/leadership news, and service advisories that announce a change, a required action or a security response.
 - action "digest": a real but minor release-note item (small UI changes, minor fixes, routine version bumps). These roll into one "Other <product> updates" card listing Zscaler's own titles.
+- Press releases can arrive from both ir.zscaler.com and zscaler.com/press: keep one ("card") and mark the other "skip" with reason "duplicate".
 - action "skip": not news for this audience: anything that applies only to Zscaler GovCloud or FedRAMP environments (the customers are not on GovCloud), event or webinar promotions, opinion or thought-leadership posts with no product or company news, resolved routine incidents, duplicates of another candidate).
 Also decide:
 - category: one of release-notes, announcements, threatlabz, corporate, advisories. Keep the given category unless clearly wrong (for example a press release announcing a ThreatLabz report is threatlabz; a press release launching a product is announcements).
@@ -430,7 +481,7 @@ TRIAGE_SCHEMA = {
 WRITER_SYSTEM = """You write one card for "Zscaler News & Updates", a public site for a Zscaler Account Executive and his team. Accuracy is the top priority: readers repeat these cards to customers.
 
 Hard rules:
-1. Use ONLY the SOURCE TEXT provided (and, for the competitive line only, the PALO ALTO EVIDENCE if provided). No outside knowledge, no assumptions, no embellishment.
+1. Use ONLY the SOURCE TEXT and the METADATA provided (and, for the competitive line only, the PALO ALTO EVIDENCE if provided). METADATA comes from Zscaler's own feed: you may state the product, date, clouds and source it gives. No outside knowledge, no assumptions, no embellishment. Do not credit Zscaler ThreatLabz (or any team or person) unless the source text or metadata names them.
 2. Copy every number, version, CVE ID, date, product name, console path and limit exactly as the source writes it.
 3. summary: 1-2 plain-English sentences on what changed or what was announced.
 4. bullets: 2-5 short technical bullets, each one fact the source states (what it does, where it is configured, requirements, availability stage, limits, dates). No marketing language. No healthcare claims unless the source makes them.
@@ -458,7 +509,7 @@ WRITER_SCHEMA = {
 
 PAN_SYSTEM = """You research Palo Alto Networks' own published information to support a single, careful competitive comparison. You may only search paloaltonetworks.com. Report what Palo Alto's pages say about their comparable capability, quoting their exact sentences with citations. If you cannot find a directly relevant statement on Palo Alto's own site, say exactly: NO RELEVANT EVIDENCE. Do not speculate and do not use your own knowledge."""
 
-CHECK_SYSTEM = """You are an independent fact-checker. You did not write the card. Compare each statement in the CARD against the SOURCE TEXT (and the PALO ALTO EVIDENCE for statements about Palo Alto). A statement is supported only if the source states it or it follows directly from what the source states, with every number, version, CVE ID, date, name and console path matching exactly. Anything that goes beyond the source is unsupported, even if you believe it is true.
+CHECK_SYSTEM = """You are an independent fact-checker. You did not write the card. Compare each statement in the CARD against the SOURCE TEXT and the METADATA (and the PALO ALTO EVIDENCE for statements about Palo Alto). METADATA comes from Zscaler's own feed and is trusted: a product name, date, cloud list or source type that matches it is supported even if the page text does not repeat it. A statement is supported only if the source states it or it follows directly from what the source states, with every number, version, CVE ID, date, name and console path matching exactly. Anything that goes beyond the source is unsupported, even if you believe it is true.
 - summary_supported: is the summary fully supported?
 - bullets: one verdict per bullet, in order.
 - applies_ok: true if the "applies" sentence is clearly an illustrative example and adds no new factual claim (numbers, availability, capabilities not in the source, customer names).
@@ -531,18 +582,39 @@ def pan_research(client, item: dict, summary_hint: str) -> list[dict]:
     return uniq[:6]
 
 
+SOURCE_KIND = {"help": "Zscaler release notes (help.zscaler.com)", "blog": "Zscaler blog (zscaler.com/blogs)",
+               "press": "Zscaler press release (zscaler.com/press)",
+               "ir": "Zscaler press release (ir.zscaler.com)", "trust": "Zscaler Trust portal service advisory (trust.zscaler.com)"}
+
+
+def metadata(item: dict) -> str:
+    """Facts that come from Zscaler's own feed rather than the page text. Trusted by the writer and the fact-checker."""
+    lines = [f"Title: {item['title']}", f"Source type: {SOURCE_KIND.get(item['source'], item['source'])}",
+             f"Source URL: {item['url']}", f"Published / deployed: {item['date'].isoformat()} ({item['date']:%B %d, %Y})"]
+    if item.get("product"):
+        lines.append(f"Zscaler feed: {item['product']} release notes (this item is a {item['product']} release note)")
+    if item.get("blog_section"):
+        lines.append(f"Blog section: {item['blog_section']}")
+    if item.get("clouds"):
+        lines.append("Clouds affected (from the advisory title): " + ", ".join(item["clouds"]))
+    if item.get("section"):
+        lines.append(f"Product section: {item['section']}")
+    return "\n".join(lines)
+
+
 def write_card(client, item: dict, src: str, competitive: bool, evidence: list[dict], effort: str = EFFORT) -> dict:
     ev = "\n".join(f"[{i}] {e['url']}\n\"{e['quote']}\"" for i, e in enumerate(evidence)) or "(none)"
-    user = (f"TITLE: {item['title']}\nCATEGORY: {item['category']}\nPRODUCTS: {', '.join(item.get('products') or []) or '-'}\n"
-            f"PUBLISHED: {item['date'].isoformat()}\nSOURCE URL: {item['url']}\nCOMPETITIVE CANDIDATE: {'yes' if competitive else 'no'}\n\n"
+    user = (f"METADATA (from Zscaler's own feed; trusted):\n{metadata(item)}\n"
+            f"CATEGORY: {item['category']}\nCOMPETITIVE CANDIDATE: {'yes' if competitive else 'no'}\n\n"
             f"SOURCE TEXT:\n<<<\n{src}\n>>>\n\nPALO ALTO EVIDENCE:\n{ev}")
     return ask_json(client, "write_cards" if effort == EFFORT else f"write_cards_{effort}", WRITER_SYSTEM, user, WRITER_SCHEMA, effort=effort)
 
 
-def fact_check(client, card: dict, src: str, evidence: list[dict]) -> dict:
+def fact_check(client, card: dict, src: str, evidence: list[dict], item: dict) -> dict:
     ev = "\n".join(f"[{i}] {e['url']}\n\"{e['quote']}\"" for i, e in enumerate(evidence)) or "(none)"
     body = {"summary": card["summary"], "bullets": card["bullets"], "applies": card["applies"], "competitive_line": card["competitive_line"]}
-    user = (f"CARD:\n{json.dumps(body, ensure_ascii=False, indent=1)}\n\nSOURCE TEXT:\n<<<\n{src}\n>>>\n\nPALO ALTO EVIDENCE:\n{ev}")
+    user = (f"CARD:\n{json.dumps(body, ensure_ascii=False, indent=1)}\n\nMETADATA (from Zscaler's own feed; trusted):\n{metadata(item)}\n\n"
+            f"SOURCE TEXT:\n<<<\n{src}\n>>>\n\nPALO ALTO EVIDENCE:\n{ev}")
     return ask_json(client, "fact_check", CHECK_SYSTEM, user, CHECK_SCHEMA)
 
 
@@ -738,12 +810,12 @@ def main() -> int:
         if not c["competitive"]:
             card["competitive_line"] = ""
 
-        l1 = layer1(card_text_for_check(card), src, c["url"], pan["url"] if pan else None)
+        l1 = layer1(card_text_for_check(card), metadata(c) + "\n" + src, c["url"], pan["url"] if pan else None)
         trig = triggers(c, card, l1, args.fact_check_all)
         status, notes = "auto", []
         if trig:
             try:
-                v = fact_check(client, card, src, evidence)
+                v = fact_check(client, card, src, evidence, c)
             except Refused:
                 flagged.append((c, "The fact-checker declined this card (safety classifier)."))
                 continue
@@ -774,6 +846,7 @@ def main() -> int:
             "id": c["key"], "runId": run_id, "category": c["category"], "section": c["section"], "products": c["products"], "title": c["title"],
             "url": c["url"], "sourceName": urlparse(c["url"]).hostname.replace("www.", ""), "published": c["date"].isoformat(),
             "added": now.isoformat(timespec="seconds"), "highlight": bool(c["highlight"]), "summary": card["summary"],
+            "clouds": c.get("clouds") or None,
             "bullets": card["bullets"], "applies": card["applies"] or None,
             "competitive": ({"line": card["competitive_line"], "sourceUrl": pan["url"] if pan else None,
                              "sourceTitle": pan["title"] if pan else None} if card["competitive_line"] else None),

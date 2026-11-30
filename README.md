@@ -16,7 +16,7 @@ Live site: **https://news.timzscaler.com**
 ## How it works
 
 1. **Every Sunday at 8:00 PM Eastern** (or when you press **Refresh now** on the site), the `Weekly refresh` job:
-   - reads Zscaler's own feeds: help.zscaler.com release notes for every product, zscaler.com blogs, ir.zscaler.com press releases and trust.zscaler.com advisories;
+   - reads Zscaler's own sources: help.zscaler.com release notes for every product, zscaler.com blogs, zscaler.com press releases (found through the site's sitemap, because ir.zscaler.com blocks automated access) and trust.zscaler.com advisories;
    - **ignores GovCloud and FedRAMP items** (customers are not on GovCloud);
    - asks Claude Opus 5.5 (high effort) to decide which items get their own card, which roll into a per-product digest, and which to skip;
    - writes each card from the full source text only (summary, technical bullets, "How does this apply", and a competitive line on bigger updates);

@@ -414,6 +414,18 @@
     }
   }
 
+  // advisory cards: show only the customers' clouds, plus a count of the rest
+  const MY_CLOUDS = ["zscalertwo.net", "zscalerthree.net", "private.zscaler.com", "zpatwo.net"];
+  function cloudTags(it) {
+    const all = it.clouds || [];
+    if (!all.length) return [];
+    const mine = (DATA.myClouds && DATA.myClouds.clouds) || MY_CLOUDS;
+    const hit = all.filter((c) => mine.includes(c));
+    const rest = all.length - hit.length;
+    return [...hit.map((c) => h("span", { class: "tag tag-cloud", text: c })),
+      rest ? h("span", { class: "tag", title: all.filter((c) => !mine.includes(c)).join(", "), text: `+${rest} more cloud${rest === 1 ? "" : "s"}` }) : null];
+  }
+
   function card(it) {
     const r = rec(it.id);
     const cat = CATS[it.category] || { label: "Update", icon: "ic-release" };
@@ -426,7 +438,8 @@
       ...(it.products || []).filter((p) => p !== sectionOf(it)).map((p) => h("span", { class: "tag", text: p })),
       it.competitive ? h("span", { class: "badge-comp", text: "Competitive" }) : null,
       isNew(it) ? h("span", { class: "badge-new", text: "New" }) : null,
-      pub ? h("span", { text: fmtDate(pub) }) : null);
+      pub ? h("span", { text: fmtDate(pub) }) : null,
+      ...cloudTags(it));
     el.appendChild(top);
     el.appendChild(h("h3", null, h("a", { href: url, target: "_blank", rel: "noopener noreferrer" }, it.title)));
     if (it.summary) el.appendChild(h("p", { class: "summary", text: it.summary }));

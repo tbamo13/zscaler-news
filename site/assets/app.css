@@ -22,7 +22,8 @@
 
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--rf-surface);color:var(--rf-ink-2);font:16px/1.5 var(--font)}
+body{margin:0;background:var(--rf-surface);color:var(--rf-ink-2);font:16px/1.5 var(--font);min-height:100vh;display:flex;flex-direction:column}
+main{flex:1 0 auto;width:100%}
 a{color:var(--rf-blue-700)}
 a:hover{color:var(--rf-blue-500)}
 button,input,select,textarea{font:inherit;color:inherit}
@@ -178,6 +179,7 @@ select.sel{height:40px;border:1px solid var(--rf-line);border-radius:var(--rf-ra
 .cat{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--rf-blue-700);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
 .cat .ic{width:16px;height:16px}
 .tag{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:var(--rf-radius-pill);background:var(--rf-surface);border:1px solid var(--rf-line);font-size:12px;font-weight:700;color:var(--rf-ink-2)}
+.tag-cloud{background:var(--rf-blue-100);border-color:var(--rf-blue-300);color:var(--rf-blue-700)}
 .badge-new{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:var(--rf-radius-pill);background:var(--rf-blue-500);color:#fff;font-size:12px;font-weight:700}
 .badge-comp{display:inline-flex;align-items:center;gap:6px;height:22px;padding:0 9px;border-radius:var(--rf-radius-pill);background:var(--rf-violet-100);color:var(--rf-violet-700);font-size:12px;font-weight:700}
 .badge-comp::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--rf-violet-500)}
