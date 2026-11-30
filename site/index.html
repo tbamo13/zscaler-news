@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#012673">
+<meta name="description" content="Weekly Zscaler release notes, product announcements, ThreatLabz research, corporate news and service advisories, with competitive highlights.">
+<title>Zscaler News &amp; Updates</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/app-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/app-icon-192.png">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div id="sampleBanner" class="sample-banner" hidden></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Zscaler News and Updates home">
+      <img src="assets/zscaler-wordmark-blue.svg" alt="Zscaler">
+      <span class="divider" aria-hidden="true"></span>
+      <b>News &amp; Updates</b>
+    </a>
+    <div class="meta">
+      <span id="updatedLine">Loading…</span>
+      <button class="btn ghost" id="syncBtn" type="button" title="Bookmarks and notes sync">
+        <span class="sync-dot" id="syncDot" aria-hidden="true"></span><span id="syncLabel">This device only</span>
+      </button>
+      <a class="btn primary" id="refreshBtn" href="#" target="_blank" rel="noopener" title="Opens GitHub so you can run the refresh job now">Refresh now</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <section class="week" id="weekPanel" aria-labelledby="weekTitle">
+    <p class="eyebrow" id="weekEyebrow">This week</p>
+    <h1 id="weekTitle">Zscaler News &amp; Updates</h1>
+    <p class="lede" id="weekLede">Product updates, corporate news, threat insights and data center alerts, straight from Zscaler's own sources.</p>
+    <div class="stats" id="weekStats"></div>
+    <div class="hl-grid" id="highlights"></div>
+  </section>
+
+  <section id="compSection" aria-labelledby="compTitle" hidden>
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Competitive edge</p>
+        <h2 id="compTitle">Updates that matter against Palo Alto</h2>
+        <p>Bigger updates with clear competitive value. Statements about Palo Alto link to Palo Alto's own site.</p>
+      </div>
+    </div>
+    <div class="comp-row" id="compRow"></div>
+  </section>
+
+  <div class="tabs-wrap" id="tabsWrap">
+    <div class="tabs" role="tablist" aria-label="Update type" id="tabs">
+      <button class="tab" role="tab" id="tab-product" aria-controls="panel" data-tab="product" type="button"><span class="ic ic-release" aria-hidden="true"></span>Product Updates <span class="n" id="n-product"></span></button>
+      <button class="tab" role="tab" id="tab-corporate" aria-controls="panel" data-tab="corporate" type="button"><span class="ic ic-corp" aria-hidden="true"></span>Corporate News <span class="n" id="n-corporate"></span></button>
+      <button class="tab" role="tab" id="tab-threats" aria-controls="panel" data-tab="threats" type="button"><span class="ic ic-threat" aria-hidden="true"></span>Threat Insights <span class="n" id="n-threats"></span></button>
+      <button class="tab" role="tab" id="tab-datacenters" aria-controls="panel" data-tab="datacenters" type="button"><span class="ic ic-advisory" aria-hidden="true"></span>Data Center Alerts and Updates <span class="n" id="n-datacenters"></span></button>
+    </div>
+
+    <div class="filters" id="filters">
+      <div class="frow">
+        <label class="search"><span class="sr">Search this tab</span>
+          <span class="ic ic-search" aria-hidden="true"></span>
+          <input id="q" type="search" placeholder="Search this tab: titles, summaries, products, CVEs…  (press / )" autocomplete="off">
+        </label>
+        <label><span class="sr">Date range</span>
+          <select class="sel" id="range">
+            <option value="7">Last 7 days</option>
+            <option value="30">Last 30 days</option>
+            <option value="90" selected>Last 90 days</option>
+            <option value="365">Last 12 months</option>
+            <option value="0">All time</option>
+          </select>
+        </label>
+      </div>
+      <div class="chips" role="group" aria-label="Show only">
+        <button class="chip" type="button" id="fNew" aria-pressed="false">New since last visit</button>
+        <button class="chip" type="button" id="fComp" aria-pressed="false">Competitive</button>
+        <button class="chip" type="button" id="fSaved" aria-pressed="false"><span class="ic ic-star" aria-hidden="true"></span>Bookmarked</button>
+        <button class="chip" type="button" id="fNotes" aria-pressed="false">With notes</button>
+      </div>
+      <div class="chips sec-chips" id="secChips" role="group" aria-label="Jump to product section" hidden></div>
+      <p class="result-line" aria-live="polite"><span id="resultCount"></span>
+        <button class="linkbtn" type="button" id="clearFilters" hidden>Clear filters</button>
+        <button class="linkbtn" type="button" id="markSeen" hidden>Mark all as seen</button>
+      </p>
+    </div>
+
+    <div id="panel" role="tabpanel" tabindex="-1">
+      <section id="cloudSection" aria-labelledby="cloudTitle" hidden>
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow">Your customers' clouds</p>
+            <h2 id="cloudTitle">Your clouds &amp; New York data centers</h2>
+            <p id="cloudSub">Maintenance, incidents and advisories from Zscaler's Trust portal, plus the latest release deployed to each cloud.</p>
+          </div>
+          <div class="cloud-chips" id="cloudChips"></div>
+        </div>
+        <div class="cloud-panel">
+          <div class="rel-grid" id="relGrid"></div>
+          <ul class="trust-list" id="trustList"></ul>
+          <div class="cloud-foot">
+            <button class="linkbtn" type="button" id="trustMore" hidden>Show all</button>
+            <span id="cloudLive"></span>
+          </div>
+        </div>
+      </section>
+      <div class="feed" id="feed"></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Sources: Zscaler-authored sites only (help.zscaler.com, zscaler.com, ir.zscaler.com, trust.zscaler.com). Competitive statements about Palo Alto link to paloaltonetworks.com.</span>
+    <span>Summaries are AI-written and checked against each source before publishing. Always confirm details at the linked source before sharing externally.</span>
+  </div>
+</footer>
+
+<dialog id="syncDlg" aria-labelledby="syncTitle">
+  <form class="dlg" method="dialog">
+    <h2 id="syncTitle">Bookmarks and notes</h2>
+    <p>Bookmarks and notes are always saved on this device. To see them on all your devices, connect your private <b>zscaler-news-notes</b> repo with a GitHub access token that can only reach that one repo.</p>
+    <ol>
+      <li>GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token.</li>
+      <li>Name it <b>zscaler-news-notes</b>, pick an expiration you'll remember to renew, and set Resource owner to <b>tbamo13</b>.</li>
+      <li>Repository access: <b>Only select repositories</b> → <b>zscaler-news-notes</b>.</li>
+      <li>Permissions → Repository permissions → <b>Contents: Read and write</b>. Nothing else.</li>
+      <li>Paste the token below on each device you use. It stays in this browser only.</li>
+    </ol>
+    <label for="tokenInput">GitHub token for zscaler-news-notes</label>
+    <input id="tokenInput" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+    <div class="status" id="syncStatus">Not connected. Saving on this device only.</div>
+    <div class="row">
+      <button class="btn" type="button" id="disconnectBtn">Disconnect</button>
+      <button class="btn" type="button" id="syncNowBtn">Sync now</button>
+      <button class="btn primary" type="button" id="saveTokenBtn">Save and connect</button>
+      <button class="btn ghost" value="close">Close</button>
+    </div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="assets/app.js"></script>
+</body>
+</html>

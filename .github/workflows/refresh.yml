@@ -1,0 +1,82 @@
+name: Weekly refresh
+
+# Sunday 8:00 PM Eastern (GitHub handles daylight saving with the timezone key),
+# plus the "Refresh now" button on the site, which opens this workflow's Run workflow page.
+on:
+  schedule:
+    - cron: "0 20 * * 0"
+      timezone: "America/New_York"
+  workflow_dispatch:
+    inputs:
+      fact_check_all:
+        description: "Fact-check every card (ignores the trigger rules)"
+        type: boolean
+        default: false
+      compare_effort:
+        description: "One-time comparison: also write cards at medium effort (adds cost)"
+        type: boolean
+        default: false
+      lookback_days:
+        description: "Optional: look back this many days instead of since the last run"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: weekly-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write       # push the update branch
+      pull-requests: write  # open the pull request Tim approves
+      id-token: write       # GitHub identity token, exchanged for short-lived Claude API access (no API key stored)
+    env:
+      ANTHROPIC_FEDERATION_RULE_ID: fdrl_01DCvKWqJ3kDQ4tyjHntnY8R
+      ANTHROPIC_ORGANIZATION_ID: 25f1bf4c-7c16-422d-a2d7-c009ca407645
+      ANTHROPIC_SERVICE_ACCOUNT_ID: svac_016Gz6pNmMwVDTjPuSHteCeR
+      ANTHROPIC_WORKSPACE_ID: wrkspc_01BxcbQCER94i42SVD7E1R36
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Install
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install --quiet -r scripts/requirements.txt
+
+      - name: Run the refresh
+        id: run
+        env:
+          FACT_CHECK_ALL: ${{ inputs.fact_check_all }}
+          COMPARE_EFFORT: ${{ inputs.compare_effort }}
+          LOOKBACK_DAYS: ${{ inputs.lookback_days }}
+        run: |
+          args=()
+          [ "$FACT_CHECK_ALL" = "true" ] && args+=(--fact-check-all)
+          [ "$COMPARE_EFFORT" = "true" ] && args+=(--compare-effort)
+          if [[ "$LOOKBACK_DAYS" =~ ^[0-9]+$ ]]; then args+=(--lookback-days "$LOOKBACK_DAYS"); fi
+          .venv/bin/python scripts/refresh.py "${args[@]}" | tee run.log
+          cat runs/last-report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open the pull request for approval
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- site/data runs; then
+            echo "Nothing changed." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          branch="update/$(date -u +%Y-%m-%d-%H%M)"
+          git config user.name "zscaler-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add site/data runs
+          git commit -m "Zscaler News update $(date -u +%Y-%m-%d)"
+          git push -u origin "$branch"
+          title="Zscaler News update · $(TZ=America/New_York date '+%b %d, %Y')"
+          gh pr create --base main --head "$branch" --title "$title" --body-file runs/last-report.md
