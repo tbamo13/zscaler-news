@@ -6,7 +6,7 @@ Live site: **https://news.timzscaler.com**
 
 ## What's on the site
 
-- **Highlights from the last 4 weeks** (top panel): the latest week as boxes, the 3 weeks before it as compact rows. 5 highlights per Sunday-to-Saturday week, by Zscaler's publish date.
+- **Highlights from the last 4 weeks** (top panel): the latest week as boxes, the 3 weeks before it as compact rows. 8 highlights per Sunday-to-Saturday week (two rows of 4), by Zscaler's publish date.
 - **Competitive notes**: only where Zscaler's own post compares vendors or approaches. No outside research.
 - Four tabs:
   1. **Product Updates**, in sections: ZIA, ZPA, ZDX, Client Connector, Browser, DLP, SecOps, Branch, Cloud & Workloads, AI Security, Identity, Other products
@@ -28,7 +28,7 @@ Live site: **https://news.timzscaler.com**
    - **estimates the cost; if it's over $5, it stops before writing anything and opens an issue** asking you to approve (Run workflow → tick *Approve this week's cost estimate*);
    - writes each card from the source text only (summary, technical bullets, "How does this apply", and a competitive line only when the source itself compares vendors);
    - checks every card in code (links, dates, every number, version and CVE must appear on the source page), and runs a separate AI fact-check when a trigger applies (competitive line, corporate, ThreatLabz, availability/licensing/pricing language, high importance, a failed code check, or the writer's own low confidence);
-   - marks the top 5 cards per week as highlights;
+   - marks the top 8 cards per week as highlights;
    - rebuilds the Data Center tab (code applies the cloud, location and open/closed rules; Claude judges impact and size from Zscaler's wording).
 2. It opens a **pull request** with a readable report. Nothing goes live until you **Merge** it. Close it without merging to reject the week.
 3. Merging publishes the site through the `Publish site` job.

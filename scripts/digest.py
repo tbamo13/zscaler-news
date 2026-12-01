@@ -65,7 +65,7 @@ def build(d):
             f'<div style="font:13px Arial;color:#d6e2fa;margin-top:8px">{len(items)} updates · ' + " · ".join(f"{v} {e(k)}" for k, v in counts.items()) + '</div></td></tr>',
             f'<tr><td style="background:{SURF};padding:20px 24px 6px">',
             f'<div style="font:700 13px Arial;letter-spacing:.08em;text-transform:uppercase;color:{INK3};margin:0 0 10px">Highlights</div><table width="100%" cellpadding="0" cellspacing="0">',
-            *[card(i) for i in hl[:6]], '</table>']
+            *[card(i) for i in hl[:8]], '</table>']
     if comp:
         rows += [f'<div style="font:700 13px Arial;letter-spacing:.08em;text-transform:uppercase;color:{INK3};margin:10px 0 10px">Competitive notes (from Zscaler\'s posts)</div><table width="100%" cellpadding="0" cellspacing="0">']
         for i in comp:
@@ -92,7 +92,7 @@ def build(d):
              f'<div style="font:12px/1.5 Arial;color:{INK3};padding:0 0 16px">Sources: Zscaler-authored sites only. Summaries are AI-written and fact-checked against each source before you approved them.</div></td></tr>']
     html_body = f'<table width="100%" cellpadding="0" cellspacing="0" style="max-width:680px;margin:0 auto;font-family:Arial">{"".join(rows)}</table>'
     text = [f"Zscaler News & Updates · {week}", run.get("headline") or "", "", "HIGHLIGHTS"]
-    text += [f"- {i['title']}: {i.get('summary','')}\n  {i['url']}" for i in hl[:6]]
+    text += [f"- {i['title']}: {i.get('summary','')}\n  {i['url']}" for i in hl[:8]]
     if comp:
         text += ["", "COMPETITIVE NOTES (FROM ZSCALER'S POSTS)"] + [f"- {i['title']}: {i['competitive']['line']}" for i in comp]
     text += ["", "YOUR CLOUDS & DATA CENTERS"] + [f"- {r['product']} on {r['cloud']}: latest release {fmt(r.get('lastDeployed'))}" for r in mc.get("releases") or []]

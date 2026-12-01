@@ -10,7 +10,7 @@ Weekly run:
   4. Write each card with Claude from the source text only.
   5. Layer 1 checks in code on every card (link, dates, every number/version/CVE found on the source page).
   6. Layer 2 AI fact-check, in a separate fresh request, when a trigger applies (see triggers()).
-  7. Highlights: the top 5 cards per week by importance.
+  7. Highlights: the top 8 cards per week by importance.
   8. Data Center tab: Trust portal posts filtered to Tim's clouds and data centers (see trust_candidates()).
   9. Write site/data/news.json, runs/held.json, runs/<date>.md and runs/state.json. The workflow opens a pull request.
 
@@ -52,7 +52,7 @@ EFFORT = "high"
 PRICES = {"in": 4.0, "out": 20.0, "cache_write": 5.0, "cache_read": 0.20, "search": 0.01}  # USD per MTok / per search
 BATCH_DISCOUNT = 0.5          # Message Batches API: half price (backfill runs)
 MAX_CARDS_PER_WEEK = 25       # full AI cards per Sunday-to-Saturday week, all tabs together (Tim, 2026-12-01)
-HIGHLIGHTS_PER_WEEK = 5       # top highlights per week (Tim, 2026-12-01)
+HIGHLIGHTS_PER_WEEK = 8       # top highlights per week: two even rows of 4 on the site (Tim, 2026-12-01)
 COST_CAP = 5.00               # weekly runs stop before writing and ask when the estimate is above this (Tim, 2026-12-01)
 # Per-card cost estimates, measured on the Nov 30 run (write $0.97 / 23 cards, fact-check $0.60 / 18) plus a margin
 EST_WRITE_PER_CARD = 0.05
@@ -649,7 +649,7 @@ Also decide:
 - category: one of release-notes, announcements, threatlabz, corporate. Keep the given category unless clearly wrong (for example a press release announcing a ThreatLabz report is threatlabz; a press release launching a product is announcements).
 - section: for release-notes and announcements, the Product Updates section it belongs in (see SECTIONS below). Place each item by what it is about, not only by which feed it came from: for example a DLP, CASB or SSPM feature listed in the ZIA release notes goes to DLP, and a Cloud Browser Isolation feature goes to Browser. Use "None" for corporate and threatlabz items.
 - products: short product labels (ZIA, ZPA, ZDX, Client Connector, Zero Trust Branch, Zero Trust Cloud, Data Protection, DSPM, Risk360, Deception, AI Security, ThreatLabz, Agentic SOC, Exposure Management, Microsegmentation...). Empty list for company-level news.
-- importance: 1 to 5. 5 = major news (acquisitions, major product launches or general availability, critical security research or responses); 4 = significant new capability or enhancement worth a highlight; 3 = solid, useful update; 2 = small but card-worthy; 1 = minor. Rate each item on its own merits. The site highlights the top 5 per week and keeps at most 25 cards per week, by importance.
+- importance: 1 to 5. 5 = major news (acquisitions, major product launches or general availability, critical security research or responses); 4 = significant new capability or enhancement worth a highlight; 3 = solid, useful update; 2 = small but card-worthy; 1 = minor. Rate each item on its own merits. The site highlights the top 8 per week and keeps at most 25 cards per week, by importance.
 - competitive: true ONLY when the source itself directly discusses competitors, compares vendors or their approaches, or positions Zscaler against named alternatives (for example legacy VPNs or firewalls as a product category). Do not mark something competitive just because it is a strong feature. Most items are false.
 Use only the information provided. Do not invent facts. Keep "reason" to a few words.
 
