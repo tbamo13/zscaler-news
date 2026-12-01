@@ -93,6 +93,22 @@ h1,h2,h3{color:var(--rf-ink);margin:0}
 .hl .k{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--rf-sky)}
 .hl b{font-size:16px;line-height:1.35;color:#fff}
 .hl p{margin:0;font-size:14px;color:var(--rf-on-dark-2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.hl .hl-comp{align-self:flex-start;font-size:12px;font-weight:700;color:var(--rf-violet-100);border:1px solid var(--rf-violet-500);border-radius:var(--rf-radius-pill);padding:1px 8px}
+/* last 4 weeks: the latest week as boxes, the 3 before it as compact rows */
+.hl-weeks{display:flex;flex-direction:column;gap:8px}
+.hl-week-head{display:flex;align-items:center;gap:10px;margin-top:10px;color:var(--rf-navy-500);font-size:15px}
+.hl-week-head:first-child{margin-top:0}
+.hl-week-head .hl-n{font-size:13px;color:var(--rf-ink-3)}
+.pill-latest{display:inline-flex;align-items:center;height:22px;padding:0 10px;border-radius:var(--rf-radius-pill);background:var(--rf-blue-500);color:#fff;font-size:12px;font-weight:700}
+.hl-rows{display:flex;flex-direction:column;background:#fff;border:1px solid var(--rf-line-strong);border-radius:var(--rf-radius)}
+.hl-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:9px 14px;border:0;border-top:1px solid var(--rf-line);background:transparent;cursor:pointer;text-align:left;font:inherit;color:var(--rf-ink)}
+.hl-row:first-child{border-top:0;border-radius:var(--rf-radius) var(--rf-radius) 0 0}
+.hl-row:last-child{border-radius:0 0 var(--rf-radius) var(--rf-radius)}
+.hl-row:hover{background:var(--rf-blue-100)}
+.hl-row .t{font-size:14px;font-weight:700}
+.hl-row .m{font-size:13px;color:var(--rf-ink-3);white-space:nowrap}
+.hl-none{margin:0;font-size:14px;color:var(--rf-ink-3)}
+@media (max-width:700px){.hl-row{flex-direction:column;gap:2px}}
 
 /* ---------- Your clouds & New York data centers ---------- */
 .cloud-chips{display:flex;gap:6px;flex-wrap:wrap}
@@ -116,6 +132,19 @@ a.rel:hover{border-color:var(--rf-blue-300)}
 .tbody a.t:hover{color:var(--rf-blue-700);text-decoration:underline}
 .tmeta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:4px;font-size:12px;color:var(--rf-ink-3)}
 .badge-ny{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:var(--rf-radius-pill);background:var(--rf-navy-500);color:#fff;font-size:12px;font-weight:700}
+.badge-ny.secondary{background:var(--rf-navy-100);color:var(--rf-navy-500)}
+.badge-impact{display:inline-flex;align-items:center;gap:6px;height:22px;padding:0 9px;border-radius:var(--rf-radius-pill);background:var(--rf-coral-100);color:var(--rf-coral-700);font-size:12px;font-weight:700}
+.badge-impact::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--rf-coral-500)}
+.tbadges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:4px}
+.tbadges:empty{display:none}
+.trust-list li.impact{border:2px solid var(--rf-coral-500);border-radius:var(--rf-radius-sm);padding:12px 14px;margin:6px 0;background:#fffafa}
+.trust-list li.impact + li{border-top:0}
+.timpact{margin:4px 0 0;font-size:14px;font-weight:700;color:var(--rf-coral-700)}
+.dc-h{font-size:17px;color:var(--rf-ink)}
+.dc-h span{font-size:14px;color:var(--rf-ink-3);font-weight:400}
+.dc-sub{margin:2px 0 10px;font-size:13px;color:var(--rf-ink-3)}
+.cloud-chip.muted{background:var(--rf-surface);color:var(--rf-ink-3)}
+#cloudSection .cloud-panel + .cloud-panel{margin-top:14px}
 .tsum{margin:4px 0 0;font-size:14px;color:var(--rf-ink-2)}
 .cloud-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:10px;padding-top:10px;border-top:1px solid var(--rf-line);font-size:13px;color:var(--rf-ink-3)}
 .cloud-foot a{font-weight:700}
@@ -185,6 +214,7 @@ select.sel{height:40px;border:1px solid var(--rf-line);border-radius:var(--rf-ra
 .cat .ic{width:16px;height:16px}
 .tag{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:var(--rf-radius-pill);background:var(--rf-surface);border:1px solid var(--rf-line);font-size:12px;font-weight:700;color:var(--rf-ink-2)}
 .tag-cloud{background:var(--rf-blue-100);border-color:var(--rf-blue-300);color:var(--rf-blue-700)}
+.badge-hl{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:var(--rf-radius-pill);background:var(--rf-navy-500);color:#fff;font-size:12px;font-weight:700}
 .badge-new{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:var(--rf-radius-pill);background:var(--rf-blue-500);color:#fff;font-size:12px;font-weight:700}
 .badge-comp{display:inline-flex;align-items:center;gap:6px;height:22px;padding:0 9px;border-radius:var(--rf-radius-pill);background:var(--rf-violet-100);color:var(--rf-violet-700);font-size:12px;font-weight:700}
 .badge-comp::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--rf-violet-500)}

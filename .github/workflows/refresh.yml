@@ -8,12 +8,16 @@ on:
       timezone: "America/New_York"
   workflow_dispatch:
     inputs:
-      fact_check_all:
-        description: "Fact-check every card (ignores the trigger rules)"
+      approve_cost:
+        description: "Approve this week's cost estimate (only needed when the run stopped over the $5 cap)"
         type: boolean
         default: false
-      compare_effort:
-        description: "One-time comparison: also write cards at medium effort (adds cost)"
+      data_center_only:
+        description: "Only rebuild the Data Center tab (no new cards)"
+        type: boolean
+        default: false
+      fact_check_all:
+        description: "Fact-check every card (ignores the trigger rules)"
         type: boolean
         default: false
       lookback_days:
@@ -35,6 +39,7 @@ jobs:
     permissions:
       contents: write       # push the update branch
       pull-requests: write  # open the pull request Tim approves
+      issues: write         # ask Tim to approve a cost estimate over the cap
       id-token: write       # GitHub identity token, exchanged for short-lived Claude API access (no API key stored)
     env:
       ANTHROPIC_FEDERATION_RULE_ID: fdrl_01DCvKWqJ3kDQ4tyjHntnY8R
@@ -52,18 +57,34 @@ jobs:
       - name: Run the refresh
         id: run
         env:
+          APPROVE_COST: ${{ inputs.approve_cost }}
+          DATA_CENTER_ONLY: ${{ inputs.data_center_only }}
           FACT_CHECK_ALL: ${{ inputs.fact_check_all }}
-          COMPARE_EFFORT: ${{ inputs.compare_effort }}
           LOOKBACK_DAYS: ${{ inputs.lookback_days }}
         run: |
           args=()
+          [ "$APPROVE_COST" = "true" ] && args+=(--approve-cost)
+          [ "$DATA_CENTER_ONLY" = "true" ] && args+=(--data-center-only)
           [ "$FACT_CHECK_ALL" = "true" ] && args+=(--fact-check-all)
-          [ "$COMPARE_EFFORT" = "true" ] && args+=(--compare-effort)
           if [[ "$LOOKBACK_DAYS" =~ ^[0-9]+$ ]]; then args+=(--lookback-days "$LOOKBACK_DAYS"); fi
+          set +e
           .venv/bin/python scripts/refresh.py "${args[@]}" | tee run.log
+          code=${PIPESTATUS[0]}
+          set -e
           cat runs/last-report.md >> "$GITHUB_STEP_SUMMARY"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ "$code" != "0" ] && [ "$code" != "3" ]; then exit "$code"; fi
+
+      - name: Ask for approval (estimate over the cost cap)
+        if: steps.run.outputs.code == '3'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Approve this week's Zscaler News cost estimate · $(TZ=America/New_York date '+%b %d, %Y')"
+          gh issue create --title "$title" --body-file runs/last-report.md
 
       - name: Open the pull request for approval
+        if: steps.run.outputs.code == '0'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
