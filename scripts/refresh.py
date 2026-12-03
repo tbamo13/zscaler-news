@@ -447,10 +447,10 @@ def collect_backfill(since: dt.date, until: dt.date, skip_ids: set) -> tuple[lis
         if sources.is_gov(kw["title"], kw["url"]):
             gov[0] += 1
             return
-        k = item_key(kw["url"], kw["title"])
-        if k in skip_ids or norm_url(kw["url"]) in skip_ids or k in seen_keys:
+        k, u = item_key(kw["url"], kw["title"]), norm_url(kw["url"])
+        if k in skip_ids or u in skip_ids or k in seen_keys or u in seen_keys:
             return
-        seen_keys.add(k)
+        seen_keys.update((k, u))
         kw["key"] = k
         out.append(kw)
 
@@ -472,16 +472,26 @@ def collect_backfill(since: dt.date, until: dt.date, skip_ids: set) -> tuple[lis
         seg = urlparse(loc).path.strip("/").split("/")
         return seg[1] if len(seg) > 2 and seg[0] == "blogs" else ""
 
+    # Blogs: each section's own feed (50 latest posts, with dates) first. Only when a section's feed doesn't reach back to
+    # the window start are that section's older pages read one by one through the sitemap (slow: Cloudflare throttles).
     cache = load_json(page_dates_file(), {})
-    n, f0 = len(out), len(FETCH_FAILED)
-    pages, listed = sitemap_pages(since, lambda loc: blog_section(loc) in sources.BACKFILL_BLOG_SECTIONS, sources.BACKFILL_MAX_PAGES,
-                                  until=until, cache=cache)
-    for loc, page, pub in pages:
-        sec = blog_section(loc)
-        add(source="blog", category=sources.BLOG_PATH_CATEGORY[sec], product="", title=PAGE_TITLE.get(loc) or press_title(page, loc),
-            url=loc, date=pub, feed_text=page[:1500], blog_section=sec)
-    log.append(f"- Zscaler blogs ({', '.join(sources.BACKFILL_BLOG_SECTIONS)}): {len(out) - n} in the window "
-               f"({listed} pages edited since {since:%B %d} checked for their publish dates; {len(FETCH_FAILED) - f0} could not be read)")
+    for sec in sources.BACKFILL_BLOG_SECTIONS:
+        n, f0 = len(out), len(FETCH_FAILED)
+        f, err = read_feed(sources.BLOG_SECTION_FEED.format(section=sec))
+        dates = [entry_date(e) for e in (f.entries if f else [])]
+        oldest = min([d for d in dates if d], default=None)
+        for e in (f.entries if f else []):
+            add(source="blog", category=sources.BLOG_PATH_CATEGORY[sec], product="", title=clean_text(e.get("title", "")),
+                url=e.get("link", ""), date=entry_date(e), feed_text=clean_text(e.get("description", "") or e.get("summary", "")), blog_section=sec)
+        note = f"feed reaches back to {oldest:%B %d, %Y}" if oldest else f"feed not read ({err})"
+        if oldest is None or oldest > since:
+            gap_end = min(until, oldest - dt.timedelta(days=1)) if oldest else until
+            pages, listed = sitemap_pages(since, lambda loc, sec=sec: blog_section(loc) == sec, sources.BACKFILL_MAX_PAGES, until=gap_end, cache=cache)
+            for loc, page, pub in pages:
+                add(source="blog", category=sources.BLOG_PATH_CATEGORY[sec], product="", title=PAGE_TITLE.get(loc) or press_title(page, loc),
+                    url=loc, date=pub, feed_text=page[:1500], blog_section=sec)
+            note += f"; older posts checked page by page ({listed} pages, {len(FETCH_FAILED) - f0} could not be read)"
+        log.append(f"- Zscaler blog · {sec}: {len(out) - n} in the window ({note})")
 
     n, f0 = len(out), len(FETCH_FAILED)
     pages, listed = sitemap_pages(since, lambda loc: sources.PRESS_PATH in loc and not loc.rstrip("/").endswith("/featured"),

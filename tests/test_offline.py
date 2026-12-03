@@ -59,12 +59,31 @@ SITEMAP = f"""<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.si
 <url><loc>https://www.zscaler.com/press/featured</loc><lastmod>{DD(1)}T00:00:00+00:00</lastmod></url>
 <url><loc>https://www.zscaler.com/press/backfill-launch</loc><lastmod>{DD(35)}T00:00:00+00:00</lastmod></url>
 <url><loc>https://www.zscaler.com/blogs/product-insights/backfill-product-post</loc><lastmod>{DD(30)}T00:00:00+00:00</lastmod></url>
+<url><loc>https://www.zscaler.com/blogs/product-insights/gap-product-post</loc><lastmod>{DD(44)}T00:00:00+00:00</lastmod></url>
 <url><loc>https://www.zscaler.com/blogs/cybersecurity-best-practices/backfill-best-practice</loc><lastmod>{DD(39)}T00:00:00+00:00</lastmod></url>
 <url><loc>https://www.zscaler.com/blogs/company-news/backfill-company-news</loc><lastmod>{DD(41)}T00:00:00+00:00</lastmod></url>
 <url><loc>https://www.zscaler.com/blogs/security-research/backfill-threat-post</loc><lastmod>{DD(41)}T00:00:00+00:00</lastmod></url>
 <url><loc>https://www.zscaler.com/blogs/customer-stories/backfill-customer-story</loc><lastmod>{DD(41)}T00:00:00+00:00</lastmod></url>
 <url><loc>https://www.zscaler.com/blogs/product-insights/old-post-re-edited</loc><lastmod>{DD(30)}T00:00:00+00:00</lastmod></url>
 </urlset>"""
+
+
+def section_feed(*items):
+    return "<?xml version=\"1.0\"?><rss version=\"2.0\"><channel><title>Section</title>" + "".join(
+        f"<item><title>{t}</title><link>{u}</link><description>{d}</description><pubDate>{D(days)}</pubDate></item>" for t, u, d, days in items) + "</channel></rss>"
+
+
+SECTION_FEEDS = {
+    # reaches back only 33 days: older product posts in the window come from the sitemap, page by page
+    "product-insights": section_feed(("Feed Product Post", "https://www.zscaler.com/blogs/product-insights/feed-product-post",
+                                      "This feed post explains ZDX alerting improvements for help desk teams across sites.", 33)),
+    "company-news": section_feed(("Backfill Company News", "https://www.zscaler.com/blogs/company-news/backfill-company-news",
+                                  "Zscaler opened a new office to support customers across the region, with engineering and support teams on site.", 42),
+                                 ("Old company news", "https://www.zscaler.com/blogs/company-news/old", "Old.", 400)),
+    "cybersecurity-best-practices": section_feed(("Backfill Best Practice", "https://www.zscaler.com/blogs/cybersecurity-best-practices/backfill-best-practice",
+                                                  "Five steps to zero trust: inventory your apps, connect users to apps and not networks, inspect all traffic, and minimize the attack surface.", 40),
+                                                 ("Old best practice", "https://www.zscaler.com/blogs/cybersecurity-best-practices/old", "Old.", 300)),
+}
 
 
 def page(title, date_text, body):
@@ -86,6 +105,7 @@ PAGES = {
     # backfill pages
     "https://www.zscaler.com/press/backfill-launch": page("Zscaler Launches Backfill Platform", LONG(38), "Zscaler launched the Backfill Platform for 300 customers."),
     "https://www.zscaler.com/blogs/product-insights/backfill-product-post": page("Backfill Product Post", LONG(39), "This post explains a ZIA feature with 12 new controls."),
+    "https://www.zscaler.com/blogs/product-insights/gap-product-post": page("Gap Product Post", LONG(45), "This post explains a ZPA feature that adds 4 new App Connector health checks for admins."),
     "https://www.zscaler.com/blogs/cybersecurity-best-practices/backfill-best-practice": page("Backfill Best Practice", LONG(40), "Five steps to zero trust: inventory your apps, connect users to apps and not networks, inspect all traffic, and minimize the attack surface."),
     "https://www.zscaler.com/blogs/company-news/backfill-company-news": page("Backfill Company News", LONG(42), "Zscaler opened a new office to support customers across the region, with engineering and support teams on site."),
     "https://www.zscaler.com/blogs/security-research/backfill-threat-post": page("Backfill Threat Post", LONG(42), "ThreatLabz research."),
@@ -136,6 +156,9 @@ def fake_get(url, timeout=0, **kw):
         if "/zpa/release-upgrade-summary" in url:
             return Resp(ZPA_FEED, ctype="text/xml")
         return Resp("", 404)
+    for sec, body in SECTION_FEEDS.items():
+        if url == refresh.sources.BLOG_SECTION_FEED.format(section=sec):
+            return Resp(body, ctype="text/xml")
     if url == refresh.sources.BLOG_FEED:
         return Resp(BLOG_FEED, ctype="text/xml")
     if url == refresh.sources.IR_FEED:
@@ -347,7 +370,8 @@ def test_backfill():
     assert not any("Threat" in t for t in titles), "no ThreatLabz in the backfill"
     assert not any("Customer Story" in t for t in titles) and not any("Re-edited" in t for t in titles)
     assert "Backfill Product Post" not in titles, "already on the site"
-    assert {"Backfill Best Practice", "Backfill Company News", "Zscaler Launches Backfill Platform"} <= set(titles)
+    assert {"Backfill Best Practice", "Backfill Company News", "Zscaler Launches Backfill Platform", "Feed Product Post", "Gap Product Post"} <= set(titles), titles
+    assert not any(t.startswith("Old ") for t in titles)
     assert sum(1 for t in titles if t.startswith("ZPA feature")) == 8, "a release note already on the site must not hide the others on the same page"
     assert not any(c["system"][0]["text"].startswith("You write one card") for c in fake.messages.calls[n_calls:]), "estimate writes nothing"
     assert not (tmp / "site" / "data" / "backfill-test.json").exists()
