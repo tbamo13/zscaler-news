@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-30T18:06:07+00:00",
+ "updated": "2026-12-03T05:38:03+00:00",
  "latestRun": {
   "id": "2026-11-30-1806",
   "windowStart": "2026-11-16",
@@ -795,142 +795,89 @@
   }
  ],
  "myClouds": {
-  "updated": "2026-11-30T18:06:07+00:00",
+  "updated": "2026-12-03T05:38:03+00:00",
+  "schema": 2,
   "clouds": [
    "zscalertwo.net",
    "zscalerthree.net",
    "private.zscaler.com",
    "zpatwo.net"
   ],
+  "datacenters": {
+   "primary": [
+    "New York III",
+    "New York IV"
+   ],
+   "secondary": [
+    "Chicago",
+    "Chicago II",
+    "Washington DC",
+    "Washington DC IV",
+    "Boston I"
+   ]
+  },
   "releases": [
    {
     "product": "ZIA",
     "cloud": "zscalertwo.net",
-    "lastDeployed": "2026-11-26",
+    "lastDeployed": "2026-12-01",
     "items": 1,
-    "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026?applicable_category=zscalertwo.net&deployment_date=2026-11-26"
+    "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026?applicable_category=zscalertwo.net&deployment_date=2026-12-01"
    },
    {
     "product": "ZIA",
     "cloud": "zscalerthree.net",
-    "lastDeployed": "2026-11-26",
+    "lastDeployed": "2026-12-01",
     "items": 1,
-    "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026?applicable_category=zscalerthree.net&deployment_date=2026-11-26"
+    "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026?applicable_category=zscalerthree.net&deployment_date=2026-12-01"
    },
    {
     "product": "ZPA",
     "cloud": "private.zscaler.com",
-    "lastDeployed": "2026-11-25",
-    "items": 1,
-    "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=private.zscaler.com&deployment_date=2026-11-25"
+    "lastDeployed": "2026-12-02",
+    "items": 2,
+    "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=private.zscaler.com&deployment_date=2026-12-02"
    },
    {
     "product": "ZPA",
     "cloud": "zpatwo.net",
-    "lastDeployed": "2026-11-25",
-    "items": 1,
-    "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=zpatwo.net&deployment_date=2026-11-25"
+    "lastDeployed": "2026-12-02",
+    "items": 2,
+    "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=zpatwo.net&deployment_date=2026-12-02"
    }
   ],
   "posts": [
    {
-    "id": "32861",
-    "title": "Bitbucket Scan Failures Affecting SSPM and/or Out-of-Band DLP",
-    "url": "https://trust.zscaler.com/zscaler.net/posts/32861",
-    "category": "Recent incident",
-    "status": "In Progress",
-    "start": "2026-11-23T21:00:00+00:00",
-    "end": null,
-    "published": "2026-11-23T21:29:54+00:00",
-    "clouds": [
-     "zscalertwo.net",
-     "zscalerthree.net"
-    ],
-    "datacenter": null,
-    "newYork": false,
-    "impact": "Customers using Zscaler’s Bitbucket integration may experience failures in SaaS Security Posture Management (SSPM) scans, out-of-band Data Loss Prevention (DLP) scans, or both. Affected scans may retu",
-    "summary": "Zscaler is investigating scan failures affecting its Bitbucket integration. The issue may affect SaaS Security Posture Management (SSPM) scans, out-of-band Data Loss Prevention (DLP) scans, or both.\nWe will continue to provide updates here as the investigation progresses. For detailed updates…"
-   },
-   {
-    "id": "32936",
-    "title": "Scheduled maintenance of Cloud Browser Isolation",
-    "url": "https://trust.zscaler.com/zscaler.net/posts/32936",
-    "category": "Scheduled maintenance",
-    "status": "Upcoming",
-    "start": "2026-12-02T20:00:00+00:00",
-    "end": "2026-12-02T22:00:00+00:00",
-    "published": "2026-11-27T11:45:40+00:00",
-    "clouds": [
-     "zscalertwo.net",
-     "zscalerthree.net",
-     "private.zscaler.com"
-    ],
-    "datacenter": null,
-    "newYork": false,
-    "impact": null,
-    "summary": "During the scheduled maintenance window, users will be unable to create or update Cloud Browser Isolation profiles. The ability to initiate new sessions may also be impacted. Active sessions will remain unaffected and will continue to function normally."
-   },
-   {
-    "id": "32926",
-    "title": "Experience Center Issue",
-    "url": "https://trust.zscaler.com/zscalerthree.net/posts/32926",
-    "category": "Recent incident",
-    "status": "Resolved",
-    "start": "2026-11-26T06:28:34+00:00",
-    "end": "2026-11-26T09:48:27+00:00",
-    "published": "2026-11-26T06:37:27+00:00",
-    "clouds": [
-     "zscalerthree.net"
-    ],
-    "datacenter": null,
-    "newYork": false,
-    "impact": "Customers accessing the Experience Center portal may experience slowness, with certain portal features taking longer than expected to load.",
-    "summary": "Zscaler is currently investigating reports of issues with its zscalerthree.net Cloud. We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your \nZscaler customer support portal (CSP).\n Status changes and…"
-   },
-   {
-    "id": "32931",
-    "title": "Jira and Confluence - SSPM and API CASB scanning stopped working",
-    "url": "https://trust.zscaler.com/zscaler.net/posts/32931",
+    "id": "32511",
+    "title": "Zscaler Virtual Service Edge: Policy and Configuration Connectivity Update",
+    "url": "https://trust.zscaler.com/zscaler.net/posts/32511",
     "category": "Advisory",
     "status": null,
     "start": null,
     "end": null,
-    "published": "2026-11-26T00:00:00+00:00",
+    "published": "2026-11-03T00:00:00+00:00",
     "clouds": [
      "zscalertwo.net",
      "zscalerthree.net"
     ],
     "datacenter": null,
+    "tier": "cloud",
     "newYork": false,
-    "impact": null,
-    "summary": "API CASB and SSPM scans for Jira and Confluence have failed and been interrupted since November 23, 2026, due to an upstream Atlassian authentication service outage.\nAlthough Atlassian has fully resolved their incident and their servers are back to normal, the interrupted connection has left…"
+    "impactText": null,
+    "summary": "Zscaler will update Zscaler Virtual Service Edge (formerly known as VZEN) deployments to strengthen service resiliency and improve the efficiency and reliability of policy and configuration delivery.\nThis advisory serves as advance notice in accordance with \nZscaler’s Service Continuity Policy\n…",
+    "section": "event",
+    "customerImpact": true,
+    "impactNote": "Complete any necessary firewall changes before the update deployment begins"
    },
    {
-    "id": "32846",
-    "title": "Administration UI and User Authentication Issues",
-    "url": "https://trust.zscaler.com/zscalertwo.net/posts/32846",
-    "category": "Recent incident",
-    "status": "Resolved",
-    "start": "2026-11-21T17:29:16+00:00",
-    "end": "2026-11-21T18:00:00+00:00",
-    "published": "2026-11-21T17:33:05+00:00",
-    "clouds": [
-     "zscalertwo.net"
-    ],
-    "datacenter": null,
-    "newYork": false,
-    "impact": "Customers may encounter issues with Administation UI login, Authentication, User Policies, Zscaler Client Connector portal, Device Registration,",
-    "summary": "Zscaler has detected an issue with the administration UI and user authentication on its zscalertwo.net Cloud. \nWe will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your \nZscaler customer support portal (CSP).\n…"
-   },
-   {
-    "id": "32841",
-    "title": "Zscaler update on NGNIX CVEs - NGINX2Root Flaws",
-    "url": "https://trust.zscaler.com/zscaler.net/posts/32841",
+    "id": "32571",
+    "title": "Phased Rollout of Client Connector app updates does not work for tenants with Authentication Service enabled for its users",
+    "url": "https://trust.zscaler.com/zscaler.net/posts/32571",
     "category": "Advisory",
     "status": null,
     "start": null,
     "end": null,
-    "published": "2026-11-21T00:00:00+00:00",
+    "published": "2026-11-06T00:00:00+00:00",
     "clouds": [
      "zscalertwo.net",
      "zscalerthree.net",
@@ -938,137 +885,13 @@
      "zpatwo.net"
     ],
     "datacenter": null,
+    "tier": "cloud",
     "newYork": false,
-    "impact": null,
-    "summary": "Zscaler is aware of \nCVE-2026-123007\n, \nCVE-2026-123633\n, \nCVE-2026-121810\n, \nCVE-2026-123634\n, and \nCVE-2026-113425\n, NGINX2Root Flaws in NGINX. \nOur Security and Engineering teams are investigating potential impact of NGINX2Root and associated downstream dependencies. We will update this post as…"
-   },
-   {
-    "id": "32811",
-    "title": "Addition to Global ZIA Service Edge IP Addresses",
-    "url": "https://trust.zscaler.com/zscaler.net/posts/32811",
-    "category": "Scheduled maintenance",
-    "status": "Completed",
-    "start": "2026-11-19T00:00:00+00:00",
-    "end": "2026-11-19T00:00:00+00:00",
-    "published": "2026-11-19T18:27:31+00:00",
-    "clouds": [
-     "zscalertwo.net",
-     "zscalerthree.net"
-    ],
-    "datacenter": null,
-    "newYork": false,
-    "impact": null,
-    "summary": "Dear Zscaler Customer,\nAs communicated in our email notification sent on\n\nNovember 18, 2026\n,\n Zscaler is allocating additional subnet ranges to support Global ZIA Service Edge infrastructure, enabling reliable and scalable connectivity across our cloud platform to meet growing customer demand…"
-   },
-   {
-    "id": "32801",
-    "title": "Zscaler Cloud Connector Administration UI Issue",
-    "url": "https://trust.zscaler.com/zscaler.net/posts/32801",
-    "category": "Recent incident",
-    "status": "Resolved",
-    "start": "2026-11-19T00:00:00+00:00",
-    "end": "2026-11-19T02:17:00+00:00",
-    "published": "2026-11-19T02:14:21+00:00",
-    "clouds": [
-     "zscalertwo.net",
-     "zscalerthree.net"
-    ],
-    "datacenter": null,
-    "newYork": false,
-    "impact": "Customers might face login issues with the Zscaler Cloud Connector Admin UI",
-    "summary": "We are investigating an issue with the cloud connector administration UI on our\n zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net Cloud. \nWe will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your…"
-   },
-   {
-    "id": "32791",
-    "title": "Reporting and Logging Issue",
-    "url": "https://trust.zscaler.com/zscaler.net/posts/32791",
-    "category": "Recent incident",
-    "status": "Resolved",
-    "start": "2026-11-18T22:54:00+00:00",
-    "end": "2026-11-19T04:20:00+00:00",
-    "published": "2026-11-18T23:36:28+00:00",
-    "clouds": [
-     "zscalertwo.net",
-     "zscalerthree.net"
-    ],
-    "datacenter": null,
-    "newYork": false,
-    "impact": "A subset of customers may experience delays or issues with logging and reporting.",
-    "summary": "Zscaler has detected an issue with Reporting and Logging on its zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net Cloud. \nA subset of customers may experience delays or issues with logging and reporting.\nWe will continue to provide updates here as the investigation progresses. For detailed…"
-   },
-   {
-    "id": "32766",
-    "title": "Additions to Zscaler Aggregate & Hub IP Address Ranges",
-    "url": "https://trust.zscaler.com/zscaler.net/posts/32766",
-    "category": "Scheduled maintenance",
-    "status": "Completed",
-    "start": "2027-01-16T00:00:00+00:00",
-    "end": "2027-01-16T00:00:00+00:00",
-    "published": "2026-11-18T00:59:21+00:00",
-    "clouds": [
-     "zscalertwo.net",
-     "zscalerthree.net"
-    ],
-    "datacenter": null,
-    "newYork": false,
-    "impact": null,
-    "summary": "Dear Zscaler Customer,\nIn accordance with \nZscaler Service Continuity Policy\n and per email notification sent on \nNovember 17, 2026\n, we would like to notify you of the additions to the Zscaler Hub IP Addresses and Zscaler Aggregate IP Address Ranges as listed below. These would be effective…"
-   },
-   {
-    "id": "32776",
-    "title": "ZIA Backup & Restore — Upcoming Change to Restore Window",
-    "url": "https://trust.zscaler.com/zscaler.net/posts/32776",
-    "category": "Advisory",
-    "status": null,
-    "start": null,
-    "end": null,
-    "published": "2026-11-18T00:00:00+00:00",
-    "clouds": [
-     "zscalertwo.net",
-     "zscalerthree.net"
-    ],
-    "datacenter": null,
-    "newYork": false,
-    "impact": null,
-    "summary": "ZIA Backup & Restore — Upcoming Change to Restore Window\nCategory: Informational / Upcoming Change\n\n| Service: Internet & SaaS: Backup & Restore\n\n| Clouds Affected: All ZIA clouds\nWhat:\nZscaler is introducing a 31-day rolling restore window for ZIA Backup & Restore. Restore points older than 31…"
-   },
-   {
-    "id": "32751",
-    "title": "Zscaler Update on CVE-2026-114938 - Java4Shell Flaw in OpenJDK",
-    "url": "https://trust.zscaler.com/zscaler.net/posts/32751",
-    "category": "Advisory",
-    "status": null,
-    "start": null,
-    "end": null,
-    "published": "2026-11-17T00:00:00+00:00",
-    "clouds": [
-     "zscalertwo.net",
-     "zscalerthree.net",
-     "private.zscaler.com",
-     "zpatwo.net"
-    ],
-    "datacenter": null,
-    "newYork": false,
-    "impact": null,
-    "summary": "Zscaler is aware of CVE-2026-114938, Java4Shell Flaw in OpenJDK. \nOur Security and Engineering teams are investigating potential impact of CVE-2026-114938 and associated downstream dependencies. We will update this post as new information emerges.\nZscaler recommends that customers patch affected…"
-   },
-   {
-    "id": "32681",
-    "title": "Microsoft 365 Service Disruption - Impact on Zscaler Email DLP",
-    "url": "https://trust.zscaler.com/zscaler.net/posts/32681",
-    "category": "Advisory",
-    "status": null,
-    "start": null,
-    "end": null,
-    "published": "2026-11-13T00:00:00+00:00",
-    "clouds": [
-     "zscalertwo.net",
-     "zscalerthree.net"
-    ],
-    "datacenter": null,
-    "newYork": false,
-    "impact": "Due to the ongoing Microsoft 365 service degradation, customers may experience delayed email delivery and request failures when releasing an email from Exchange Quarantine.",
-    "summary": "Impacted Zscaler Services:\nZscaler Email DLP with Exchange Online\nZscaler Actions:\nWe are actively monitoring Microsoft's official status page for updates\n.\nCustomer Action Required:\nNo action is required at this time. Service \ns\nhould\n automatically recover once Microsoft resolves the underlying…"
+    "impactText": null,
+    "summary": "It was discovered recently that there is a bug preventing Phased Rollout of Client Connector app updates from working, for tenants with Authentication Service enabled for their users. When the rollout type in the App Store Group Policy is set to Phased Rollout, the app updates are pushed to the…",
+    "section": "event",
+    "customerImpact": true,
+    "impactNote": "Phased Rollout updates pushed as if Mass Rollout was selected"
    },
    {
     "id": "32666",
@@ -1086,26 +909,101 @@
      "zpatwo.net"
     ],
     "datacenter": null,
+    "tier": "cloud",
     "newYork": false,
-    "impact": null,
-    "summary": "Ownership variable posture evaluation fails in Zscaler Client Connector on iOS after upgrade from v4.5.1 to v5.0.0 during ZPA re-authentication or after user login with Modern Experience UI enabled.\nWhat is the issue?:\nZscaler Client Connector on iOS has a known issue where the Ownership posture…"
+    "impactText": null,
+    "summary": "Ownership variable posture evaluation fails in Zscaler Client Connector on iOS after upgrade from v4.5.1 to v5.0.0 during ZPA re-authentication or after user login with Modern Experience UI enabled.\nWhat is the issue?:\nZscaler Client Connector on iOS has a known issue where the Ownership posture…",
+    "section": "event",
+    "customerImpact": true,
+    "impactNote": "iOS users won't be able to access private apps and internet destinations"
    },
    {
-    "id": "32626",
-    "title": "ZPA Service Maintenance",
-    "url": "https://trust.zscaler.com/private.zscaler.com/posts/32626",
-    "category": "Scheduled maintenance",
-    "status": "Completed",
-    "start": "2026-11-11T07:00:00+00:00",
-    "end": "2026-11-12T10:00:00+00:00",
-    "published": "2026-11-09T13:04:49+00:00",
+    "id": "32681",
+    "title": "Microsoft 365 Service Disruption - Impact on Zscaler Email DLP",
+    "url": "https://trust.zscaler.com/zscaler.net/posts/32681",
+    "category": "Advisory",
+    "status": null,
+    "start": null,
+    "end": null,
+    "published": "2026-11-13T00:00:00+00:00",
     "clouds": [
-     "private.zscaler.com"
+     "zscalertwo.net",
+     "zscalerthree.net"
     ],
     "datacenter": null,
+    "tier": "cloud",
     "newYork": false,
-    "impact": null,
-    "summary": "Zscaler is performing routine maintenance on ZPA services \nduring the scheduled maintenance windows between 11th Nov and 12th Nov\n to improve availability and resiliency.\nDoes this affect me?\nAdmins may see brief delays in ZPA Admin Portal data updates, including dashboards and diagnostic…"
+    "impactText": "Due to the ongoing Microsoft 365 service degradation, customers may experience delayed email delivery and request failures when releasing an email from Exchange Quarantine.",
+    "summary": "Impacted Zscaler Services:\nZscaler Email DLP with Exchange Online\nZscaler Actions:\nWe are actively monitoring Microsoft's official status page for updates\n.\nCustomer Action Required:\nNo action is required at this time. Service \ns\nhould\n automatically recover once Microsoft resolves the underlying…",
+    "section": "event",
+    "customerImpact": true,
+    "impactNote": "May experience delayed email delivery and request failures"
+   },
+   {
+    "id": "32776",
+    "title": "ZIA Backup & Restore — Upcoming Change to Restore Window",
+    "url": "https://trust.zscaler.com/zscaler.net/posts/32776",
+    "category": "Advisory",
+    "status": null,
+    "start": null,
+    "end": null,
+    "published": "2026-11-18T00:00:00+00:00",
+    "clouds": [
+     "zscalertwo.net",
+     "zscalerthree.net"
+    ],
+    "datacenter": null,
+    "tier": "cloud",
+    "newYork": false,
+    "impactText": null,
+    "summary": "ZIA Backup & Restore — Upcoming Change to Restore Window\nCategory: Informational / Upcoming Change\n\n| Service: Internet & SaaS: Backup & Restore\n\n| Clouds Affected: All ZIA clouds\nWhat:\nZscaler is introducing a 31-day rolling restore window for ZIA Backup & Restore. Restore points older than 31…",
+    "section": "event",
+    "customerImpact": true,
+    "impactNote": "Restore points older than 31 days will no longer be available"
+   },
+   {
+    "id": "32861",
+    "title": "Bitbucket Scan Failures Affecting SSPM and/or Out-of-Band DLP",
+    "url": "https://trust.zscaler.com/zscaler.net/posts/32861",
+    "category": "Recent incident",
+    "status": "In Progress",
+    "start": "2026-11-23T21:00:00+00:00",
+    "end": null,
+    "published": "2026-11-23T21:29:54+00:00",
+    "clouds": [
+     "zscalertwo.net",
+     "zscalerthree.net"
+    ],
+    "datacenter": null,
+    "tier": "cloud",
+    "newYork": false,
+    "impactText": "Customers using Zscaler’s Bitbucket integration may experience failures in SaaS Security Posture Management (SSPM) scans, out-of-band Data Loss Prevention (DLP) scans, or both. Affected scans may return incomplete results or no results.",
+    "summary": "Zscaler is investigating scan failures affecting its Bitbucket integration. The issue may affect SaaS Security Posture Management (SSPM) scans, out-of-band Data Loss Prevention (DLP) scans, or both.\nWe will continue to provide updates here as the investigation progresses. For detailed updates…",
+    "section": "event",
+    "customerImpact": true,
+    "impactNote": "Failures in SSPM scans, out-of-band DLP scans, or both"
+   },
+   {
+    "id": "32931",
+    "title": "Jira and Confluence - SSPM and API CASB scanning stopped working",
+    "url": "https://trust.zscaler.com/zscaler.net/posts/32931",
+    "category": "Advisory",
+    "status": null,
+    "start": null,
+    "end": null,
+    "published": "2026-11-26T00:00:00+00:00",
+    "clouds": [
+     "zscalertwo.net",
+     "zscalerthree.net"
+    ],
+    "datacenter": null,
+    "tier": "cloud",
+    "newYork": false,
+    "impactText": null,
+    "summary": "API CASB and SSPM scans for Jira and Confluence have failed and been interrupted since November 23, 2026, due to an upstream Atlassian authentication service outage.\nAlthough Atlassian has fully resolved their incident and their servers are back to normal, the interrupted connection has left…",
+    "section": "event",
+    "customerImpact": true,
+    "impactNote": "Scans interrupted; customers must re-authorize their Jira and Confluence connectors"
    },
    {
     "id": "32611",
@@ -1123,9 +1021,61 @@
      "zpatwo.net"
     ],
     "datacenter": null,
+    "tier": "cloud",
     "newYork": false,
-    "impact": null,
-    "summary": "Zscaler is aware of CVE-2026-98432 impacting the Linux Kernel. This vulnerability does not impact cloud platforms or distributed software using Zscaler OS (ZSOS). Zscaler has fixed or is in the process of patching the Linux-based systems that we manage. \nZscaler recommends that customers keep…"
+    "impactText": null,
+    "summary": "Zscaler is aware of CVE-2026-98432 impacting the Linux Kernel. This vulnerability does not impact cloud platforms or distributed software using Zscaler OS (ZSOS). Zscaler has fixed or is in the process of patching the Linux-based systems that we manage. \nZscaler recommends that customers keep…",
+    "section": "security",
+    "customerImpact": false,
+    "impactNote": null
+   },
+   {
+    "id": "32751",
+    "title": "Zscaler Update on CVE-2026-114938 - Java4Shell Flaw in OpenJDK",
+    "url": "https://trust.zscaler.com/zscaler.net/posts/32751",
+    "category": "Advisory",
+    "status": null,
+    "start": null,
+    "end": null,
+    "published": "2026-11-17T00:00:00+00:00",
+    "clouds": [
+     "zscalertwo.net",
+     "zscalerthree.net",
+     "private.zscaler.com",
+     "zpatwo.net"
+    ],
+    "datacenter": null,
+    "tier": "cloud",
+    "newYork": false,
+    "impactText": null,
+    "summary": "Zscaler is aware of CVE-2026-114938, Java4Shell Flaw in OpenJDK. \nOur Security and Engineering teams are investigating potential impact of CVE-2026-114938 and associated downstream dependencies. We will update this post as new information emerges.\nZscaler recommends that customers patch affected…",
+    "section": "security",
+    "customerImpact": false,
+    "impactNote": null
+   },
+   {
+    "id": "32841",
+    "title": "Zscaler update on NGNIX CVEs - NGINX2Root Flaws",
+    "url": "https://trust.zscaler.com/zscaler.net/posts/32841",
+    "category": "Advisory",
+    "status": null,
+    "start": null,
+    "end": null,
+    "published": "2026-11-21T00:00:00+00:00",
+    "clouds": [
+     "zscalertwo.net",
+     "zscalerthree.net",
+     "private.zscaler.com",
+     "zpatwo.net"
+    ],
+    "datacenter": null,
+    "tier": "cloud",
+    "newYork": false,
+    "impactText": null,
+    "summary": "Zscaler is aware of \nCVE-2026-123007\n, \nCVE-2026-123633\n, \nCVE-2026-121810\n, \nCVE-2026-123634\n, and \nCVE-2026-113425\n, NGINX2Root Flaws in NGINX. \nOur Security and Engineering teams are investigating potential impact of NGINX2Root and associated downstream dependencies. We will update this post as…",
+    "section": "security",
+    "customerImpact": false,
+    "impactNote": null
    }
   ]
  }
