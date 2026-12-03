@@ -84,7 +84,8 @@ jobs:
       - name: Update the pull request
         run: |
           name="${{ steps.win.outputs.name }}"
-          git add runs/backfill site/data
+          git checkout -- runs/backfill/page-dates.json 2>/dev/null || true   # shared file: never changed by a month's PR (no merge conflicts)
+          git add "runs/backfill/$name-"* site/data
           git commit -m "Backfill $MONTH: $STAGE" || true
           git push -u origin "$BRANCH"
           body="runs/backfill/$name-report.md"
