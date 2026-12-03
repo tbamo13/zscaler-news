@@ -90,6 +90,7 @@ BLOG_PATH_CATEGORY = {
     "security-research": "threatlabz",
 }
 BACKFILL_BLOG_SECTIONS = ("product-insights", "company-news", "cybersecurity-best-practices")
+BLOG_SECTION_FEED = "https://www.zscaler.com/blogs/feeds/{section}"  # each section's own feed: its 50 latest posts
 BLOG_PATH = "/blogs/"
 
 IR_FEED = "https://ir.zscaler.com/rss/news-releases.xml"  # press releases (blocks cloud IPs with HTTP 403; kept as a backup)

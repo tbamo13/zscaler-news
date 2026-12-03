@@ -59,8 +59,11 @@ jobs:
         run: |
           branch="backfill/${{ steps.win.outputs.name }}"
           echo "BRANCH=$branch" >> "$GITHUB_ENV"
+          git config user.name "zscaler-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if git ls-remote --exit-code --heads origin "$branch" >/dev/null; then
             git switch "$branch"
+            git merge --no-edit origin/main   # always run the latest scripts from main
           elif [ "$STAGE" = "write" ]; then
             echo "Run the estimate step for $MONTH first." >> "$GITHUB_STEP_SUMMARY"; exit 1
           else
@@ -81,9 +84,8 @@ jobs:
       - name: Update the pull request
         run: |
           name="${{ steps.win.outputs.name }}"
-          git config user.name "zscaler-news-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add runs/backfill site/data
+          git checkout -- runs/backfill/page-dates.json 2>/dev/null || true   # shared file: never changed by a month's PR (no merge conflicts)
+          git add "runs/backfill/$name-"* site/data
           git commit -m "Backfill $MONTH: $STAGE" || true
           git push -u origin "$BRANCH"
           body="runs/backfill/$name-report.md"
