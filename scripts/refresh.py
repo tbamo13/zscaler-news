@@ -296,7 +296,12 @@ def item_key(url: str, title: str) -> str:
 
 def read_feed(url: str):
     try:
-        r = SESSION.get(url, timeout=60)
+        for attempt in range(3):  # zscaler.com (Cloudflare) answers 429 to bursts: wait and retry
+            r = SESSION.get(url, timeout=60)
+            if r.status_code != 429 or attempt == 2:
+                break
+            ra = r.headers.get("Retry-After", "")
+            time.sleep(int(ra) if ra.isdigit() and int(ra) <= 120 else 30 * (attempt + 1))
         if r.status_code != 200:
             return None, f"HTTP {r.status_code}"
         f = feedparser.parse(r.content)
