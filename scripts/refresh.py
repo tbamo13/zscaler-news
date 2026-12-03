@@ -235,10 +235,20 @@ def press_title(page: str, url: str) -> str:
     return urlparse(url).path.rstrip("/").rsplit("/", 1)[-1].replace("-", " ").capitalize()
 
 
+FETCH_FAILED: list[str] = []
+
+
 def fetch_page_text(url: str) -> str:
     try:
-        r = SESSION.get(url, timeout=40)
+        for attempt in range(4):  # zscaler.com (Cloudflare) answers 429 to bursts: wait and retry before giving up
+            r = SESSION.get(url, timeout=40)
+            if r.status_code not in (403, 429, 500, 502, 503, 504) or attempt == 3:
+                break
+            ra = r.headers.get("Retry-After", "")
+            time.sleep(int(ra) if ra.isdigit() and int(ra) <= 120 else (30, 60, 90)[attempt] if r.status_code == 429 else 5 * (attempt + 1))
         if r.status_code != 200 or "html" not in r.headers.get("content-type", ""):
+            if r.status_code != 404:
+                FETCH_FAILED.append(f"{url} ({r.status_code})")
             return ""
         soup = BeautifulSoup(r.text, "html.parser")
         og = soup.find("meta", attrs={"property": "og:title"})
@@ -250,7 +260,8 @@ def fetch_page_text(url: str) -> str:
             t.decompose()
         main = soup.find("article") or soup.find("main") or soup.body or soup
         return clean_text(str(main))[:SOURCE_CHARS * 2]
-    except requests.RequestException:
+    except requests.RequestException as ex:
+        FETCH_FAILED.append(f"{url} ({type(ex).__name__})")
         return ""
 
 
@@ -273,8 +284,10 @@ def deploy_date(link: str) -> dt.date | None:
 
 
 def norm_url(url: str) -> str:
+    """Same page, ignoring www. and a trailing slash. The query string is kept: every help.zscaler.com release note
+    shares one page path and differs only by its ?deployment_date=...&id=..."""
     u = urlparse((url or "").strip())
-    return (u.netloc.lower().replace("www.", "") + u.path.rstrip("/")).lower()
+    return (u.netloc.lower().replace("www.", "") + u.path.rstrip("/")).lower() + (("?" + u.query) if u.query else "")
 
 
 def item_key(url: str, title: str) -> str:
@@ -354,11 +367,12 @@ def collect(since: dt.date, until: dt.date, seen: dict) -> tuple[list[dict], lis
     # press releases from zscaler.com (sitemap -> each page's own publish date)
     n0 = len(out)
     try:
-        pages = sitemap_pages(since, lambda loc: sources.PRESS_PATH in loc and not loc.rstrip("/").endswith("/featured"), sources.PRESS_MAX_PAGES)
+        pages, listed = sitemap_pages(since, lambda loc: sources.PRESS_PATH in loc and not loc.rstrip("/").endswith("/featured"),
+                                      sources.PRESS_MAX_PAGES, until=until, cache=load_json(page_dates_file(), {}))
         for loc, page, pub in pages:
             add(source="press", category="corporate", product="", title=PAGE_TITLE.get(loc) or press_title(page, loc), url=loc, date=pub,
                 feed_text=page[:1500])
-        log.append(f"- Press releases (zscaler.com/press): {len(out) - n0} new ({len(pages)} recently edited pages checked)")
+        log.append(f"- Press releases (zscaler.com/press): {len(out) - n0} new ({listed} recently edited pages checked)")
     except Exception as ex:
         log.append(f"- Press releases (zscaler.com/press): not read ({type(ex).__name__})")
 
@@ -379,11 +393,19 @@ def collect(since: dt.date, until: dt.date, seen: dict) -> tuple[list[dict], lis
     return out, log
 
 
-def sitemap_pages(since: dt.date, want, max_pages: int, workers: int = 6) -> list[tuple[str, str, dt.date | None]]:
-    """zscaler.com sitemap -> pages edited since `since` that match `want(loc)`; each page is opened to read its own
-    publish date (the first full date on the page), because the sitemap's lastmod also changes when old pages are edited."""
+def page_dates_file() -> Path:
+    """Publish dates already read, so later backfill months skip those pages."""
+    return RUNS / "backfill" / "page-dates.json"
+
+
+def sitemap_pages(since: dt.date, want, max_pages: int, until: dt.date | None = None, pause: float = 1.0,
+                  cache: dict | None = None) -> tuple[list[tuple[str, str, dt.date | None]], int]:
+    """zscaler.com sitemap -> pages edited since `since` that match `want(loc)`. Each page is opened to read its own
+    publish date (the first full date on the page), because the sitemap's lastmod also changes when old pages are edited.
+    Pages are read one at a time with a pause (Cloudflare throttles bursts). `cache` maps url -> [lastmod, date]: a page
+    whose lastmod hasn't changed is only re-read when its known date falls inside the window.
+    Returns (pages published inside the window with their text, number of pages listed)."""
     import xml.etree.ElementTree as ETree
-    from concurrent.futures import ThreadPoolExecutor
     r = SESSION.get(sources.SITEMAP, timeout=60)
     r.raise_for_status()
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
@@ -391,17 +413,24 @@ def sitemap_pages(since: dt.date, want, max_pages: int, workers: int = 6) -> lis
             for u in ETree.fromstring(r.content).findall("s:url", ns)]
     recent = sorted([(loc, lm) for loc, lm in rows if want(loc) and lm and lm >= since.isoformat()],
                     key=lambda x: x[1], reverse=True)[:max_pages]
-
-    def one(loc):
+    until = until or dt.date.today()
+    cache = cache if cache is not None else {}
+    out = []
+    for loc, lm in recent:
+        known = cache.get(loc)
+        if known and known[0] == lm and known[1] and not (since.isoformat() <= known[1] <= until.isoformat()):
+            continue  # already know it was published outside the window
         page = fetch_page_text(loc)
+        time.sleep(pause)
         if not page:
-            return loc, "", None
+            continue
         PAGE_CACHE[loc] = page
         ds = date_strings_full(page)
-        return loc, page, (ds[0] if ds else None)
-
-    with ThreadPoolExecutor(workers) as ex:
-        return [x for x in ex.map(one, [loc for loc, _ in recent]) if x[1]]
+        pub = ds[0] if ds else None
+        cache[loc] = [lm, pub.isoformat() if pub else None]
+        if pub and since <= pub <= until:
+            out.append((loc, page, pub))
+    return out, len(recent)
 
 
 def collect_backfill(since: dt.date, until: dt.date, skip_ids: set) -> tuple[list[dict], list[str]]:
@@ -443,22 +472,30 @@ def collect_backfill(since: dt.date, until: dt.date, skip_ids: set) -> tuple[lis
         seg = urlparse(loc).path.strip("/").split("/")
         return seg[1] if len(seg) > 2 and seg[0] == "blogs" else ""
 
-    n = len(out)
-    pages = sitemap_pages(since, lambda loc: blog_section(loc) in sources.BACKFILL_BLOG_SECTIONS, sources.BACKFILL_MAX_PAGES)
+    cache = load_json(page_dates_file(), {})
+    n, f0 = len(out), len(FETCH_FAILED)
+    pages, listed = sitemap_pages(since, lambda loc: blog_section(loc) in sources.BACKFILL_BLOG_SECTIONS, sources.BACKFILL_MAX_PAGES,
+                                  until=until, cache=cache)
     for loc, page, pub in pages:
         sec = blog_section(loc)
         add(source="blog", category=sources.BLOG_PATH_CATEGORY[sec], product="", title=PAGE_TITLE.get(loc) or press_title(page, loc),
             url=loc, date=pub, feed_text=page[:1500], blog_section=sec)
     log.append(f"- Zscaler blogs ({', '.join(sources.BACKFILL_BLOG_SECTIONS)}): {len(out) - n} in the window "
-               f"({len(pages)} pages edited since {since:%B %d} were opened to read their publish dates)")
+               f"({listed} pages edited since {since:%B %d} checked for their publish dates; {len(FETCH_FAILED) - f0} could not be read)")
 
-    n = len(out)
-    pages = sitemap_pages(since, lambda loc: sources.PRESS_PATH in loc and not loc.rstrip("/").endswith("/featured"), sources.BACKFILL_MAX_PAGES)
+    n, f0 = len(out), len(FETCH_FAILED)
+    pages, listed = sitemap_pages(since, lambda loc: sources.PRESS_PATH in loc and not loc.rstrip("/").endswith("/featured"),
+                                  sources.BACKFILL_MAX_PAGES, until=until, cache=cache)
     for loc, page, pub in pages:
         add(source="press", category="corporate", product="", title=PAGE_TITLE.get(loc) or press_title(page, loc), url=loc, date=pub,
             feed_text=page[:1500])
-    log.append(f"- Press releases (zscaler.com/press): {len(out) - n} in the window ({len(pages)} pages checked)")
+    log.append(f"- Press releases (zscaler.com/press): {len(out) - n} in the window ({listed} pages checked; {len(FETCH_FAILED) - f0} could not be read)")
+    page_dates_file().parent.mkdir(parents=True, exist_ok=True)
+    page_dates_file().write_text(json.dumps(cache, indent=0, sort_keys=True), encoding="utf-8")
     log.append(f"- GovCloud items ignored: {gov[0]}")
+    if FETCH_FAILED:
+        log.append(f"- ⚠️ {len(FETCH_FAILED)} zscaler.com pages could not be read, so items on them may be missing: "
+                   + "; ".join(FETCH_FAILED[:10]) + (" …" if len(FETCH_FAILED) > 10 else ""))
     return out, log
 
 

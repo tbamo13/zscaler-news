@@ -335,7 +335,9 @@ def test_backfill():
     # existing weekly item must not be duplicated by the backfill
     news = json.loads(refresh.NEWS.read_text())
     news["items"] = [{"id": "x", "title": "Backfill Product Post", "url": "https://www.zscaler.com/blogs/product-insights/backfill-product-post/",
-                      "published": DD(31), "category": "announcements", "check": {"note": ""}}]
+                      "published": DD(31), "category": "announcements", "check": {"note": ""}},
+                     {"id": "y", "title": "Another ZPA note already on the site", "category": "release-notes", "check": {"note": ""}, "published": DD(2),
+                      "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=private.zscaler.com&deployment_date=2026-12-01&id=other"}]
     refresh.NEWS.write_text(json.dumps(news))
     n_calls = len(fake.messages.calls)
     assert run("--backfill", since, until, "--stage", "estimate", "--name", "test") == 0
@@ -346,6 +348,7 @@ def test_backfill():
     assert not any("Customer Story" in t for t in titles) and not any("Re-edited" in t for t in titles)
     assert "Backfill Product Post" not in titles, "already on the site"
     assert {"Backfill Best Practice", "Backfill Company News", "Zscaler Launches Backfill Platform"} <= set(titles)
+    assert sum(1 for t in titles if t.startswith("ZPA feature")) == 8, "a release note already on the site must not hide the others on the same page"
     assert not any(c["system"][0]["text"].startswith("You write one card") for c in fake.messages.calls[n_calls:]), "estimate writes nothing"
     assert not (tmp / "site" / "data" / "backfill-test.json").exists()
     rep = (refresh.RUNS / "backfill" / "test-report.md").read_text()
