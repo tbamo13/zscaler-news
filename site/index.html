@@ -39,15 +39,15 @@
     <h1 id="weekTitle">Zscaler News &amp; Updates</h1>
     <p class="lede" id="weekLede">Product updates, corporate news, threat insights and data center alerts, straight from Zscaler's own sources.</p>
     <div class="stats" id="weekStats"></div>
-    <div class="hl-grid" id="highlights"></div>
+    <div class="hl-weeks" id="highlights"></div>
   </section>
 
   <section id="compSection" aria-labelledby="compTitle" hidden>
     <div class="sec-head">
       <div>
         <p class="eyebrow">Competitive edge</p>
-        <h2 id="compTitle">Updates that matter against Palo Alto</h2>
-        <p>Bigger updates with clear competitive value. Statements about Palo Alto link to Palo Alto's own site.</p>
+        <h2 id="compTitle">Competitive notes from Zscaler's own posts</h2>
+        <p>Only where Zscaler's source itself compares vendors or approaches. Nothing here goes beyond what the source says.</p>
       </div>
     </div>
     <div class="comp-row" id="compRow"></div>
@@ -95,18 +95,27 @@
         <div class="sec-head">
           <div>
             <p class="eyebrow">Your customers' clouds</p>
-            <h2 id="cloudTitle">Your clouds &amp; New York data centers</h2>
-            <p id="cloudSub">Maintenance, incidents and advisories from Zscaler's Trust portal, plus the latest release deployed to each cloud.</p>
+            <h2 id="cloudTitle">Your clouds &amp; data centers</h2>
+            <p id="cloudSub">From Zscaler's Trust portal, filtered to your clouds and data centers, plus the latest release deployed to each cloud.</p>
           </div>
           <div class="cloud-chips" id="cloudChips"></div>
         </div>
         <div class="cloud-panel">
           <div class="rel-grid" id="relGrid"></div>
+        </div>
+        <div class="cloud-panel">
+          <h3 class="dc-h">Events that matter <span id="eventCount"></span></h3>
+          <p class="dc-sub">New York III and IV: downtime maintenance, performance and capacity updates, and anything that could affect customers. Chicago, Washington DC and Boston: major issues only. Open items stay until Zscaler closes them.</p>
           <ul class="trust-list" id="trustList"></ul>
           <div class="cloud-foot">
             <button class="linkbtn" type="button" id="trustMore" hidden>Show all</button>
-            <span id="cloudLive"></span>
           </div>
+        </div>
+        <div class="cloud-panel">
+          <h3 class="dc-h">Security Trust Posts <span id="securityCount"></span></h3>
+          <p class="dc-sub">Zscaler's security advisories for your clouds from the last 30 days.</p>
+          <ul class="trust-list" id="securityList"></ul>
+          <div class="cloud-foot"><span id="cloudLive"></span></div>
         </div>
       </section>
       <div class="feed" id="feed"></div>
@@ -116,7 +125,7 @@
 
 <footer>
   <div class="wrap">
-    <span>Sources: Zscaler-authored sites only (help.zscaler.com, zscaler.com, ir.zscaler.com, trust.zscaler.com). Competitive statements about Palo Alto link to paloaltonetworks.com.</span>
+    <span>Sources: Zscaler-authored sites only (help.zscaler.com, zscaler.com, ir.zscaler.com, trust.zscaler.com).</span>
     <span>Summaries are AI-written and checked against each source before publishing. Always confirm details at the linked source before sharing externally.</span>
   </div>
 </footer>

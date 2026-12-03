@@ -32,11 +32,7 @@
     "After deployment, users receive real-time feedback about policy violations within the Outlook app or when using Exchange Online."
    ],
    "applies": "Example: A compliance team could configure Outbound Email DLP policy rules for its Exchange tenant so that an employee drafting an email with sensitive content in Outlook gets real-time policy feedback before the message is sent, and then review those events in Email DLP Insights Logs.",
-   "competitive": {
-    "line": "Zscaler now extends its DLP to outbound email with a SaaS-based Outlook add-in that enforces Outbound Email DLP policies inline and in real time before messages leave the inbox, configured in the Zscaler Admin Console and visible in Email DLP Insights Logs.",
-    "sourceUrl": null,
-    "sourceTitle": null
-   },
+   "competitive": null,
    "check": {
     "status": "verified",
     "note": "Fact-checked. "
@@ -67,11 +63,7 @@
     "The Endpoint Sandbox integration intercepts unknown .exe files (e.g., from USB drives, Bluetooth or AirDrop) prior to execution and submits them to the Zscaler Cloud Sandbox."
    ],
    "applies": "Example: A security team that currently bypasses SSL inspection by destination domain for certificate-pinned developer tools could instead write a rule that bypasses inspection only for signed developer tools with zero critical CVEs, while blocking outbound access from unsanctioned desktop AI agents.",
-   "competitive": {
-    "line": "With Zscaler Endpoint Context, customers already running Zscaler Client Connector v4.8+ with Z-Tunnel 2.0 can make their ZIA SSL/TLS Inspection, DNS and Advanced Firewall policies process-aware without deploying a new kernel sensor.",
-    "sourceUrl": null,
-    "sourceTitle": null
-   },
+   "competitive": null,
    "check": {
     "status": "verified",
     "note": "Fact-checked. "
@@ -101,11 +93,7 @@
     "Zscaler will unveil new Security for AI innovations at a launch event on December 9, 2026 at 1:00PM ET."
    ],
    "applies": "Example: A European enterprise evaluating Mistral models under strict data sovereignty requirements might ask its Zscaler team how Security for AI, delivered through the sovereign Zero Trust Exchange in Europe, integrates with Mistral.",
-   "competitive": {
-    "line": "In a Palo Alto Networks conversation, Zscaler can point to its direct collaborations with frontier AI providers Anthropic and Mistral, including Claude Mythos 5.1 powering the planned Exploit Paths capability in Endpoint AI Security and a Mistral integration through its sovereign Zero Trust Exchange in Europe.",
-    "sourceUrl": null,
-    "sourceTitle": null
-   },
+   "competitive": null,
    "check": {
     "status": "verified",
     "note": "Fact-checked. "
@@ -169,42 +157,6 @@
    }
   },
   {
-   "id": "76910975777c8afe",
-   "runId": "2026-11-30-1806",
-   "category": "advisories",
-   "section": null,
-   "products": [
-    "ZIA"
-   ],
-   "title": "ZIA Backup & Restore — Upcoming Change to Restore Window",
-   "url": "https://trust.zscaler.com/zscaler.net/posts/32776",
-   "sourceName": "trust.zscaler.com",
-   "published": "2026-11-18",
-   "added": "2026-11-30T18:06:07+00:00",
-   "highlight": true,
-   "summary": "Zscaler is introducing a 31-day rolling restore window for ZIA Backup & Restore, effective Jan 4th, 2027: restore points older than 31 days, including Golden Restore Points, will no longer be available for restore. The total restore point limit stays unchanged at 12.",
-   "clouds": [
-    "zscaler.net",
-    "zscalerone.net",
-    "zscalertwo.net",
-    "zscloud.net",
-    "zscalerthree.net"
-   ],
-   "bullets": [
-    "Restore will only be possible from restore points created within the last 31 days. This applies to manual, weekly scheduled, monthly scheduled and golden restore points, with no exception by type.",
-    "The limit is unchanged: a maximum of 12 restore points per organization, manual and scheduled combined. Only one restore point can be marked as golden.",
-    "Any restore point older than 31 days as of the effective date will no longer be available for restore. To keep a current rollback point or Golden Restore Point, create a new restore point (and mark it as Golden if needed) before go-live.",
-    "Restore points are managed in the Experience Center via Internet & SaaS → Administration → Backup & Restore. Zscaler suggests creating the restore points you need to keep at least 2 weeks before the effective date.",
-    "The change does not affect day-to-day ZIA policy configuration, traffic inspection or security enforcement. Only the Backup & Restore retention window is changing."
-   ],
-   "applies": "Example: an administrator whose Golden Restore Point is several months old creates a new restore point and marks it as Golden before Jan 4th, 2027, so a known-good rollback point stays restorable.",
-   "competitive": null,
-   "check": {
-    "status": "verified",
-    "note": "Fact-checked. "
-   }
-  },
-  {
    "id": "5284c860b0991769",
    "runId": "2026-11-30-1806",
    "category": "announcements",
@@ -215,7 +167,7 @@
    "sourceName": "zscaler.com",
    "published": "2026-11-25",
    "added": "2026-11-30T18:06:07+00:00",
-   "highlight": false,
+   "highlight": true,
    "summary": "Zscaler published the conclusion of its six-part blog series \"How SASE Vendors Design their Solution\" (November 25, 2026, by Joe Arra and Julian Weinberger). It summarizes five architectural principles the authors say separate a true, high-performance SASE platform from stitched-together solutions, and offers three questions to ask SASE vendors during an evaluation.",
    "clouds": null,
    "bullets": [
@@ -227,9 +179,8 @@
    ],
    "applies": "Example: A security team comparing SASE vendors could put the three questions from this post into its RFP to compare data paths, peering, and outage behavior side by side.",
    "competitive": {
-    "line": "In a Palo Alto Networks evaluation, this series gives the customer an architecture-focused checklist (data path diagrams, ASN/BGP peering ownership, and data plane autonomy during a control plane outage) that moves the discussion beyond a feature-by-feature comparison.",
-    "sourceUrl": null,
-    "sourceTitle": null
+    "line": "This series gives the customer an architecture-focused checklist (data path diagrams, ASN/BGP peering ownership, and data plane autonomy during a control plane outage) that moves the discussion beyond a feature-by-feature comparison.",
+    "sourceUrl": null
    },
    "check": {
     "status": "verified",
@@ -247,7 +198,7 @@
    "sourceName": "zscaler.com",
    "published": "2026-11-23",
    "added": "2026-11-30T18:06:07+00:00",
-   "highlight": false,
+   "highlight": true,
    "summary": "Part 5 of a Zscaler blog series by Joe Arra and Julian Weinberger, published November 23, 2026, argues that a SASE platform's ability to survive outages depends on strictly separating the data plane from the control plane. It contrasts this with architectures that have interdependencies between the two.",
    "clouds": null,
    "bullets": [
@@ -259,9 +210,8 @@
    ],
    "applies": "Example: A customer evaluating SASE vendors could use this post to ask each vendor what happens to traffic enforcement and logging if the management console goes down, and to decide whether endpoint agents should be set to Fail-Open or Fail-Closed.",
    "competitive": {
-    "line": "In a Palo Alto Networks conversation, this Zscaler blog gives an outage-resilience checklist to steer the evaluation toward architecture: data plane and control plane separation, locally cached policy enforcement, automated agent failover, and Private Service Edge offline survivability.",
-    "sourceUrl": null,
-    "sourceTitle": null
+    "line": "This Zscaler blog gives an outage-resilience checklist to steer the evaluation toward architecture: data plane and control plane separation, locally cached policy enforcement, automated agent failover, and Private Service Edge offline survivability.",
+    "sourceUrl": null
    },
    "check": {
     "status": "verified",
@@ -291,9 +241,8 @@
    ],
    "applies": "Example: During a SASE proof of concept, a customer could compare vendors on complete Layer 7 transaction times measured with SSL/TLS decryption enabled, rather than on sub-10-millisecond ping reports to a POP.",
    "competitive": {
-    "line": "In a Palo Alto Networks evaluation, Zscaler can encourage the customer to benchmark with full SSL/TLS decryption enabled and to measure complete Layer 7 transaction time, which this blog positions as the true test of a SASE engine's efficiency.",
-    "sourceUrl": null,
-    "sourceTitle": null
+    "line": "Zscaler can encourage the customer to benchmark with full SSL/TLS decryption enabled and to measure complete Layer 7 transaction time, which this blog positions as the true test of a SASE engine's efficiency.",
+    "sourceUrl": null
    },
    "check": {
     "status": "verified",
@@ -325,9 +274,8 @@
    ],
    "applies": "Example: A customer whose team is working through another emergency VPN patch window could use the blog's failure-mode comparison to frame a discussion about moving private application access to ZPA.",
    "competitive": {
-    "line": "In a Palo Alto Networks conversation, ZPA moves the discussion away from patching an exposed gateway: App Connectors make only inside-out connections with no public IPs or exposed DMZ gateways, and access is brokered per user and per application through the cloud-delivered Zscaler Zero Trust Exchange.",
-    "sourceUrl": null,
-    "sourceTitle": null
+    "line": "ZPA moves the discussion away from patching an exposed gateway: App Connectors make only inside-out connections with no public IPs or exposed DMZ gateways, and access is brokered per user and per application through the cloud-delivered Zscaler Zero Trust Exchange.",
+    "sourceUrl": null
    },
    "check": {
     "status": "verified",
@@ -357,9 +305,8 @@
    ],
    "applies": "Example: A manufacturer with a remote plant running latency-sensitive industrial control systems could use this post to frame why it wants local enforcement that is managed from the same cloud console as its other sites.",
    "competitive": {
-    "line": "This post gives a Zscaler-authored checklist for judging any vendor's hybrid design (same software stack on-premises, one cloud console, offline enforcement of last known policy) that can be used to frame on-premises requirements in a Palo Alto Networks conversation.",
-    "sourceUrl": null,
-    "sourceTitle": null
+    "line": "This post gives a Zscaler-authored checklist for judging any vendor's hybrid design (same software stack on-premises, one cloud console, offline enforcement of last known policy) that can be used to frame on-premises requirements.",
+    "sourceUrl": null
    },
    "check": {
     "status": "verified",
@@ -379,7 +326,7 @@
    "sourceName": "help.zscaler.com",
    "published": "2026-11-26",
    "added": "2026-11-30T18:06:07+00:00",
-   "highlight": false,
+   "highlight": true,
    "summary": "A ZIA release note deployed November 26, 2026 describes an mTLS Inspection Policy Enhancement. When configuring advanced settings, admins can enable the mTLS Inspection policy and select the URL categories it applies to.",
    "clouds": null,
    "bullets": [
@@ -389,42 +336,6 @@
     "Further detail is in the Zscaler help article \"Configuring Advanced Settings\"."
    ],
    "applies": "Example: A ZIA administrator could enable the mTLS Inspection policy in advanced settings and apply it only to the specific URL categories the security team chooses.",
-   "competitive": null,
-   "check": {
-    "status": "auto",
-    "note": "Every number, version and date found on the source page."
-   }
-  },
-  {
-   "id": "96fb7505d0b36962",
-   "runId": "2026-11-30-1806",
-   "category": "advisories",
-   "section": null,
-   "products": [
-    "Data Protection"
-   ],
-   "title": "Jira and Confluence - SSPM and API CASB scanning stopped working",
-   "url": "https://trust.zscaler.com/zscaler.net/posts/32931",
-   "sourceName": "trust.zscaler.com",
-   "published": "2026-11-26",
-   "added": "2026-11-30T18:06:07+00:00",
-   "highlight": false,
-   "summary": "Zscaler advisory: API CASB and SSPM scans for Jira and Confluence have failed and been interrupted since November 23, 2026, due to an upstream Atlassian authentication service outage. Atlassian has resolved its incident, but affected integrations remain in a \"Reauthorization Required\" state and must be reauthorized (clouds listed: zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net).",
-   "clouds": [
-    "zscaler.net",
-    "zscalerone.net",
-    "zscalertwo.net",
-    "zscloud.net",
-    "zscalerthree.net"
-   ],
-   "bullets": [
-    "Root cause: on November 23, 2026, from 15:19 UTC to 20:39 UTC (a 5-hour and 20-minute window), an upstream authentication service degradation affected Atlassian's OAuth server, and some OAuth token requests failed or timed out.",
-    "Existing SSPM and API CASB (Data at rest scanning) integrations built on Jira and Confluence connectors failed to refresh their authentication tokens; active DLP and SSPM scans were interrupted for impacted customers.",
-    "Affected: customers who have onboarded Jira and Confluence for DLP or SSPM scanning.",
-    "To check: go to ZIA>Data Security>DSPM>Saas application tenants; if the onboarded Jira and Confluence app shows \"Reauthorization required\", the tenant might be affected.",
-    "Action required: reauthorize the tenant. For Jira and Confluence with DLP and Malware scanning enabled, re-authorize the connectors in the ZIA portal at ZIA>Data Security>DSPM>Saas application tenants; Jira and Confluence with SSPM enabled must also reauthorize the tenant."
-   ],
-   "applies": "Example: an admin who finds their Jira connector showing \"Reauthorization required\" on the Saas application tenants page re-authorizes it so DLP scanning of Jira content can resume.",
    "competitive": null,
    "check": {
     "status": "auto",
@@ -444,7 +355,7 @@
    "sourceName": "zscaler.com",
    "published": "2026-11-23",
    "added": "2026-11-30T18:06:07+00:00",
-   "highlight": false,
+   "highlight": true,
    "summary": "A Zscaler blog post describes ZDX Data Explorer, a multi-dimensional data analysis and reporting tool in Zscaler Digital Experience for correlating and comparing network and application insights. The post highlights new analytical capabilities: metric-based threshold filtering, filtering by egress and intermediate ISP hop IP address, and ranking with Top/Worst 10 special filters.",
    "clouds": null,
    "bullets": [
@@ -455,68 +366,6 @@
     "The setup steps describe an evaluation window between 2 Hours and 24 Hours (when applying advanced multi-filter grouping combinations) within the last 30 days, while the post's FAQ refers to a 14-day window."
    ],
    "applies": "Example: A network team investigating choppy Teams and Zoom calls could filter sessions by MOS < 4, group the results by Intermediate ISP, and check whether the degradation traces to an upstream transit hop rather than to the users' local connections.",
-   "competitive": null,
-   "check": {
-    "status": "verified",
-    "note": "Fact-checked. "
-   }
-  },
-  {
-   "id": "e83516e3ff1f907d",
-   "runId": "2026-11-30-1806",
-   "category": "advisories",
-   "section": null,
-   "products": [],
-   "title": "Zscaler update on NGNIX CVEs - NGINX2Root Flaws",
-   "url": "https://trust.zscaler.com/zscaler.net/posts/32841",
-   "sourceName": "trust.zscaler.com",
-   "published": "2026-11-21",
-   "added": "2026-11-30T18:06:07+00:00",
-   "highlight": false,
-   "summary": "Zscaler posted a Trust portal advisory on November 21, 2026 stating it is aware of five NGINX vulnerabilities known as the NGINX2Root Flaws. Its Security and Engineering teams are investigating potential impact, and it recommends that customers patch their own NGINX installations to the latest vendor-provided version.",
-   "clouds": [
-    "zscaler.net",
-    "zscalerone.net",
-    "zscalertwo.net",
-    "zscloud.net",
-    "zscalerthree.net",
-    "private.zscaler.com",
-    "zdxcloud.net",
-    "zpatwo.net",
-    "app.zsdpc.net",
-    "app.eu.zsdpc.net",
-    "zpabeta.net",
-    "zsdkone.net",
-    "zscalerrisk.net",
-    "admin.zscaleranalytics.net",
-    "zslogin.net",
-    "app.avalor.io",
-    "app.eu.avalor.io",
-    "app.aps.avalor.io",
-    "ztb-us-m2",
-    "ztb-us-m3 (beta)",
-    "ztb-us-m4",
-    "ztb-us-m7",
-    "ztb-euc-m1",
-    "ztb-in-m1",
-    "pulsar",
-    "quasar",
-    "prod3",
-    "prod4",
-    "prod5",
-    "prod6",
-    "zseclipse.net",
-    "zsaiguard.net",
-    "app.in.zsdpc.net",
-    "ai-console.zscaler.com"
-   ],
-   "bullets": [
-    "CVEs listed: CVE-2026-123007, CVE-2026-123633, CVE-2026-121810, CVE-2026-123634 and CVE-2026-113425 (NGINX2Root Flaws in NGINX).",
-    "Status: Zscaler Security and Engineering teams are investigating potential impact of NGINX2Root and associated downstream dependencies; Zscaler will update the post as new information emerges.",
-    "Customer action: Zscaler recommends customers who run NGINX in their own environments patch those installations to the latest vendor provided version.",
-    "The advisory was posted on trust.zscaler.com for clouds including zscaler.net, zscalerone.net, zscalertwo.net, zscalerthree.net, zscloud.net, private.zscaler.com and zdxcloud.net, among others."
-   ],
-   "applies": "Example: A customer's security team that runs NGINX on its own web servers might use this advisory as a prompt to inventory those servers and patch them to the latest vendor-provided version while watching the Trust portal post for Zscaler's investigation updates.",
    "competitive": null,
    "check": {
     "status": "verified",
@@ -674,69 +523,6 @@
    }
   },
   {
-   "id": "a13781eceb992cb4",
-   "runId": "2026-11-30-1806",
-   "category": "advisories",
-   "section": null,
-   "products": [],
-   "title": "Zscaler Update on CVE-2026-114938 - Java4Shell Flaw in OpenJDK",
-   "url": "https://trust.zscaler.com/zscaler.net/posts/32751",
-   "sourceName": "trust.zscaler.com",
-   "published": "2026-11-17",
-   "added": "2026-11-30T18:06:07+00:00",
-   "highlight": false,
-   "summary": "Zscaler's Trust portal advisory on CVE-2026-114938 (Java4Shell Flaw in OpenJDK) states that Zscaler has patched all systems and that there is no evidence of abuse of this vulnerability in its cloud environments. The advisory also says the vulnerability does not impact ZIA or ZPA clouds, or Zscaler's distributed components.",
-   "clouds": [
-    "zscaler.net",
-    "zscalerone.net",
-    "zscalertwo.net",
-    "zscloud.net",
-    "zscalerthree.net",
-    "private.zscaler.com",
-    "zdxcloud.net",
-    "zpatwo.net",
-    "app.zsdpc.net",
-    "app.eu.zsdpc.net",
-    "zpabeta.net",
-    "zsdkone.net",
-    "zscalerrisk.net",
-    "admin.zscaleranalytics.net",
-    "zslogin.net",
-    "app.avalor.io",
-    "app.eu.avalor.io",
-    "app.aps.avalor.io",
-    "ztb-us-m2",
-    "ztb-us-m3 (beta)",
-    "ztb-us-m4",
-    "ztb-us-m7",
-    "ztb-euc-m1",
-    "ztb-in-m1",
-    "pulsar",
-    "quasar",
-    "prod3",
-    "prod4",
-    "prod5",
-    "prod6",
-    "zseclipse.net",
-    "zsaiguard.net",
-    "app.in.zsdpc.net",
-    "ai-console.zscaler.com"
-   ],
-   "bullets": [
-    "Update 3 (Sat, 21 Nov 2026 04:27:42 UTC): Zscaler has patched all systems, and the Zscaler Security team confirms there is no evidence of abuse in Zscaler cloud environments.",
-    "Update 2 (Thu, 19 Nov 2026 23:20:09 UTC): the vulnerability does not impact ZIA or ZPA clouds, or Zscaler's distributed components.",
-    "Zscaler recommends that customers patch affected OpenJDK installations to the latest vendor provided version.",
-    "Zscaler ThreatLabz published a research post, \"CVE-2026-114938: OpenJDK Base64 Decoder Vulnerable To Pre-Authentication RCE (Java4Shell)\", with technical analysis, vulnerability scope and recommended customer mitigations for self-managed workloads.",
-    "Advisory published 2026-11-17 on trust.zscaler.com. Its title lists clouds including zscaler.net, zscalertwo.net, private.zscaler.com and zdxcloud.net."
-   ],
-   "applies": "Example: A customer asking whether their Zscaler service is exposed to Java4Shell could be pointed to this advisory while their own team patches self-managed OpenJDK installations to the latest vendor provided version.",
-   "competitive": null,
-   "check": {
-    "status": "auto",
-    "note": "Every number, version and date found on the source page."
-   }
-  },
-  {
    "id": "e4e86a5e463212ae",
    "runId": "2026-11-30-1806",
    "category": "announcements",
@@ -780,7 +566,7 @@
    "sourceName": "zscaler.com",
    "published": "2026-11-16",
    "added": "2026-11-30T18:06:07+00:00",
-   "highlight": false,
+   "highlight": true,
    "summary": "A Zscaler blog post published November 16, 2026 describes how Zscaler Privileged Remote Access (PRA), an add-on delivered natively on the existing Zscaler platform, extends zero trust from ZPA application access to full privileged session governance. It covers administrators, contractors, MSPs and third-party vendors who operate production servers, databases, network devices and OT/ICS environments.",
    "clouds": null,
    "bullets": [
@@ -829,7 +615,8 @@
    "check": {
     "status": "auto",
     "note": "Digest of Zscaler's own release-note titles."
-   }
+   },
+   "digest": true
   },
   {
    "id": "780bdea2e6679f79",
@@ -854,7 +641,8 @@
    "check": {
     "status": "auto",
     "note": "Digest of Zscaler's own release-note titles."
-   }
+   },
+   "digest": true
   },
   {
    "id": "64c18026bc025e3c",
@@ -883,7 +671,8 @@
    "check": {
     "status": "auto",
     "note": "Digest of Zscaler's own release-note titles."
-   }
+   },
+   "digest": true
   },
   {
    "id": "3293f85eeeb72c0a",
@@ -910,7 +699,8 @@
    "check": {
     "status": "auto",
     "note": "Digest of Zscaler's own release-note titles."
-   }
+   },
+   "digest": true
   },
   {
    "id": "c4ebd00ba421f6a1",
@@ -939,7 +729,8 @@
    "check": {
     "status": "auto",
     "note": "Digest of Zscaler's own release-note titles."
-   }
+   },
+   "digest": true
   },
   {
    "id": "27036200ea01792a",
@@ -970,7 +761,8 @@
    "check": {
     "status": "auto",
     "note": "Digest of Zscaler's own release-note titles."
-   }
+   },
+   "digest": true
   },
   {
    "id": "3ca8814fd9a26bab",
@@ -998,7 +790,8 @@
    "check": {
     "status": "auto",
     "note": "Digest of Zscaler's own release-note titles."
-   }
+   },
+   "digest": true
   }
  ],
  "myClouds": {

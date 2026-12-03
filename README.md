@@ -1,29 +1,45 @@
 # Zscaler News & Updates
 
-A weekly briefing on Zscaler release notes, product announcements, ThreatLabz research, corporate news and service advisories, with competitive highlights against Palo Alto Networks and a callout for the clouds and data centers Tim's customers use.
+A weekly briefing on Zscaler release notes, product announcements, ThreatLabz research and corporate news, plus a Data Center tab for the clouds and data centers Tim's customers use. Zscaler-authored sources only.
 
 Live site: **https://news.timzscaler.com**
 
 ## What's on the site
 
-- **This week** (navy panel) and **Competitive edge** (Palo Alto callouts) sit above four tabs:
+- **Highlights from the last 4 weeks** (top panel): the latest week as boxes, the 3 weeks before it as compact rows. 8 highlights per Sunday-to-Saturday week (two rows of 4), by Zscaler's publish date.
+- **Competitive notes**: only where Zscaler's own post compares vendors or approaches. No outside research.
+- Four tabs:
   1. **Product Updates**, in sections: ZIA, ZPA, ZDX, Client Connector, Browser, DLP, SecOps, Branch, Cloud & Workloads, AI Security, Identity, Other products
   2. **Corporate News**
-  3. **Threat Insights** (ThreatLabz)
-  4. **Data Center Alerts and Updates**: your clouds (zscalertwo.net, zscalerthree.net, private.zscaler.com, zpatwo.net) and New York data centers from the Trust portal, the latest release deployed to each cloud, and service advisory cards
+  3. **Threat Insights** (ThreatLabz / Security Research blogs)
+  4. **Data Center Alerts and Updates**, from the Trust portal:
+     - latest release deployed to zscalertwo.net, zscalerthree.net, private.zscaler.com and zpatwo.net
+     - **Events that matter**: New York III and IV (downtime maintenance, performance and capacity updates, anything that could affect customers); Chicago, Chicago II, Washington DC, Washington DC IV and Boston I (major issues only); cloud-wide issues that could affect customers; IP range additions. Customer-impacting events get a coral **Customer impact** badge. Closed posts drop off at each run; open posts stay until Zscaler closes them.
+     - **Security Trust Posts**: Zscaler's security advisories for your clouds from the last 30 days.
 - Links straight to a tab: `#product`, `#corporate`, `#threats`, `#datacenters`.
 
 ## How it works
 
 1. **Every Sunday at 8:00 PM Eastern** (or when you press **Refresh now** on the site), the `Weekly refresh` job:
-   - reads Zscaler's own sources: help.zscaler.com release notes for every product, zscaler.com blogs, zscaler.com press releases (found through the site's sitemap, because ir.zscaler.com blocks automated access) and trust.zscaler.com advisories;
+   - reads Zscaler's own sources: help.zscaler.com release notes for every product; zscaler.com blogs (Product Insights, Company News, Cybersecurity Best Practices, Security Research); zscaler.com press releases (found through the sitemap, because ir.zscaler.com blocks automated access); and the trust.zscaler.com feed for the Data Center tab;
    - **ignores GovCloud and FedRAMP items** (customers are not on GovCloud);
-   - asks Claude Opus 5.5 (high effort) to decide which items get their own card, which roll into a per-product digest, and which to skip;
-   - writes each card from the full source text only (summary, technical bullets, "How does this apply", and a competitive line on bigger updates);
-   - checks every card in code (links, dates, every number, version and CVE must appear on the source page), and runs a separate AI fact-check when a trigger applies (competitive, corporate, ThreatLabz, availability/licensing/pricing language, weekly highlights, a failed code check, or the writer's own low confidence);
-   - refreshes the **Your clouds & New York data centers** callout straight from Zscaler's Trust portal (no AI).
+   - asks Claude Opus 5.5 (high effort) to sort each item (card, release-note digest line or skip), place it in a product section and rate its importance 1–5;
+   - keeps at most **25 cards per week** (all tabs together), most important first;
+   - **estimates the cost; if it's over $5, it stops before writing anything and opens an issue** asking you to approve (Run workflow → tick *Approve this week's cost estimate*);
+   - writes each card from the source text only (summary, technical bullets, "How does this apply", and a competitive line only when the source itself compares vendors);
+   - checks every card in code (links, dates, every number, version and CVE must appear on the source page), and runs a separate AI fact-check when a trigger applies (competitive line, corporate, ThreatLabz, availability/licensing/pricing language, high importance, a failed code check, or the writer's own low confidence);
+   - marks the top 8 cards per week as highlights;
+   - rebuilds the Data Center tab (code applies the cloud, location and open/closed rules; Claude judges impact and size from Zscaler's wording).
 2. It opens a **pull request** with a readable report. Nothing goes live until you **Merge** it. Close it without merging to reject the week.
 3. Merging publishes the site through the `Publish site` job.
+
+## Backfill (September 1 to November 15, 2026)
+
+`Backfill` workflow, one window at a time (September, October, November 1–15), in two steps:
+1. **estimate**: collects release notes, the three blog sections above (no ThreatLabz) and press releases for the window, sorts them through the Batch API (half price) and opens a draft pull request with the card count and cost estimate. Nothing is written.
+2. **write** (after you approve): writes the planned cards through the Batch API, 25 per week at most, with the code check only (no AI fact-check; a card that fails the code check is held for you). The cards land in `site/data/backfill-<month>.json` on the same pull request. Merge to publish.
+
+Backfilled cards show their dates, never show as "new since last visit", and don't trigger the email digest.
 
 ## Authentication
 
@@ -33,23 +49,25 @@ No API key is stored anywhere. Each run exchanges GitHub's short-lived identity 
 
 | What | Where |
 |---|---|
-| Your clouds and data centers | `MY_CLOUDS`, `MY_DATACENTER_PATTERNS` in `scripts/sources.py` |
+| Your clouds and data centers | `MY_CLOUDS`, `PRIMARY_DATACENTERS`, `SECONDARY_DATACENTERS`, `ADVISORY_DAYS` in `scripts/sources.py` |
+| Blog sections read | `BLOG_PATH_CATEGORY`, `BACKFILL_BLOG_SECTIONS` in `scripts/sources.py` |
 | GovCloud filter | `GOV_PATTERNS` in `scripts/sources.py` |
 | Release-note feeds | `RELEASE_NOTE_FEEDS` in `scripts/sources.py` |
 | Product sections and what goes in each | `SECTIONS`, `SECTION_GUIDE`, `FEED_SECTION` in `scripts/sources.py` |
-| Model, effort, weekly card limit | top of `scripts/refresh.py` |
+| Model, effort, cards per week, highlights per week, $5 cost cap | top of `scripts/refresh.py` |
 | Schedule | `.github/workflows/refresh.yml` |
 
 ## Refresh options
 
 On the **Run workflow** page (the site's Refresh now button):
+- **Approve this week's cost estimate**: use after a run stopped over the $5 cap.
+- **Only rebuild the Data Center tab**: no new cards.
 - **Fact-check every card**: ignores the trigger rules for that run.
-- **Effort comparison**: also writes the week's cards at medium effort and saves a side-by-side report in `runs/` (one-time cost check).
 - **Look back N days**: rebuild from further back than the last run.
 
 ## Email digest
 
-After you merge a weekly pull request and the site publishes, `.github/workflows/digest.yml` emails the week's digest (highlights, competitive edge vs. Palo Alto, your clouds and New York data centers). It's built by `scripts/digest.py` from the approved `news.json` only, with no AI step. It sends only when the publish brought in a new weekly run, so design changes and re-publishes don't send anything. Run **Email digest** by hand to resend this week's.
+After you merge a weekly pull request and the site publishes, `.github/workflows/digest.yml` emails the week's digest (the latest week's highlights, competitive notes, your clouds and data centers). It's built by `scripts/digest.py` from the approved `news.json` only, with no AI step. It sends only when the publish brought in a new weekly run, so design changes and re-publishes don't send anything. Run **Email digest** by hand to resend this week's.
 
 It sends from Gmail to the same address over `smtp.gmail.com:465` using two repository secrets (the address is kept out of this public repo):
 - `DIGEST_GMAIL_ADDRESS`: the Gmail address.

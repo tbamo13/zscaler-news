@@ -79,28 +79,44 @@ FEED_SECTION = {
     "ZSDK": "Other products",
 }
 
-# Blog posts (all categories). The path decides the starting category; the triage step can skip opinion pieces.
+# Blog posts. Only these sections are read (Tim, 2026-12-01); the path decides the starting category.
+# Weekly runs: Product Insights, Company News, Cybersecurity Best Practices, plus Security Research (ThreatLabz) for Threat Insights.
+# Backfill: the same minus Security Research.
 BLOG_FEED = "https://www.zscaler.com/blogs/feeds"
 BLOG_PATH_CATEGORY = {
-    "security-research": "threatlabz",
     "product-insights": "announcements",
     "company-news": "corporate",
+    "cybersecurity-best-practices": "announcements",
+    "security-research": "threatlabz",
 }
-BLOG_DEFAULT_CATEGORY = "announcements"
+BACKFILL_BLOG_SECTIONS = ("product-insights", "company-news", "cybersecurity-best-practices")
+BLOG_PATH = "/blogs/"
 
 IR_FEED = "https://ir.zscaler.com/rss/news-releases.xml"  # press releases (blocks cloud IPs with HTTP 403; kept as a backup)
 # zscaler.com/press carries the same press releases and is readable; found through the public sitemap
 SITEMAP = "https://www.zscaler.com/sitemap.xml"
 PRESS_PATH = "/press/"
 PRESS_MAX_PAGES = 40  # sitemap "lastmod" includes edits to old releases, so each page's own publish date is checked
-TRUST_FEED = "https://trust.zscaler.com/rss-feed/advisories"  # service advisories
+BACKFILL_MAX_PAGES = 1500  # backfill reads every blog/press page edited since the window start (no AI cost)
 
-# ---- Tim's customers' clouds and data centers (2026-11-30) ----
-# These drive the "Your clouds & New York data centers" callout and filter the service advisories.
+# ---- Tim's customers' clouds and data centers (2026-11-30, data center rules 2026-12-01) ----
 MY_CLOUDS = ("zscalertwo.net", "zscalerthree.net", "private.zscaler.com", "zpatwo.net")
-MY_DATACENTER_PATTERNS = (r"\bNew York\b", r"\bNYC\d*\b")
+# Primary: every qualifying event. Names verified on config.zscaler.com for zscalertwo.net and zscalerthree.net (2026-12-01).
+PRIMARY_DATACENTERS = {
+    "New York III": (r"\bNew\s+York\s+(?:III|3)\b", r"\bNYC3\b"),
+    "New York IV": (r"\bNew\s+York\s+(?:IV|4)\b", r"\bNYC4\b"),
+    "New York": (r"\bNew\s+York\b", r"\bNYC\d*\b"),  # a New York post that doesn't name III or IV
+}
+# Secondary: only big issues (unplanned outages with customer impact, or large maintenance with downtime).
+SECONDARY_DATACENTERS = {
+    "Chicago II": (r"\bChicago\s+(?:II|2)\b", r"\bCHI2\b"),
+    "Chicago": (r"\bChicago(?:\s+(?:I|1))?\b", r"\bCHI1?\b"),
+    "Washington DC IV": (r"\bWashington(?:\s+D\.?C\.?)?\s+(?:IV|4)\b", r"\bWAS4\b"),
+    "Washington DC": (r"\bWashington(?:\s+D\.?C\.?)?(?:\s+(?:I|1))?\b", r"\bWAS1?\b"),
+    "Boston I": (r"\bBoston(?:\s+(?:I|1))?\b", r"\bBOS1?\b"),
+}
 TRUST_ALL_FEED = "https://trust.zscaler.com/rss-feed"  # maintenance, incidents and advisories with start/end times and status
-CALLOUT_RECENT_DAYS = 14  # completed or resolved posts stay in the callout this long
+ADVISORY_DAYS = 30  # Trust advisories have no open/closed status; they stay this long after Zscaler posts them
 
 # Latest release deployment per customer cloud (dates differ by cloud)
 CLOUD_RELEASE_FEEDS = [
@@ -116,7 +132,6 @@ GOV_HOSTS = ("zscaler.us",)  # help.zscaler.us is the GovCloud help portal
 
 # Hosts a card's source link may point to. Anything else is rejected.
 ZSCALER_HOSTS = ("zscaler.com",)
-PAN_HOSTS = ("paloaltonetworks.com",)
 
 
 def host_allowed(host: str, allowed) -> bool:
@@ -135,3 +150,13 @@ def clouds_in_title(title: str) -> list[str]:
     if " - " not in title:
         return []
     return [c.strip() for c in title.rsplit(" - ", 1)[1].split(",") if c.strip()]
+
+
+def datacenter_of(text: str):
+    """Return (name, tier) for the first Tim data center named in the text, else (None, None)."""
+    import re
+    for tier, table in (("primary", PRIMARY_DATACENTERS), ("secondary", SECONDARY_DATACENTERS)):
+        for name, pats in table.items():
+            if any(re.search(p, text) for p in pats):
+                return name, tier
+    return None, None

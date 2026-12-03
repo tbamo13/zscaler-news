@@ -1,0 +1,97 @@
+name: Backfill
+
+# One month at a time, in two steps (Tim, 2026-12-01):
+#   1. estimate: collects Zscaler's posts for the month, sorts them with Claude (Batch API) and opens a draft
+#      pull request with the card count and cost estimate. Nothing is written yet.
+#   2. write: after Tim approves, writes the planned cards (Batch API, Layer 1 code check only) into
+#      site/data/backfill-<month>.json on the same pull request. Merging publishes them.
+on:
+  workflow_dispatch:
+    inputs:
+      month:
+        description: "Which window to backfill"
+        type: choice
+        options: ["September 2026", "October 2026", "November 1-15, 2026"]
+      stage:
+        description: "estimate first; write after you approve the estimate"
+        type: choice
+        options: ["estimate", "write"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backfill
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360      # Batch API results usually arrive within an hour; allow up to six
+    permissions:
+      contents: write
+      pull-requests: write
+      id-token: write         # GitHub identity token, exchanged for short-lived Claude API access (no API key stored)
+    env:
+      ANTHROPIC_FEDERATION_RULE_ID: fdrl_01DCvKWqJ3kDQ4tyjHntnY8R
+      ANTHROPIC_ORGANIZATION_ID: 25f1bf4c-7c16-422d-a2d7-c009ca407645
+      ANTHROPIC_SERVICE_ACCOUNT_ID: svac_016Gz6pNmMwVDTjPuSHteCeR
+      ANTHROPIC_WORKSPACE_ID: wrkspc_01BxcbQCER94i42SVD7E1R36
+      MONTH: ${{ inputs.month }}
+      STAGE: ${{ inputs.stage }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pick the window
+        id: win
+        run: |
+          case "$MONTH" in
+            "September 2026") echo "start=2026-09-01" >> "$GITHUB_OUTPUT"; echo "end=2026-09-30" >> "$GITHUB_OUTPUT"; echo "name=2026-09" >> "$GITHUB_OUTPUT" ;;
+            "October 2026") echo "start=2026-10-01" >> "$GITHUB_OUTPUT"; echo "end=2026-10-31" >> "$GITHUB_OUTPUT"; echo "name=2026-10" >> "$GITHUB_OUTPUT" ;;
+            "November 1-15, 2026") echo "start=2026-11-01" >> "$GITHUB_OUTPUT"; echo "end=2026-11-15" >> "$GITHUB_OUTPUT"; echo "name=2026-11a" >> "$GITHUB_OUTPUT" ;;
+            *) echo "Unknown window: $MONTH"; exit 1 ;;
+          esac
+
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Use the backfill branch
+        run: |
+          branch="backfill/${{ steps.win.outputs.name }}"
+          echo "BRANCH=$branch" >> "$GITHUB_ENV"
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null; then
+            git switch "$branch"
+          elif [ "$STAGE" = "write" ]; then
+            echo "Run the estimate step for $MONTH first." >> "$GITHUB_STEP_SUMMARY"; exit 1
+          else
+            git switch -c "$branch"
+          fi
+
+      - name: Install
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install --quiet -r scripts/requirements.txt
+
+      - name: Run the backfill (${{ inputs.stage }})
+        run: |
+          .venv/bin/python scripts/refresh.py --backfill "${{ steps.win.outputs.start }}" "${{ steps.win.outputs.end }}" \
+            --stage "$STAGE" --name "${{ steps.win.outputs.name }}" | tee run.log
+          cat "runs/backfill/${{ steps.win.outputs.name }}-report.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Update the pull request
+        run: |
+          name="${{ steps.win.outputs.name }}"
+          git config user.name "zscaler-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add runs/backfill site/data
+          git commit -m "Backfill $MONTH: $STAGE" || true
+          git push -u origin "$BRANCH"
+          body="runs/backfill/$name-report.md"
+          if [ "$STAGE" = "estimate" ]; then
+            title="Backfill · $MONTH · step 1: approve the estimate"
+            if gh pr view "$BRANCH" >/dev/null 2>&1; then gh pr edit "$BRANCH" --title "$title" --body-file "$body"
+            else gh pr create --draft --base main --head "$BRANCH" --title "$title" --body-file "$body"; fi
+          else
+            gh pr edit "$BRANCH" --title "Backfill · $MONTH · step 2: review and merge" --body-file "$body"
+            gh pr ready "$BRANCH" || true
+          fi
