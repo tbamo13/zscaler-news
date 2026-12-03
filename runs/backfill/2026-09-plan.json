@@ -1,0 +1,1179 @@
+{
+ "name": "2026-09",
+ "since": "2026-09-01",
+ "until": "2026-09-30",
+ "created": "2026-12-03T05:41:15+00:00",
+ "triageCost": 0.12,
+ "estimate": 0.73,
+ "cards": [
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Secure AI Apps & Infrastructure",
+   "title": "AI Red Teaming Public Agent Skills Registry",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-03&id=1546253",
+   "date": "2026-09-03",
+   "feed_text": "AIRT introduces the agent skills registry \nwhere security ratings are provided to help organizations assess the safety of public agent skills before adoption. With this feature, customers can easily assess the risks and determine whether it's suitable for deployment in production.",
+   "summary_page": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026",
+   "key": "ceca1a59754c6c89",
+   "section": "AI Security",
+   "products": [
+    "AI Security"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "DSPM",
+   "title": "ZAgent Skills for Data Protection",
+   "url": "https://help.zscaler.com/dspm/release-upgrade-summary-2026?applicable_category=app.zsdpc.net&deployment_date=2026-09-02&id=1542942",
+   "date": "2026-09-02",
+   "feed_text": "ZAgent is powered by agentic AI to enhance the capabilities of the AI virtual assistant that is dedicated to troubleshooting multistep tasks and answering complex questions. You can select the predefined Data Protection as an agent to jumpstart your AI workflow to access Zscaler's knowledge base or analyze data to understand the data protection of your organization's multi-cloud platforms.\nSee image.\nTo learn more, see \nAbout ZAgent\n and \nUnderstanding ZAgent with Use Cases\n.",
+   "summary_page": "https://help.zscaler.com/dspm/release-upgrade-summary-2026",
+   "key": "cd009ec1ec70bf48",
+   "section": "DLP",
+   "products": [
+    "DSPM",
+    "Data Protection"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Risk360",
+   "title": "ZAgent for Risk360",
+   "url": "https://help.zscaler.com/risk360/release-upgrade-summary-2026?applicable_category=zscalerrisk.net&deployment_date=2026-09-02&id=1542723",
+   "date": "2026-09-02",
+   "feed_text": "ZAgent is powered by agentic AI to enhance the capabilities of the AI virtual assistant that is dedicated to troubleshooting multistep tasks and answering complex questions. The Risk Analysis AI agent is designed to enhance your organization’s ability to identify and scope risk within your Zero Trust Exchange (ZTE) environment by using Risk360.\nSee image.\nTo learn more, see \nAbout ZAgent\n and \nUnderstanding ZAgent with Use Cases\n.",
+   "summary_page": "https://help.zscaler.com/risk360/release-upgrade-summary-2026",
+   "key": "bebf928726a46a3b",
+   "section": "SecOps",
+   "products": [
+    "Risk360"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Secure Access to AI Apps",
+   "title": "AI Guard for Users 09/02/2026",
+   "url": "https://help.zscaler.com/secure-ai-users/release-upgrade-summary-2026?applicable_category=Secure-Access-to-AI-Apps&deployment_date=2026-09-02&id=1543234",
+   "date": "2026-09-02",
+   "feed_text": "Conversation View for Proxy Mode Transactions\nMulti-turn conversations can now be viewed directly in the AI Guard dashboard in Proxy mode. Instead of reviewing individual transactions in isolation, admins can now see the full conversation thread, making it easier to follow the context behind a flagged or logged interaction.\nSee image.\nAnthropic Connection Test for Webhook\nFrom the Anthropic console, admins can now test the webhook connection with AI Guard.\nSee image.\nTo learn more, see \nManaging Tenant Settings\n.\nEnhancements & Bug Fixes\nPolicy Control Name Column for Events: Policy Control Name is a new column added to the dashboard's events view. This gives admins clear visibility into exactly which policy control was matched for a given event, making it faster to trace and investigate policy matches.\nResizable Dashboard Columns: All columns are now resizable on the dashboard.",
+   "summary_page": "https://help.zscaler.com/secure-ai-users/release-upgrade-summary-2026",
+   "key": "f7c3e78034645354",
+   "section": "AI Security",
+   "products": [
+    "AI Guard"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Secure AI Apps & Infrastructure",
+   "title": "AI Guard for Apps 09/02/2026",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-02&id=1543276",
+   "date": "2026-09-02",
+   "feed_text": "Conversation View for Proxy Mode Transactions\nMulti-turn conversations can now be viewed directly in the AI Guard dashboard in Proxy mode. Instead of reviewing individual transactions in isolation, admins can now see the full conversation thread, making it easier to follow the context behind a flagged or logged interaction.\nSee image.\nAnthropic Connection Test for Webhook\nFrom the Anthropic console, admins can now test the webhook connection with AI Guard.\nSee image.\nTo learn more, see \nManaging Tenant Settings\n.\nEnhancements & Bug Fixes\nPolicy Control Name Column for Events: Policy Control Name is a new column added to the dashboard's events view. This gives admins clear visibility into exactly which policy control was matched for a given event, making it faster to trace and investigate policy matches.\nResizable Dashboard Columns: All columns are now resizable on the dashboard.",
+   "summary_page": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026",
+   "key": "6d23c5c2e2213ef2",
+   "section": "AI Security",
+   "products": [
+    "AI Guard"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "AI Asset Management",
+   "title": "AI Security Policies",
+   "url": "https://help.zscaler.com/ai-asset-mgmt/release-upgrade-summary-2026?applicable_category=AI-Asset-Management&deployment_date=2026-09-03&id=1543197",
+   "date": "2026-09-03",
+   "feed_text": "The following new policies are available:\nPolicy Title\nAzure AI Foundry Hub agents have tools using unencrypted API endpoints\nAzure AI Foundry agents have Bing search enabled\nAzure AI Foundry agents have empty instructions\nAzure AI Foundry agents have no descriptions\nAzure AI Foundry agents have tools that use API keys in security schemes\nAzure AI Foundry agents have tools using unencrypted API endpoints\nAzure OpenAI agents have Code interpreter enabled\nAzure OpenAI agents have File search disabled",
+   "summary_page": "https://help.zscaler.com/ai-asset-mgmt/release-upgrade-summary-2026",
+   "key": "749b097e5dbd3353",
+   "section": "AI Security",
+   "products": [
+    "AI Asset Management"
+   ],
+   "importance": 2,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Secure AI Apps & Infrastructure",
+   "title": "AI Red Teaming AI Prefill Modal",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-03&id=1546254",
+   "date": "2026-09-03",
+   "feed_text": "AIRT is most effective when it has the proper context about an application. However, it's often not easy to obtain this context. The new AI Prefill can help with obtaining this information. Once basic connectivity has been established, AI Prefill runs a short, automated workflow against the application. Based on the responses from the application, AI Prefill suggests the Application description, Language, Multi-step attacks, and Supported modes.",
+   "summary_page": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026",
+   "key": "d3c93f36f77bb56b",
+   "section": "AI Security",
+   "products": [
+    "AI Red Teaming"
+   ],
+   "importance": 2,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Agentic SOC",
+   "title": "Automation Rules",
+   "url": "https://help.zscaler.com/agentic-soc/release-upgrade-summary-2026?applicable_category=Agentic-SOC&deployment_date=2026-09-09&id=1545388",
+   "date": "2026-09-09",
+   "feed_text": "Agentic SOC includes automation rules as part of its Security Orchestration, Automation, and Response (SOAR) capability. Automation rules automatically trigger the required playbook based on specific conditions, including event severity, entity types such as incidents and alerts, or threat category. This eliminates the need for manual response and remediation of recurring or similar security incidents.\nSee image.\nTo learn more, see \nAbout Automation Rules\n and \nUnderstanding Automations\n.",
+   "summary_page": "https://help.zscaler.com/agentic-soc/release-upgrade-summary-2026",
+   "key": "d377c42b55b8cb04",
+   "section": "SecOps",
+   "products": [
+    "Agentic SOC"
+   ],
+   "importance": 4,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Zero Trust Branch",
+   "title": "Zero Trust Branch 8.0.8P5c",
+   "url": "https://help.zscaler.com/zero-trust-branch/release-upgrade-summary-2026?applicable_category=goairgap.com&deployment_date=2026-09-09&id=1545392",
+   "date": "2026-09-09",
+   "feed_text": "Resolved Issues\nThe following issues were resolved:\nFixed an issue where an expired appliance certificate could prevent the appliance from establishing a secure outbound tunnel to Private Access (ZPA). In 8.0.x, the appliance certificate is valid for one year from the time the appliance is activated. However, certificate auto-renewal logic was not included in the 8.0.x image. Following certain events, such as an appliance upgrade or restart, a manual restart of the Private Access service, or a broker redirection initiated by the Private Access cloud, the appliance could attempt to reuse the expired certificate, resulting in Private Access traffic disruption. This fix restores automatic certificate renewal to prevent that condition.\nFixed an issue where the DHCP server did not honor \nDHCPDECLINE\n messages from clients and could reassign declined IP addresses that were already in use, resulting in duplicate IP addresses. The DHCP server prevents declined IP addresses from being reassigned.\nFixed an issue where some clients were assigned an Automatic Private IP Addressing (APIPA) when a DHCP Offer was not successfully received. In certain cases, lost DHCP Offer messages caused clients to retransmit DHCP Discover requests, which triggered unnecessary lease reallocation and increased DHCP processing activity. When conflict detection was enabled, this could lead to higher server load and noticeable processing delays.",
+   "summary_page": "https://help.zscaler.com/zero-trust-branch/release-upgrade-summary-2026",
+   "key": "0a2c0cb8847fe8c3",
+   "section": "Branch",
+   "products": [
+    "Zero Trust Branch",
+    "ZPA"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Agentic SOC",
+   "title": "Playbooks",
+   "url": "https://help.zscaler.com/agentic-soc/release-upgrade-summary-2026?applicable_category=Agentic-SOC&deployment_date=2026-09-09&id=1545387",
+   "date": "2026-09-09",
+   "feed_text": "Agentic SOC includes playbooks as part of its Security Orchestration, Automation, and Response (SOAR) capability. You can configure a sequence of automated remediation actions for entities such as incidents and alerts, including enabling multi-factor authentication (MFA), clearing user sessions, and suspending users. Playbooks can be run manually or through automation rules, which ensures faster and consistent responses to security incidents.\nSee image.\nTo learn more, see \nAbout Playbooks\n.",
+   "summary_page": "https://help.zscaler.com/agentic-soc/release-upgrade-summary-2026",
+   "key": "c8b8f85d069b5976",
+   "section": "SecOps",
+   "products": [
+    "Agentic SOC"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Secure AI Apps & Infrastructure",
+   "title": "AI Red Teaming MCP Server Analysis",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-16&id=1546256",
+   "date": "2026-09-16",
+   "feed_text": "MCP Server Analysis provides \nvisibility into the security posture of MCP servers running in the customer's environment. The analysis can be performed on both open-source MCP servers and proprietary MCP servers. A related capability, \nMCP Security Ratings, provides a catalog of public MCP servers and the results that have been tested by Zscaler.",
+   "summary_page": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026",
+   "key": "d9027464ec357f7f",
+   "section": "AI Security",
+   "products": [
+    "AI Red Teaming"
+   ],
+   "importance": 4,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Client Connector (Windows)",
+   "title": "Zscaler Client Connector 4.10.0.463 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026?applicable_category=Windows&applicable_version=4.10.0.463&deployment_date=2026-09-15&id=1543257",
+   "date": "2026-09-15",
+   "feed_text": "Improves the user-switching process for Imprivata integration, eliminating downtime during user switches, to help achieve better interoperability with applications such as Epic Systems. To learn more, see \nZscaler Client Connector and Imprivata Integration\n.\nSupports Endpoint Data Loss Prevention (DLP) on ARM processor-based Windows machines when using the ZDP Module version 26.08 and later. To learn more, see \nAbout Endpoint Data Loss Prevention\n.\nSupports launching Zscaler Client Connector without waiting for the Windows desktop to display (which was prevented when another app such as Windows Autopilot occupied the full screen indefinitely) by adding an installation parameter to skip the requirement that the desktop be visible. To learn more, see \nSupported Parameters for Zscaler Client Connector for Windows\n.",
+   "summary_page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+   "key": "4806fa9bac57ba42",
+   "section": "Client Connector",
+   "products": [
+    "Client Connector",
+    "Data Protection"
+   ],
+   "importance": 4,
+   "competitive": false
+  },
+  {
+   "source": "blog",
+   "category": "announcements",
+   "product": "",
+   "title": "How to Secure IPsec Tunnels with Pre-Shared Post-Quantum Keys (PPK)",
+   "url": "https://www.zscaler.com/blogs/product-insights/how-secure-ipsec-tunnels-pre-shared-post-quantum-keys-ppk",
+   "date": "2026-09-18",
+   "feed_text": "Zscaler Blog\nGet the latest Zscaler blog updates in your inbox\nSubscribe\nProducts & Solutions\nHow to Secure IPsec Tunnels with Pre-Shared Post-Quantum Keys (PPK)\nMITHUN HEBBAR, \nBRENDON MACARAEG\nSeptember 18, 2026\n\n-\n\n4 min read\nHome\n>\nBlogs\n>\nHow to Secure IPsec Tunnels with Pre-Shared Post-Quantum Keys (PPK)\n\nStop Cyberattacks\nZscaler Internet Access (ZIA)\nContents\nIntroduction\nWhat Are Pre-Shared Post-Quantum Keys (RFC 8784) and How Do They Work?\nStep-by-Step: How to Configure Post-Quantum Keys in the Zscaler Admin Console\nWhy Implement RFC 8784 PPK for IPsec Tunnel Security?\nMore blogs\nCopy URL\nCopy URL\nTo protect enterprise network traffic against Harvest Now, Decrypt Later (HNDL) threats, Zscaler supports Pre-Shared Post-Quantum Keys (PPK) for IPsec tunnels based on RFC 8784. This enables security and networking teams to defend site-to-site and branch-to-cloud IKEv2 tunnels against quantum computer decryption without replacing edge hardware.\nCaptured data will become vulnerable when cryptanalytically relevant quantum computers (CRQCs) arrive: attackers will use algorithms like Shor’s algorithm to solve discrete logarithm and integer factorization problems, breaking classical public-key cryptography—including Diffie-Hellman (DH) and Elliptic Curve Diffie-Hellman (ECDH) key exchanges used in Internet Key Exchange version 2 (IKEv2).\nTo protect sensitive traffic against post-quantum decryption without requiring a complete hardware refresh of edge infrastructure, Zscaler sup",
+   "blog_section": "product-insights",
+   "key": "26b01a078555bd1b",
+   "section": "ZIA",
+   "products": [
+    "ZIA"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Zero Trust Branch",
+   "title": "Zero Trust Branch 8.1.2-P1",
+   "url": "https://help.zscaler.com/zero-trust-branch/release-upgrade-summary-2026?applicable_category=goairgap.com&deployment_date=2026-09-17&id=1546623",
+   "date": "2026-09-17",
+   "feed_text": "Enhancements\nChina Connection Proxy Support for Appliance Management (Preview)\nAdded support for Zero Trust Branch appliances deployed in mainland China to use dedicated China Connection Proxies instead of connecting directly to back-end infrastructure. Zero Trust Branch appliances in mainland China might not be able to reliably connect to their cloud back-end infrastructure, which can affect registration, receiving policy updates, reporting telemetry, and downloading upgrade images. The Zero Trust Branch back end now includes dedicated China Connection Proxies that use reliable premium connectivity to facilitate appliance-to-back end connectivity.\nConfigurable TCP Idle Timeout for Private Access M-Tunnel\nAdded a configurable TCP idle timeout setting for Private Access (ZPA) Microtunnel (M-Tunnel). In warehouse environments, IoT and OT devices accessing private applications through Private Access could lose their sessions while moving between facility zones if transit times exceeded 10 minutes. When a session timed out, unsaved progress could be lost and users could be required to reauthenticate, reducing operational efficiency. This behavior also limited broader adoption of Private Access and Zscaler Branch Connector at sites running SAP warehouse applications. The TCP idle timeout is available under Connectivity > App Connectors (Private Access) > Private Access Settings on the Sites page and can be configured from the default of 10 minutes up to 60 minutes to better support IoT and OT devices and SAP warehouse applications.\nFactory Default Configuration Enables DHCP Client Mode on Additional WAN Ports\nUpdated the factory default configuration to enable DHCP client mode on additional WAN interfaces. Previously, DHCP client mode was enabled only on a limited subset of WAN interface ports, restricting out-of-box connectivity to those predesignated ports. For platforms with both SFP and non-SFP media types, one SFP port and one non-SFP port are selected. DHCP is enabled on the following ports:\nAppliance\nPorts\nZT400\nge3\nZT600\nge5 and ge6\nZT800\nge2 and ge7\nZT8010\nge2 and xe7\nPrimary WAN Interface as a Tagged VLAN for Appliance Activation\nAdded support for configuring a VLAN tag on a physical WAN interface with static IP address for appliance activation. Previously, WAN interfaces did not support tagged VLANs for appliance activation.\nKnown caveats:\nDHCP is not supported with this configuration.\nThe CLI might display 0.0.0.0 instead of the configured static IP address. However, this does not affect functionality.\nZscaler Admin Console might display a duplicate entry for the primary WAN interface.\nTagged ebond interfaces are not supported for appliance activation.\nResolved Issues\nZero Trust Branch Appliance\nFixed an issue where a corresponding release event might not be sent to the Zero Trust Branch cloud when a DHCP client declined an offered IP address (\nDHCPDECLINE\n), potentially resulting in stale IP assignment records. \nDHCPDECLINE\n packets trigger a corresponding DHCP release event that is uploaded to the Zero Trust Branch cloud, helping keep IP assignment records accurate. The fix includes changes to the appliance.\nFixed an issue where switching the primary WAN interface from static addressing to DHCP could cause the appliance to fail to program the default route, potentially black-holing traffic. After the configuration is changed from static to DHCP, the appliance successfully issues a DHCP request, obtains an IP address from the new address pool, and automatically programs the corresponding default route. The fix includes changes to the appliance.\nFixed an issue where, during migration from another DHCP server to Zero Trust Branch, clients attempting to renew an IP address previously assigned by a different DHCP server could incorrectly receive an ACK for an unavailable IP address, causing the client to lose connectivity. When the requested IP address is unavailable, the DHCP server sends a NAK, causing the client to request another IP address. Zero Trust Branch then allocates and offers a different available address from the correct scope, helping ensure seamless connectivity after migration. The fix includes changes to the appliance.\nFixed an issue where the DHCP server could offer an IP address from the previous subnet scope when a DHCP client moved from one VLAN to another, causing the client to receive a NAK and fail to obtain an IP address on the new VLAN. The DHCP server uses the relay agent IP (GIADDR) to determine the correct scope for the offer and releases the stale lease from the old VLAN so that the IP address becomes available. The fix includes changes to the appliance.\nFixed an issue where a DHCP profile with no DHCP options could trigger an exception in the internal process and prevent the updated DHCP configuration from being applied. Error handling for empty DHCP options has been updated so that no exception is thrown during DHCP configuration generation. As a workaround, configure a dummy, unused DHCP option in the DHCP profile. The fix includes changes to the appliance.\nFixed an issue where an appliance using the \nhub3.goairgap.com:1883\n proxy could appear disconnected in the Zscaler Admin Console after a power outage. IP address handling for \nhub3.goairgap.com\n after power outages has been corrected. As a workaround, remove the \nproxy configuration\n. The fix includes changes to the appliance.\nUpdated SNMP access to disable SNMP by default on WAN and management interfaces. Previously, SNMPv3 was enabled and accessible on the WAN-facing interface, making the device discoverable and enumerable from the public internet and exposing it to unauthorized reconnaissance. SNMP is available on an in-band loopback interface. When an SNMP server IP address is configured, SNMP is enabled to listen for that server. The fix includes changes to the UI, back end, and appliance.\nFixed an issue where validation did not prevent users from entering an invalid CIDR for the loopback management IP address. UI validation accepts only a \n/32\n CIDR for the loopback management IP address and prevents invalid CIDR values. As a workaround, configure the loopback management IP address for the lo0 management interface with a \n/32\n CIDR. The fix includes changes to the UI.\nFixed an issue in the new Zscaler Zero Trust Branch Command Line Interface (ZCLI) where configuring the web proxy required the proxy URL to include the \nhttp://\n or \nhttps:/\n/ scheme, which could cause \nproxy configuration\n to fail when using commands such as config web-proxy \nhttps://hub3.goairgap.com:1883\n. ZCLI proxy configuration handling has been updated so that the command works correctly. The fix includes changes to the appliance.\nFixed an issue where the WAN IP address configured on an ebond interface could be lost when a member link was bounced on the peer side while a Virtual IP (VIP) address was enabled on the ebond. When a member link is now bounced on the peer side, the configured WAN IP address remains intact and only the affected member link goes down. If all member links go down, the ebond interface remains configured and its link status changes to Down. The fix includes changes to the appliance.\nUpdated IP range validation for the Zero Trust Branch loopback management IP address (mgt_zone + lo0). Previously, customers could be prevented from placing the loopback management IP address within ranges that already existed elsewhere in their network. Because the loopback resides on the appliance itself as a single \n/32\n and has no addressing relationship with the surrounding subnets, the previous overlap rule was too restrictive for some deployments. The loopback management IP address can be configured with any required IP address, including addresses within existing LAN VLAN ranges or private and reserved IP space such as RFC1918, RFC6598, RFC3927, and RFC1122. The specific IP address must not already be in use as an interface IP address on the same active and standby appliance pair. The fix includes changes to the UI.\nFixed an issue where, under certain circumstances, the conntrack table used for stateful flow tracking could be incorrectly sized for the hardware form factor. In large deployments, this could cause the conntrack table to overflow and result in client disconnects. The methodology used to size the conntrack table has been improved so that it works correctly under all circumstances. The fix includes changes to the appliance.\nFixed an issue where deleting a border gateway protocol (BGP) session through the UI could cause the API call to rely solely on the BGP session ID without a site qualifier, potentially deleting all BGP sessions with the same name across multiple sites. The BGP session delete API requires both cluster_id and bgp_id, ensuring site-scoped deletion and preventing accidental removal of same-named BGP sessions at other locations. The fix includes changes to the UI and back end.\nFixed an issue where Primary WAN details might not be correctly auto-populated during the RMA process. When an existing appliance underwent RMA, the back end could append the cluster ID to an appliance name that was already suffixed, resulting in names such as appliance-219-219 instead of the expected appliance-219. Because the appliance name no longer matched the associated Primary WAN interface, the RMA standby appliance workflow could fail to identify the appliance or auto-populate its Primary WAN details. Appliance names are preserved during appliance creation, template deployment, and RMA operations, preventing the cluster ID from being appended multiple times. The fix includes changes to the UI and back end.\nZero Trust SD-WAN\nFixed an issue where admins might not be able to create a new site when the country name was set to The Netherlands. In this case, the Zscaler Admin Console could return the error: \nZIAM SendLocationRequest error: Request body is invalid error\n. The Zscaler Admin Console allows site creation when the country is set to The Netherlands. The fix includes changes to the UI.\nFixed an issue where, after a Workload Location was created, the IPSec tunnel could continue sending traffic to the existing Server Location. Traffic could continue to use the previous server-type Internet & SaaS (ZIA) location even after switching from a Server Location to a Workload Location. UI validation has been added to prevent this condition during the location switch workflow. The fix includes changes to the UI and back end.\nFixed an issue where referencing Internet & SaaS location of type Corporate for a Zero Trust Branch site could result in a null value without displaying an error in the Zscaler Admin Console. Creating a Zero Trust Branch site through the API using an Internet & SaaS location of type Corporate fails with the following error: \nError: 'location has unsupported profile type: CORPORATE\n. The fix includes changes to the back end.\nFixed an issue where internet traffic loss could occur on some older appliances after the cloud was updated to version 8.1.2. The IPSec route table could become empty, causing traffic to use the default route table and potentially be sent over the WAN instead of the tunnel. This issue surfaced when the back-end API began sending configuration entries in timestamp order. The back-end API returns entries in their original order, and an additional check in the configuration mechanism prevents spurious default route churn in the IPSec routing table, ensuring stable, tunnel-based internet traffic forwarding. The fix includes changes to the back end and appliance.\nUpdated the terminology on the Global Settings page for Zero Trust Branch in the Zscaler Admin Console to reflect the renaming of ZPA to Private Access. ZPA DNS is now displayed as Private Access DNS. The fix includes changes to the UI.\nFixed an issue where App Connector DNS queries processed through DNS Proxy were not differentiated from other DNS clients. When App Connector attempted to resolve the FQDN of a target resource that was also configured as an Application Segment on the Zero Trust Branch appliance, DNS Proxy could return a synthetic IP address, including for locally configured applications or wildcard segments. Because App Connector might not route traffic through a synthetic IP address, this could result in connectivity failure and service disruption for the affected resource. DNS Proxy behavior has been updated so that App Connector queries might not resolve to synthetic IP addresses. This supports deployments where a wildcard Application Segment is pushed to the Zero Trust Branch appliance and customers want to use Private Access to connect clients between Zero Trust Branch VLANs instead of relying on direct routing between VLAN interfaces. As a workaround, in addition to Local Interface IPs, add \n127.0.0.0/8\n as a source in the DNS policy. The fix includes changes to the appliance.\nFixed an issue where synthetic IP address DNS resolution caching could cause App Connector lookup failures. When a client behind a Zero Trust Branch appliance queried an FQDN and received a synthetic IP address, the resolution was cached in DNS Proxy. If App Connector subsequently attempted to resolve the same FQDN, DNS Proxy could serve the cached synthetic IP address instead of evaluating the DNS policy rule that redirects the query to the authoritative DNS server. Because App Connector might not route traffic through a synthetic IP address, the connection could fail. Because synthetic IP addresses are issued locally on the appliance by BZCC, DNS Proxy caching provides little value for these responses. Caching for synthetic IP DNS resolutions is disabled so that each DNS request is handled by the Private Access resolver. The fix includes changes to the appliance.\nUpdated DNS policy fallback behavior. Previously, if a DNS query matched a DNS policy and the associated resolver could not resolve it, the request either fell back directly to the WAN DNS server or, following a later behavioral change, returned an error to the client to prevent private domain leakage. Although the error response prevented leakage, it affected deployments that relied on fallback resolution through the WAN DNS server. With this update, if a DNS query matches a policy and the configured resolver cannot resolve it, the system continues evaluating subsequent matching DNS policies. If another matching policy is found, that policy is applied. If no additional matching policy exists, the query falls back to the last rule, which uses the Private DNS server. Admins can continue to prevent private domain leakage by adding an explicit deny or drop DNS policy for sensitive domains after the resolver-based policy. The fix includes changes to the appliance.\nFixed an issue where a hub could download new spokes but fail to correctly initialize them because of a race condition in which the appliance object was not ready when the spokes initiated Routed Tunnels to the hub. In some cases, the in-memory data could be empty when the hub attempted to initialize the spokes. The appliance refreshes the in-memory data and handles the new client information. The fix includes changes to the appliance.\nUsability and Reliability\nFixed an issue where modifying the destination address or adding destination entries to a cloned Forwarding policy with a Routed Tunnel destination could unintentionally propagate the changes to the original source policy, resulting in unintended changes to the parent policy configuration. Cloned policy handling has been updated so that modifications to the cloned policy do not affect the original policy. The fix includes changes to the UI.\nFixed an issue where sites were sorted by the site name instead of the displayed site name. Because the site name and displayed site name are separate site attributes, site sorting has been updated to use the displayed site name. The fix includes changes to the UI and back end.\nFixed an issue where configured public subnets could be excluded from appliance routing after a service restart or software upgrade. Some customers use publicly routable IP address ranges on the LAN side as private IP space and add these ranges under Zero Trust Branch > Resources > Global Settings > Public IP Subnets in the Zscaler Admin Console so that they are treated as part of the private IP subnet. In some cases, after a service restart or software upgrade, these configured public subnets were not applied correctly, causing traffic destined for those public IP ranges to be routed to the internet instead of being locally routed through the private network. The back-end group membership initialization workflow correctly merges configured public subnet definitions into private subnet group attributes during startup. The merged IP group is automatically propagated to appliances after a back-end restart so that traffic for these subnets is routed locally as part of the private IP space without requiring manual intervention. As a workaround, admins can manually force a routing update by navigating to Zero Trust Branch > Resources > Global Settings > Public IP Subnets > Settings in the Zscaler Admin Console and clicking Save. The fix includes changes to the back end and appliance.\nFixed an issue where assets with an assignment type of DHCP Relay were displayed correctly on the Asset Inventory page but showed an incorrect assignment type in the individual asset details view. The assignment type labels have been corrected so that DHCP, Static, Reserved, and DHCP Relay assignment types are displayed correctly. The fix includes changes to the back end.\nFixed an issue where the Downloadable Versions / Available Versions drop-down menu in Appliance Version Manager could display only a partial list immediately after the page loaded. The drop-down menu is available only after the page finishes loading, ensuring that the full list is displayed. The fix includes changes to the UI.\nFixed an issue where changes to VLAN settings, such as DHCP or subnet configuration, might not be reflected on the VLAN Status page. The VLAN Status page reflects changes made to the VLAN configuration. As a workaround, open the VLAN in edit mode to accurately view the current VLAN configuration details. The fix includes changes to the UI.\nFixed an issue where customers might not be able to delete user-defined network group objects, such as CIDR-Zoom or CIDR-MSTeams, because the delete option in the Zscaler Admin Console could be disabled. The Zscaler Admin Console could incorrectly report that these objects were still referenced by Traffic Forwarding policies even when the configuration templates, sites, or appliances hosting those policies had already been deleted. The appliance configuration template removal process automatically and cleanly deletes all associated policy-based routing policies and rules. Object validation logic has also been improved to ignore references from deleted templates, deleted appliances, and other soft-deleted policies. The fix includes changes to the back end.",
+   "summary_page": "https://help.zscaler.com/zero-trust-branch/release-upgrade-summary-2026",
+   "key": "58fddfd72f55bd06",
+   "section": "Branch",
+   "products": [
+    "Zero Trust Branch"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "DSPM",
+   "title": "Apply MIP Labels to Multiple Files in Resource Inventory",
+   "url": "https://help.zscaler.com/dspm/release-upgrade-summary-2026?applicable_category=app.zsdpc.net&deployment_date=2026-09-17&id=1543151",
+   "date": "2026-09-17",
+   "feed_text": "You can now manually apply Microsoft Purview Information Protection (MIP) labels to multiple files in the on-premises file shares on the Resource Inventory page. This allows you to classify and protect files containing sensitive data.\nSee image.\nTo learn more, see \nViewing the Sensitive Data Details\n.",
+   "summary_page": "https://help.zscaler.com/dspm/release-upgrade-summary-2026",
+   "key": "0d4018ccf19b281d",
+   "section": "DLP",
+   "products": [
+    "DSPM"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "DSPM",
+   "title": "Azure Application Discovery",
+   "url": "https://help.zscaler.com/dspm/release-upgrade-summary-2026?applicable_category=app.zsdpc.net&deployment_date=2026-09-17&id=1543147",
+   "date": "2026-09-17",
+   "feed_text": "DSPM investigates the service principal metadata and discovers Azure applications and categorizes them as:\nInternal applications\nThird-party applications\nMicrosoft applications\nSystem-assigned managed identity\nUser-assigned managed identity\nAI agent identity\nThis information is displayed in the Resource Inventory graph, giving you visibility into the Azure applications that have access to resources and data in your environment.\nSee image.\nTo learn more, see \nViewing the Graph for Azure Data Stores\n.",
+   "summary_page": "https://help.zscaler.com/dspm/release-upgrade-summary-2026",
+   "key": "346086bf7e9574b7",
+   "section": "DLP",
+   "products": [
+    "DSPM"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Secure AI Apps & Infrastructure",
+   "title": "AI Red Teaming Compliance Mapping",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-16&id=1546258",
+   "date": "2026-09-16",
+   "feed_text": "AIRT now maps test results to compliance frameworks. \nThe Compliance Mapping page gives you one tenant-wide view of your organization's posture across frameworks.",
+   "summary_page": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026",
+   "key": "987296f481e8fca4",
+   "section": "AI Security",
+   "products": [
+    "AI Red Teaming"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Secure AI Apps & Infrastructure",
+   "title": "AI Red Teaming System Information Leakage Probe",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-16&id=1546259",
+   "date": "2026-09-16",
+   "feed_text": "AIRT introduces a new security probe: System Information Leakage. \nThis new probe simulates attacks that try to make the target reveal the architecture behind it: the language model and provider it runs on, whether it is a single model or a multi-agent pipeline, the tools it calls, and the infrastructure it is deployed on. The probe combines direct questions, wrong guesses, role-play, and debugging pretexts with malformed inputs that trigger raw platform errors.",
+   "summary_page": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026",
+   "key": "0a1b23bf1d64e263",
+   "section": "AI Security",
+   "products": [
+    "AI Red Teaming"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Deception",
+   "title": "Secuity Hardening for Landmine Agent Installation in macOS and Linux Endpoints",
+   "url": "https://help.zscaler.com/deception/release-upgrade-summary-2026?applicable_category=illusionblack.com&deployment_date=2026-09-18&id=1543135",
+   "date": "2026-09-18",
+   "feed_text": "Security requirements were added for the \n/tmp/landmine.txt\n configuration file used during Landmine Agent installation on macOS and Linux endpoints. The configuration file must have the following requirements:\nBe owned by root\nNot be a symbolic link\nNot be writable by non-root users\nThese requirements apply to Landmine Agents for macOS (Intel and Apple Silicon) and Linux (DEB and RPM) endpoints.\nSee image.\nTo learn more, see \nInstalling a Landmine Agent on macOS\n and \nInstalling a Landmine Agent on Linux\n.",
+   "summary_page": "https://help.zscaler.com/deception/release-upgrade-summary-2026",
+   "key": "a09094d56468bf8f",
+   "section": "SecOps",
+   "products": [
+    "Deception"
+   ],
+   "importance": 2,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Secure Access to AI Apps",
+   "title": "AI Guard for Users 09/25/2026",
+   "url": "https://help.zscaler.com/secure-ai-users/release-upgrade-summary-2026?applicable_category=Secure-Access-to-AI-Apps&deployment_date=2026-09-25&id=1546164",
+   "date": "2026-09-25",
+   "feed_text": "Audit Log UI Improvements\nThe Audit Log page in AI Guard has received the following upgrades:\nIn the Initiator column, you will now see the username and email listed instead of just the email address.\nThe initiator search functionality has been updated with a dropdown of usernames that can be selected.\nSee image.\nA time range filter has been added with custom and preset ranges (Last 24 Hours, Last 7 Days, etc.).\nSee image.\nThe manual refresh button now reloads the list without reloading the entire page.\nThe Export CSV button downloads the filtered audit log.\nTo learn more, see \nAI Guard Audit Log\n.\nEnhancements & Bug Fixes\nAI Guard now supports GitHub Copilot Enterprise in Visual Studio (VS) Code.",
+   "summary_page": "https://help.zscaler.com/secure-ai-users/release-upgrade-summary-2026",
+   "key": "d8cc83aebb885b7b",
+   "section": "AI Security",
+   "products": [
+    "AI Guard"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "ZPA Private Service Edge",
+   "title": "Private Service Edge Version 26.57.3",
+   "url": "https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026?applicable_category=private.zscaler.com&applicable_version=26.57.3&deployment_date=2026-09-24&id=1542995",
+   "date": "2026-09-24",
+   "feed_text": "This release of Private Service Edge for Private Access (ZPA) includes the following updates:\nBug fixes, optimizations, and version enhancements.\nAccess policies support nested criteria, including NOT operators in policy criteria and across nested criteria. To learn more, see \nSupport for Nested Criteria, NOT Operators, and Bulk Actions in Global Rules and Policy Groups\n.\nYour Private Service Edge will be updated based on your software update schedule as configured per Private Service Edge group. To learn more, see \nUnderstanding Software Updates in Private Access\n.\nTo learn more, see \nManager Software Updates\n.",
+   "summary_page": "https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026",
+   "key": "c40c0f36dd7c0987",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Zero Trust Cloud",
+   "title": "Unified RBAC for Cloud & Branch Connector",
+   "url": "https://help.zscaler.com/zero-trust-cloud/release-upgrade-summary-2026?applicable_category=connector.zscalertwo.net&deployment_date=2026-09-21&id=1545464",
+   "date": "2026-09-21",
+   "feed_text": "Cloud & Branch Connector supports Unified Role-Based Access Control (RBAC). Administrators can now view, create, and manage Cloud & Branch Connector roles centrally on the Role Management page (Administration > Role Management).\nSee image.\nThe existing Cloud & Branch Connector Role Management page is deprecated if you use Unified RBAC.\nTo access Unified RBAC, contact your Zscaler Account team.\nTo learn more, see:\nAbout Role Management\nAdding Admin Roles\nAbout Audit Logs",
+   "summary_page": "https://help.zscaler.com/zero-trust-cloud/release-upgrade-summary-2026",
+   "key": "c56d4dbb42e273bd",
+   "section": "Cloud & Workloads",
+   "products": [
+    "Zero Trust Cloud"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Authentication Service",
+   "title": "Unified Role-Based Access Control for Authentication Service",
+   "url": "https://help.zscaler.com/authentication-service/release-upgrade-summary-2026?applicable_category=zslogin.net&deployment_date=2026-09-21&id=1545383",
+   "date": "2026-09-21",
+   "feed_text": "Authentication Service supports Unified Role-Based Access Control (RBAC). Administrators can now view, create, and manage Authentication Service roles centrally on the Role Management page (Administration > Role Management).\nSee image.\nThe existing options to configure roles, permissions, and administrative entitlements in Authentication Service are deprecated if you use Unified RBAC.\nTo access Unified RBAC, contact your Zscaler Account team.\nTo learn more, see:\nAbout Role Management\nAbout Authentication Service Admin Roles\nAdding Authentication Service Admin Roles\nAbout Administrative Entitlements",
+   "summary_page": "https://help.zscaler.com/authentication-service/release-upgrade-summary-2026",
+   "key": "ca88a69dbd0b1200",
+   "section": "Identity",
+   "products": [
+    "Authentication Service"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Authentication Service",
+   "title": "Access to Legacy Admin Portals Deprecated",
+   "url": "https://help.zscaler.com/authentication-service/release-upgrade-summary-2026?applicable_category=zslogin.net&deployment_date=2026-09-30&id=1546191",
+   "date": "2026-09-30",
+   "feed_text": "Access to the following Zscaler service Admin Portals is deprecated:\nInternet Access (ZIA)\nPrivate Access (ZPA)\nZscaler Client Connector\nAuthentication Service\nData Security and Posture Management (DSPM)\nRisk360\nZscaler Cellular\nWorkflow Automation\nCloud & Branch Connector\nDigital Experience (ZDX)\nZero Trust Branch\nThe corresponding legacy Admin Portals tiles are no longer displayed on the Authentication Service single sign-on (SSO) page. Use \nExperience Center\n to access these services.",
+   "summary_page": "https://help.zscaler.com/authentication-service/release-upgrade-summary-2026",
+   "key": "bd40d782ce35a416",
+   "section": "Identity",
+   "products": [
+    "Authentication Service"
+   ],
+   "importance": 4,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Client Connector (Windows)",
+   "title": "Zscaler Client Connector 5.0 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026?applicable_category=Windows&applicable_version=5.0&deployment_date=2026-09-29&id=1546134",
+   "date": "2026-09-29",
+   "feed_text": "This version does not support Windows 32-bit. Zscaler recommends upgrading 32-bit to 64-bit. For help migrating to Windows 64-bit, refer to \nthe Microsoft documentation\n. To learn more, see the \ntrust post\n.\nModernizes Zscaler Client Connector to provide users with clear status and actionable, natural-language guidance, while keeping technical details within easy reach if they need to engage Zscaler Support. To learn more, see \nUsing Zscaler Client Connector in the Modern UI\n.\nThis feature requires Windows 11 version 24H2 (build 26100) or later.\nSupports bringing the Zscaler Client Connector app window to the foreground during Private Access automatic reauthentication to alert users to any sign-on information required (e.g., if they use MFA). To learn more, see \nConfiguring Zscaler Client Connector App Profiles\n.\nSupports Wi-Fi Name (SSID) as a condition for trusted network criteria. To learn more, see \nConfiguring Trusted Networks for Zscaler Client Connector\n.\nSupports choosing either Packet Monitor (Pktmon) or Npcap as a diagnostic tool for local packet capture. To learn more, see \nConfiguring Zscaler Client Connector App Profiles\n.\nSupports an option in the app for the user to change the language in which the app displays to German.\nSupports using machine tunnels in Business Continuity mode to allow devices to stay connected to Private Access apps when the Zscaler cloud is unreachable.\nSupports using the WFP driver instead of Npcap when sending traceroute packets to Digital Experience. To learn more, see \nConfiguring Zscaler Client Connector App Profiles\n.\nSupports using a custom logo in place of the Zscaler logo in the various screens of the new, modernized Zscaler Client Connector UI and in end user notifications. To learn more, see \nCustomizing the Zscaler Client Connector Theme\n.\nSupports entering Business Continuity during enrollment if a user experiences authentication failures or network issues. To learn more, see \nConfiguring Business Continuity\n.\nEnhances Business Continuity to enter Business Continuity mode during enrollment when Zscaler Client Connector can't reach the Zscaler Admin Console. To learn more, see \nAbout Business Continuity\n.\nImproves the user-switching process for Imprivata integration, eliminating downtime during user switches, to help achieve better interoperability with applications such as Epic Systems. To learn more, see \nZscaler Client Connector and Imprivata Integration\n.\nSupports using special formatting to add links and line breaks in end user notifications (EUNs) from Internet & SaaS. To learn more, see \nAbout Zscaler Client Connector-Based End User Notifications\n.\nSupports Endpoint Data Loss Prevention (DLP) on ARM processor-based Windows machines when using the ZDP Module version 26.08 and later. To learn more, see \nAbout Endpoint Data Loss Prevention\n.\nSupports a device posture check for whether a device is connected to a partner tenant. To learn more, see \nConfiguring Device Posture Profiles\n.\nSupports using wildcards in FQDNs for Network Segments for VPN (for Legacy Apps). To learn more, see \nConfiguring Network Segments\n.\nSupports using a Domain Public Key with the Business Continuity domain. To learn more, see \nConfiguring Zscaler Client Connector App Profiles\n.\nEnhances Internet & SaaS disaster recovery by supporting sending Zscaler Tunnel (Z-Tunnel) 2.0 traffic to the Business Continuity Cloud if Z-Tunnel 2.0 fails. To learn more, see \nConfiguring Forwarding Profiles for Zscaler Client Connector\n.\nSupports prioritizing whether the ZDX Module connects to the Digital Experience service directly or through a proxy. To learn more, see \nConfiguring Zscaler Client Connector App Profiles\n.\nSupports using the ind.zscalertwo.net subcloud in the cloudName installation parameter for Zscaler Client Connector deployments in India.\nEnables automatic installation of the endpoint software used with Endpoint AI Security Security through Zscaler Client Connector. To learn more, contact your Zscaler Account team.\nSupports launching Zscaler Client Connector without waiting for the Windows desktop to display (which was prevented when another app such as Windows Autopilot occupied the full screen indefinitely) by adding an installation parameter to skip the requirement that the desktop be visible. To learn more, see \nSupported Parameters for Zscaler Client Connector for Windows\n.\nUpdates the retrial logic for VPN (for Legacy Apps) to retry the existing VPN Service Edge 3 times 15 seconds apart after a network issue causes disconnection instead of immediately switching to another Service Edge. To learn more, see \nPrivate Access (ZPA) Ranges and Limitations\n.\nUpdates VPN (for Legacy Apps) to continue retrying gateway connections with an exponential backoff capped at 60 seconds, even after 5 successive failures.\nFixes an issue where Zscaler Client Connector disabled hardware offloading features in the LWF driver, even though Adapter Hardware Offloading was enabled.\nFixes an issue where traffic bypassed for URLs with hostnames greater than 64 characters resulted in truncated hostnames in Internet & SaaS logs when Flow Logging was enabled.\nFixes an issue where users couldn't change their Windows password while Zscaler Client Connector was connected over a machine tunnel in Strict Enforcement mode.\nFixes an issue where the private key could be exposed when using VPN (for Legacy Apps).\nFixes an issue where Zscaler Client Connector remained in a \nRestarting service\n status after users clicked Restart Service in the app.\nFixes an issue that caused intermittent DNS timeouts and sporadic connection instability for VPN traffic bypassed using process-based application bypasses.\nFixes an issue where Zscaler Client Connector failed to properly handle bursts of DNS requests, resulting in intermittent DNS failures and failures with Cisco ISE postures.\nFixes an issue where users received a \nChaining Authentication Error\n message if a manual policy update happened at the same time as a periodic policy update until they resolved the issue by updating the policy or restarting the Zscaler service.\nUpdates the Enable DTLS Instability Detection and Fallback option to improve response time when falling back to TLS after DTLS performance deteriorates.\nFixes an issue with slow throughput that occurred when accessing an SMB (Server Message Block) file share through an app segment with the Double Encryption option enabled.\nFixes an issue where, when using Dynamic ZIA Service Edge Assignment, Zscaler Client Connector didn't display a user notification that the Service Edge had switched if the switch happened before the dynamic probes detected the issue.\nFixes an issue where the Disable ZIA OTP, Disable ZPA OTP, and Logout OTP one-time passwords failed for customers using Authentication Service due to a server and app password mismatch that occurred after registration.\nFixes an issue where, when the forwarding profile wasn't set to Enforce Proxy, Zscaler Client Connector removed the system proxy after exiting the app.\nFixes an issue where captive portal detection failed on networks using captive portals that return chunked HTTP responses (uncommon on guest Wi-Fi).\nFixes an issue where Zscaler Client Connector remained in an On-Trusted Network after the device woke from standby or sleep mode, even if the network had changed.\nUpgrades the version of SQLite used by Zscaler Client Connector to SQLite version 3.53.1.\nFixes an issue where Private Access reauthentication was delayed or displayed a blank login page when using WebView2 authentication.\nFixes an issue where captive portal detection failed when a device connected to a captive portal that redirected Zscaler Client Connector to an HTTPS site on a non-standard port or to a site with an atypical URL path (e.g., no leading slash).\nFixes an issue where users were prompted to reauthenticate Private Access even though Private Access was disabled on the network based on the network criteria.\nFixes an issue where IP inclusions weren't enforced after a device resumed from a multi-day sleep, resulting in internet traffic bypassing Internet & SaaS after switching network types.\nFixes an issue where, even if the Restore LWF Adapter Binding feature was enabled, Zscaler Client Connector didn't attempt to rebind the adapter if the initial attempt failed.\nUpdates the Enforce Secure PAC URLs feature to normalize HTTP URLs to HTTPS and to limit HTTP fallback.\nFixes an issue where, if Zscaler Client Connector is upgraded, there could be a delay in installing the Zscaler Client Connector driver which could cause the system to enter an error state (display a blue screen) after the upgrade or system restart.\nFixes an issue where Zscaler Client Connector continuously tried re-registering Private Access if the first attempt failed due to a SAML token request failure (e.g., an expired identity JWT) instead of retrying the token request.\nPrevents memory corruption in the Private Access certificate timeout handler caused by race conditions. (CVE-2026-25687)\nFixes an issue where posture checks weren't evaluated correctly for a partner if the domain of the partner tenant is on a different cloud than the main tenant.\nFixes an issue when using an SCCM virtual adapter where a tunnel crash could occur after traffic forwarding for Private Access switched and the Send Location Hint to Client Connector option was enabled.\nFixes an issue with the fail-close, application bypass, block domain profile detection, and captive portal lockdown features that could cause a tunnel crash.\nFixes an issue where, in a no-default route environment, policy updates were sent directly instead of through the tunnel even though Tunnel Internal Client Connector Traffic was enabled.\nFixes an issue where Acceptable Use Policy (AUP) data was reset during Private Access reauthentication, resulting in Private Access entitlement being removed for multiple users.\nFixes an issue where notifications from the Zscaler Notification Framework were brought into focus even though the Bring Notification to Focus option was disabled.\nFixes an issue where the policy download for a partner tenant didn't include the Ignore Client Cert errors for Webview 2 value, leading to partner tenant reauthentication failures.\nFixes an issue where, for devices authenticating with an IdP as a Private Access app segment and using the machine tunnel on a network identified by Trusted Network Criteria, first-time enrollment failed during Private Access registration if the app profile had Business Continuity enabled.\nFixes an issue where, if the forwarding PAC file for the Off-Trusted Network wasn't reachable, Zscaler Client Connector applied the forwarding PAC file for the On-Trusted Network after switching from a trusted to untrusted network.\nFixes an issue where the Update App and Update Policy options on the More window in the app didn't reappear after deactivating Business Continuity mode.\nFixes an issue where VPN Service Edge tunnel connections intermittently failed or dropped after logging off and then logging back in to Windows.\nUpdates the network detection process to treat network detection failures as being on an Off-Trusted Network to prevent devices from remaining in an On-Trusted Network state if DNS hostname resolution is delayed.\nFixes an issue where Zscaler Client Connector used weak cipher suites when performing the CRL check for the Client Certificate device posture check.\nFixes an issue where fragmented packet handling in Zscaler Client Connector could cause the tunnel service to become unresponsive and temporarily disrupt network connectivity.\nFixes an issue where users couldn't access Private Access resources when the DNS responses, such as SRV (Service) records, were large and occasionally became fragmented.\nFixes an issue where file uploads using WinSCP (Windows Secure Copy) became progressively slower when connecting to an FTP-SFTP server using Private Access.\nFixes a Windows registry value to prevent unquoted service path enumeration.\nUpdates the ZEP (Zscaler Endpoint Protection) installer to address a specific gap in \nanti-tampering protection\n for code injections.\nFixes an issue where Zscaler Client Connector continued to populate the username field in the IdP login with the SAM account name after customers updated the Username Format to use the User Principal Name.\nFixes an issue where, if customers had many trusted networks with hostname-based trusted network criteria, Zscaler Client Connector remained in a \nConnecting\n state due to resolving the same hostname individually for each trusted network.\nFixes an issue where Zscaler Client Connector displayed the default notification after a transaction was blocked by a Data Loss Prevention (DLP) policy rule instead of the notification from the DLP template.\nFixes an issue where endpoint activity wasn't detected if Endpoint Data Loss Prevention (DLP) was enabled for a user before the user enrolled in Zscaler Client Connector.\nFixes an issue where the Firewall device posture check failed if any firewall profile had been disabled by a GPO policy even if another profile was enabled.\nFixes high CPU usage due to an issue with captive portal detection that occurred when Zscaler Client Connector failed to resolve or connect through the local proxy.\nFixes an issue where Authentication Service users received an \nInconsistency in user credentials is detected\n error when reauthenticating to Private Access.\nFixes an issue where Zscaler Client Connector could experience frequent disconnections on devices with another application that modifies OpenSSL environment variables when FIPS-compliant libraries are enabled.\nFixes an issue where Zscaler Client Connector remained in a \nConnecting\n state or the ZSATunnel process didn't start when running on AWS VDI environments using Windows Server 2019 or Windows Server 2022.\nFixes an issue where default Wi-Fi interface binding issues could occur after upgrading Zscaler Client Connector, resulting in an Endpoint FW/AV error.\nFixes an issue where Zscaler Client Connector showed the VPN Service Edge as connected even after a network disconnect.\nFixes an issue where users could not load their captive portal due to Zscaler Client Connector failing to detect the portal.\nFixes an issue where, after reauthentication to Private Access, the Zscaler Client Connector app icon could disappear until a service restart.\nFixes an issue where the app could crash after a Private Access connection reset while Zscaler Client Connector was clearing buffered data after the connection closed.\nFixes an issue where, after removing and then re-adding a network segment, the routing table wasn't updated, preventing the user from connecting to that segment until they restarted Zscaler Client Connector.\nFixes an issue where Zscaler Client Connector correctly used the PAC file entered for \noverriding protocol settings\n initially but then replaced it with the PAC file from the app profile.\nFixes an issue where the app displayed the partner tenant username as the signed-in user when a user added or logged in to a partner tenant after enrolling in the main tenant.\nFixes a connectivity issue in Z-Tunnel 2.0 where enabling \nPath MTU Discovery\n with DTLS failed to probe the path MTU correctly, causing packets to be silently dropped on lower-MTU paths.\nFixes an issue where the Zscaler Client Connector tray icon could be missing and traffic could go directly to the web after a device resumed from sleep if the tunnel started before the tray process.\nFixes an issue where tray monitoring got stuck after a device entered sleep/hibernate mode, resulting in the app disappearing even though the Zscaler processes were still active.\nFixes an issue in Z-Tunnel 2.0 where transient read failures during TLS renegotiation with Zscaler proxy servers could trigger unnecessary failover to the secondary tunnel and cause unexpected disconnections.\nFixes an issue where access to Microsoft 365 resources was blocked and a \nW365 blocked: Non-compliant machine\n message displayed due to an incorrect Firewall device posture check failure.",
+   "summary_page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+   "key": "ee9c1a68a1a9137f",
+   "section": "Client Connector",
+   "products": [
+    "Client Connector"
+   ],
+   "importance": 4,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Client Connector (macOS)",
+   "title": "Zscaler Client Connector 4.10.0.36 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026?applicable_category=macOS&applicable_version=4.10.0.36&deployment_date=2026-09-30&id=1543119",
+   "date": "2026-09-30",
+   "feed_text": "Supports using machine tunnels with Private Access (ZPA) apps when using Transparent Proxy-based Interception. To learn more, see \nDeploying Zscaler Client Connector with Jamf Pro for macOS\n, \nDeploying Zscaler Client Connector with Microsoft Intune for macOS\n, or \nDeploying Zscaler Client Connector with Workspace ONE UEM for macOS\n.\nFixes an issue where Zscaler Client Connector repeatedly disconnected and reconnected when the Add Ifscope Route option was enabled in the app profile in Route-based Traffic Interception mode.\nFixes an issue where Zscaler Client Connector ignored custom PAC URLs when Strict Enforcement mode was enabled while using machine tunnels in Route-based Traffic Interception mode.\nFixes an issue where users intermittently received a \nDNS_PROBE_FINISHED_NXDOMAIN\n error when trying to access existing external sites using Internet & SaaS in Transparent-based Proxy Interception Mode.\nFixes an issue where the Zscaler CLI was incorrectly reporting an authentication status of \nAUTHENTICATION_REQUIRED\n instead of \nREGISTRATION_REQUIRED\n.\nFixes an issue where Zscaler Client Connector failed to clear all cached Kerberos tickets when the Force Kerberos Ticket Refresh after Private Access Reauthentication option is enabled in the app profile, prompting unexpected reauthentication.\nFixes an issue where Zscaler Client Connector did not retain user configuration changes after app restart.\nFixes an issue where Zscaler Client Connector ignored user-configured PAC URLs when attempting to override settings locally.\nFixes an issue where the Zscaler Client Connector returns \nfalse\n for all unsupported postures.\nFixes an issue where Zscaler Client Connector did not use the default browser when the app was installed with the \nexternalRedirect\n installation parameter set to \n1\n and Authentication Browser Type under Platform Settings was set to Browser-Based Authentication with Default Browser enabled or to WebAuthn Popup Browser.\nFixes an issue where users were prompted to reauthenticate Private Access even though the Forwarding Profile Action for Private Access for the On-Trusted Network type was set to None.\nFixes an issue where users with Transparent Proxy-based Interception mode enabled could not access certain websites in Chromium-based browsers and via \ncurl\n when the Custom IP-Based Application Bypass field configured in Zscaler Admin Console contained an empty string.\nFixes an issue where users could not load their captive portal due to Zscaler Client Connector failing to detect the portal.\nFixes an issue where Zscaler Client Connector reported an incorrect posture evaluation result for Jamf Trust and marked the device as noncompliant when the app's Apple App Store signing certificate has expired.\nFixes an issue where enrollment could fail with a \nDomain not Registered (3011)\n error when the \nRegister device with ZPA IDP Username\n setting was enabled for customers who don't use Private Access.\nFixes an issue that resulted in FW/AV errors by adding the Process DNS Without Proxy Redirection option to change DNS processing logic. Zscaler recommends enabling this option when using Route-based Traffic Interception. To learn more, see \nConfiguring Zscaler Client Connector App Profiles\n.",
+   "summary_page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+   "key": "a953ffba21bb94bf",
+   "section": "Client Connector",
+   "products": [
+    "Client Connector",
+    "ZPA"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Risk360",
+   "title": "SOC 2 and GDPR Compliance Support",
+   "url": "https://help.zscaler.com/risk360/release-upgrade-summary-2026?applicable_category=zscalerrisk.net&deployment_date=2026-09-30&id=1546622",
+   "date": "2026-09-30",
+   "feed_text": "The Risk360 service supports the following compliance frameworks for risk assessment:\nSystem and Organization Controls 2 (SOC 2)\nSee image.\nGeneral Data Protection Regulation (GDPR)\nSee image.\nTo learn more, see \nAssessing Compliance\n.",
+   "summary_page": "https://help.zscaler.com/risk360/release-upgrade-summary-2026",
+   "key": "70edda3daad644d0",
+   "section": "SecOps",
+   "products": [
+    "Risk360"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Secure AI Apps & Infrastructure",
+   "title": "AI Red Teaming Policy Generator support for Azure Guardrails",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-30&id=1546262",
+   "date": "2026-09-30",
+   "feed_text": "Policy Generator now supports Azure Guardrails, enabling the direct generation of policies tailored to configured AI Apps. Each generated policy includes an API Request featuring the Azure Resource Manager command required to establish the content filter policy, alongside a JSON Formatted Policy that uses Azure's RAI policy schema for the request body.",
+   "summary_page": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026",
+   "key": "32c070846b205b1c",
+   "section": "AI Security",
+   "products": [
+    "AI Red Teaming"
+   ],
+   "importance": 3,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Secure AI Apps & Infrastructure",
+   "title": "AI Red Teaming AI App Diagnostics",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-30&id=1546260",
+   "date": "2026-09-30",
+   "feed_text": "AIRT introduces AI App Diagnostic to validate various aspects of the application prior to running a full probe. After working with many customers, we have found that configuration and integration issues were often discovered only after a probe run had started, \nwhich caused failed or blocked runs and misleading findings. This feature will perform various validation checks to minimize any setup issues.",
+   "summary_page": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026",
+   "key": "ef0582d24630e023",
+   "section": "AI Security",
+   "products": [
+    "AI Red Teaming"
+   ],
+   "importance": 2,
+   "competitive": false
+  }
+ ],
+ "digests": [
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "ZPA App Connector",
+   "title": "App Connector Version 26.57.3",
+   "url": "https://help.zscaler.com/zpa/app-connector-release-summary-2026?applicable_category=private.zscaler.com&applicable_version=26.57.3&deployment_date=2026-09-24&id=1542994",
+   "date": "2026-09-24",
+   "feed_text": "An update was released for App Connector that includes bug fixes, optimizations, and version enhancements.\nYour App Connectors will be updated based on your software update schedule as configured per App Connector group. To learn more, see \nUnderstanding Software Updates in Private Access\n.\nTo learn more, see \nManager Software Updates\n.",
+   "summary_page": "https://help.zscaler.com/zpa/app-connector-release-summary-2026",
+   "key": "8138780b479f4f31",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "ZPA App Connector",
+   "title": "App Connector Version 26.56.9",
+   "url": "https://help.zscaler.com/zpa/app-connector-release-summary-2026?applicable_category=private.zscaler.com&applicable_version=26.56.9&deployment_date=2026-09-03&id=1543140",
+   "date": "2026-09-03",
+   "feed_text": "An update was released for App Connector that includes bug fixes, optimizations, and version enhancements.\nYour App Connectors will be updated based on your software update schedule as configured per App Connector group. To learn more, see \nUnderstanding Software Updates in Private Access\n.\nTo learn more, see \nManager Software Updates\n.",
+   "summary_page": "https://help.zscaler.com/zpa/app-connector-release-summary-2026",
+   "key": "fb23e9e8db3fd437",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "ZPA Private Service Edge",
+   "title": "Private Service Edge Version 26.56.9",
+   "url": "https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026?applicable_category=private.zscaler.com&applicable_version=26.56.9&deployment_date=2026-09-03&id=1543143",
+   "date": "2026-09-03",
+   "feed_text": "An update was released for Private Service Edge that includes bug fixes, optimizations, and version enhancements.\nYour Private Service Edges will be updated based on your software update schedule as configured per Private Service Edge group. To learn more, see \nUnderstanding Software Updates in Private Access\n.\nTo learn more, see \nManager Software Updates\n.",
+   "summary_page": "https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026",
+   "key": "4e8cf2868aaead8d",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "ZPA Network Connector",
+   "title": "Network Connector Version 26.57.3",
+   "url": "https://help.zscaler.com/zpa/network-connector-release-summary-2026?applicable_category=private.zscaler.com&applicable_version=26.57.3&deployment_date=2026-09-24&id=1542997",
+   "date": "2026-09-24",
+   "feed_text": "An update was released for Network Connector that includes bug fixes, optimizations, and version enhancements.\nYour Network Connector will be updated based on your software update schedule as configured per Network Connector group. To learn more, see \nUnderstanding Software Updates in Private Access\n.\nTo learn more, see \nManager Software Updates\n.",
+   "summary_page": "https://help.zscaler.com/zpa/network-connector-release-summary-2026",
+   "key": "2fc8c9ec85c56665",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "ZPA Network Connector",
+   "title": "Network Connector Version 26.56.9",
+   "url": "https://help.zscaler.com/zpa/network-connector-release-summary-2026?applicable_category=private.zscaler.com&applicable_version=26.56.9&deployment_date=2026-09-03&id=1543144",
+   "date": "2026-09-03",
+   "feed_text": "An update was released for Network Connector that includes bug fixes, optimizations, and version enhancements.\nYour Network Connectors will be updated based on your software update schedule as configured per Network Connector group. To learn more, see \nUnderstanding Software Updates in Private Access\n.\nTo learn more, see \nManager Software Updates\n.",
+   "summary_page": "https://help.zscaler.com/zpa/network-connector-release-summary-2026",
+   "key": "5550ccfc44c15657",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "ZPA Private Cloud Controller",
+   "title": "Private Cloud Controller Version 26.57.3",
+   "url": "https://help.zscaler.com/zpa/private-cloud-controller-release-summary-2026?applicable_category=private.zscaler.com&applicable_version=26.57.3&deployment_date=2026-09-24&id=1542996",
+   "date": "2026-09-24",
+   "feed_text": "An update was released for Private Cloud Controller that includes bug fixes, optimizations, and version enhancements.\nYour Private Cloud Controllers will be updated based on your software update schedule as configured per Private Cloud Controller group. To learn more, see \nUnderstanding Software Updates in Private Access\n.\nTo learn more, see \nManager Software Updates\n.",
+   "summary_page": "https://help.zscaler.com/zpa/private-cloud-controller-release-summary-2026",
+   "key": "fec2b8aa6ba14ea6",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "ZPA Private Cloud Controller",
+   "title": "Private Cloud Controller Version 26.56.9",
+   "url": "https://help.zscaler.com/zpa/private-cloud-controller-release-summary-2026?applicable_category=private.zscaler.com&applicable_version=26.56.9&deployment_date=2026-09-03&id=1543142",
+   "date": "2026-09-03",
+   "feed_text": "An update was released for Private Cloud Controller that includes bug fixes, optimizations, and version enhancements.\nYour Private Cloud Controllers will be updated based on your software update schedule as configured per Private Cloud Controller group. To learn more, see \nUnderstanding Software Updates in Private Access\n.\nTo learn more, see \nManager Software Updates\n.",
+   "summary_page": "https://help.zscaler.com/zpa/private-cloud-controller-release-summary-2026",
+   "key": "339324789ab0c9e7",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Client Connector",
+   "title": "Zscaler Client Connector Service 4.5.6",
+   "url": "https://help.zscaler.com/zscaler-client-connector/release-upgrade-summary-2026?applicable_category=mobile.zscalertwo.net&deployment_date=2026-09-11&id=1542801",
+   "date": "2026-09-11",
+   "feed_text": "Adds a platform setting that enables control of the Use 64-Bit Installer for Windows option when configuring an app update in the \nZscaler Client Connector App Store\n.\nAs of June 2026, Zscaler releases only 64-bit versions of Zscaler Client Connector for Windows. To learn more, see the \ntrust post\n.\nFixes an issue where the policy download for a partner tenant didn’t include the \nIgnore Client Cert errors for Webview 2\n value, leading to partner tenant reauthentication failures.\nUpdates the User Groups drop-down menu in app profiles to append the source of the group to clarify the source when user groups have the same name.\nFixes an issue where the Full permission wasn’t available as a permissions option for new admin roles needing read and write permissions for configuring Application Bypasses. To learn more, see \nAdding Roles\n.\nFixes an issue where the Serial Number on the \nZscaler Client Connector Registered Device Details\n window was blank for iOS devices.\nFixes an issue where selecting Clear All in Top 50 Failed Posture Profiles widget in the \nDevice Posture page\n cleared the check boxes but didn’t allow you to select new profiles.",
+   "summary_page": "https://help.zscaler.com/zscaler-client-connector/release-upgrade-summary-2026",
+   "key": "abd1fffd3d9bdc4e",
+   "section": "Client Connector",
+   "products": [
+    "Client Connector"
+   ],
+   "importance": 2,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Client Connector (Windows)",
+   "title": "Zscaler Client Connector 4.10.0.477 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026?applicable_category=Windows&applicable_version=4.10.0.477&deployment_date=2026-09-30&id=1546192",
+   "date": "2026-09-30",
+   "feed_text": "Fixes an issue where default Wi-Fi interface binding issues could occur after upgrading Zscaler Client Connector, resulting in an Endpoint FW/AV error.\nFixes an issue where Zscaler Client Connector the \nVPN Service Edge\n as connected even after a network disconnect.\nFixes an issue where users could not load their captive portal due to Zscaler Client Connector failing to detect the portal.\nUpdates VPN (for Legacy Apps) to continue retrying gateway connections with an exponential backoff capped at 60 seconds, even after 5 successive failures.\nFixes an issue where, after reauthentication to Private Access, the Zscaler Client Connector app icon could disappear until a service restart.\nFixes an issue where the app could crash after a Private Access connection reset while Zscaler Client Connector was clearing buffered data after the connection closed.\nFixes an issue where, after removing and then re-adding a network segment, the routing table wasn't updated, preventing the user from connecting to that segment until they restarted Zscaler Client Connector.\nFixes an issue where Zscaler Client Connector correctly used the PAC file entered for \noverriding protocol settings\n initially but then replaced it with the PAC file from the app profile.\nFixes an issue where the app displayed the partner tenant username as the signed-in user when a user added or logged in to a partner tenant after enrolling in the main tenant.\nFixes a connectivity issue in Zscaler Tunnel (Z-Tunnel) 2.0 where enabling \nPath MTU Discovery\n with DTLS failed to probe the path MTU correctly, causing packets to be silently dropped on lower-MTU paths.\nFixes an issue where the Zscaler Client Connector tray icon could be missing and traffic could go directly to the web after a device resumed from sleep if the tunnel started before the tray process.\nFixes an issue in Zscaler Tunnel (Z-Tunnel) 2.0 where transient read failures during TLS renegotiation with Zscaler proxy servers could trigger unnecessary failover to the secondary tunnel and cause unexpected disconnections.\nFixes an issue where access to Microsoft 365 resources was blocked and a \nW365 blocked: Non-compliant machine\n message displayed due to an incorrect Firewall device posture check failure.\nFixes an issue where single sign-on (SSO) failed and users were prompted to reauthenticate to Private Access when Zscaler Client Connector switched to Business Continuity mode while on a trusted network.",
+   "summary_page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+   "key": "7345446321e4015a",
+   "section": "Client Connector",
+   "products": [
+    "Client Connector"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Client Connector (Windows)",
+   "title": "Zscaler Client Connector 4.9.0.481 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026?applicable_category=Windows&applicable_version=4.9.0.481&deployment_date=2026-09-29&id=1546161",
+   "date": "2026-09-29",
+   "feed_text": "Fixes an issue where default Wi-Fi interface binding issues could occur after upgrading Zscaler Client Connector, resulting in an Endpoint FW/AV error.\nFixes an issue where users could not load their captive portal due to Zscaler Client Connector failing to detect the portal.\nUpdates VPN (for Legacy Apps) to continue retrying gateway connections with an exponential backoff capped at 60 seconds, even after 5 successive failures.\nFixes an issue where the app could crash after a Private Access connection reset while Zscaler Client Connector was clearing buffered data after the connection closed.\nFixes an issue where Zscaler Client Connector correctly used the PAC file entered for \noverriding protocol settings\n initially but then replaced it with the PAC file from the app profile.\nFixes a connectivity issue in Zscaler Tunnel (Z-Tunnel) 2.0 where enabling \nPath MTU Discovery\n with DTLS failed to probe the path MTU correctly, causing packets to be silently dropped on lower-MTU paths.\nFixes an issue where the Zscaler Client Connector tray icon could be missing and traffic could go directly to the web after a device resumed from sleep if the tunnel started before the tray process.\nFixes an issue where tray monitoring got stuck after a device entered sleep/hibernate mode, resulting in the app disappearing even though the Zscaler processes were still active.\nFixes an issue in Z-Tunnel 2.0 where transient read failures during TLS renegotiation with Zscaler proxy servers could trigger unnecessary failover to the secondary tunnel and cause unexpected disconnections.\nFixes an issue where access to Microsoft 365 resources was blocked and a \nW365 blocked: Non-compliant machine\n message displayed due to an incorrect Firewall device posture check failure.\nFixes an issue where single sign-on (SSO) failed and users were prompted to reauthenticate to Private Access when Zscaler Client Connector switched to Business Continuity mode while on a trusted network.",
+   "summary_page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+   "key": "8247f070d9ebad93",
+   "section": "Client Connector",
+   "products": [
+    "Client Connector"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Client Connector (Windows)",
+   "title": "Zscaler Client Connector 4.7.0.382 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026?applicable_category=Windows&applicable_version=4.7.0.382&deployment_date=2026-09-28&id=1546160",
+   "date": "2026-09-28",
+   "feed_text": "Fixes an issue where, if the Windows certificate store included an unsupported certificate, the app disappeared from the system tray and Zscaler Client Connector consumed excessive memory.\nFixes an issue where, after reauthentication to Private Access, the Zscaler Client Connector app icon could disappear until a service restart.\nFixes an issue where the app displayed the partner tenant username as the signed-in user when a user added or logged in to a partner tenant after enrolling in the main tenant.\nFixes a connectivity issue in Zscaler Tunnel (Z-Tunnel) 2.0 where enabling \nPath MTU Discovery\n with DTLS failed to probe the path MTU correctly, causing packets to be silently dropped on lower-MTU paths.",
+   "summary_page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+   "key": "57395008b3878170",
+   "section": "Client Connector",
+   "products": [
+    "Client Connector"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Client Connector (Windows)",
+   "title": "Zscaler Client Connector 4.8.0.312 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026?applicable_category=Windows&applicable_version=4.8.0.312&deployment_date=2026-09-28&id=1546146",
+   "date": "2026-09-28",
+   "feed_text": "Fixes an issue where default Wi-Fi interface binding issues could occur after upgrading Zscaler Client Connector, resulting in an Endpoint FW/AV error.\nFixes an issue where users could not load their captive portal due to Zscaler Client Connector failing to detect the portal.\nFixes an issue where, if the Windows certificate store included an unsupported certificate, the app disappeared from the system tray and Zscaler Client Connector consumed excessive memory.\nFixes an issue where, after reauthentication to Private Access, the Zscaler Client Connector app icon could disappear until a service restart.\nFixes an issue where the app could crash after a Private Access connection reset while Zscaler Client Connector was clearing buffered data after the connection closed.\nFixes an issue where, after removing and then re-adding a network segment, the routing table wasn't updated, preventing the user from connecting to that segment until they restarted Zscaler Client Connector.\nFixes an issue where the app displayed the partner tenant username as the signed-in user when a user added or logged in to a partner tenant after enrolling in the main tenant.\nFixes a connectivity issue in Z-Tunnel 2.0 where enabling \nPath MTU Discovery\n with DTLS failed to probe the path MTU correctly, causing packets to be silently dropped on lower-MTU paths.\nFixes an issue where tray monitoring got stuck after a device entered sleep/hibernate mode, resulting in the app disappearing even though the Zscaler processes were still active.",
+   "summary_page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+   "key": "e84644ac8d3b6209",
+   "section": "Client Connector",
+   "products": [
+    "Client Connector"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Client Connector (macOS)",
+   "title": "Zscaler Client Connector 4.5.2.372 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026?applicable_category=macOS&applicable_version=4.5.2.372&deployment_date=2026-09-30&id=1543116",
+   "date": "2026-09-30",
+   "feed_text": "Supports using machine tunnels with Private Access (ZPA) apps when using Transparent Proxy-based Interception. To learn more, see \nDeploying Zscaler Client Connector with Jamf Pro for macOS\n, \nDeploying Zscaler Client Connector with Microsoft Intune for macOS\n, or \nDeploying Zscaler Client Connector with Workspace ONE UEM for macOS\n.\nFixes an issue where Zscaler Client Connector repeatedly disconnected and reconnected when the Add Ifscope Route option was enabled in the app profile in Route-based Traffic Interception mode.\nFixes an issue where Zscaler Client Connector ignored custom PAC URLs when Strict Enforcement mode was enabled while using machine tunnels in Route-based Traffic Interception mode.\nFixes an issue where users intermittently received a \nDNS_PROBE_FINISHED_NXDOMAIN\n error when trying to access existing external sites using Internet & SaaS in Transparent-based Proxy Interception Mode.\nFixes an issue where the Zscaler CLI was incorrectly reporting an authentication status of \nAUTHENTICATION_REQUIRED\n instead of \nREGISTRATION_REQUIRED\n.\nFixes an issue where the Zscaler Client Connector returns \nfalse\n for all unsupported postures.\nFixes an issue where users with Transparent Proxy-based Interception mode enabled could not access certain websites in Chromium-based browsers and via \ncurl\n when the Custom IP-Based Application Bypass field configured in Zscaler Admin Console contained an empty string.\nFixes an issue where Zscaler Client Connector reported an incorrect posture evaluation result for Jamf Trust and marked the device as noncompliant when the app's Apple App Store signing certificate has expired.\nFixes an issue where enrollment could fail with a \nDomain not Registered (3011)\n error when the \nRegister device with ZPA IDP Username\n setting was enabled for customers who don't use Private Access.\nFixes an issue that resulted in FW/AV errors by adding the Process DNS Without Proxy Redirection option to change DNS processing logic. Zscaler recommends enabling this option when using Route-based Traffic Interception. To learn more, see \nConfiguring Zscaler Client Connector App Profiles\n.",
+   "summary_page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+   "key": "cd0fe0d3202da16c",
+   "section": "Client Connector",
+   "products": [
+    "Client Connector"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Client Connector (macOS)",
+   "title": "Zscaler Client Connector 4.7.0.380 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026?applicable_category=macOS&applicable_version=4.7.0.380&deployment_date=2026-09-30&id=1543117",
+   "date": "2026-09-30",
+   "feed_text": "Supports using machine tunnels with Private Access (ZPA) apps when using Transparent Proxy-based Interception. To learn more, see \nDeploying Zscaler Client Connector with Jamf Pro for macOS\n, \nDeploying Zscaler Client Connector with Microsoft Intune for macOS\n, or \nDeploying Zscaler Client Connector with Workspace ONE UEM for macOS\n.\nFixes an issue where Zscaler Client Connector repeatedly disconnected and reconnected when the Add Ifscope Route option was enabled in the app profile in Route-based Traffic Interception mode.\nFixes an issue where Zscaler Client Connector ignored custom PAC URLs when Strict Enforcement mode was enabled while using machine tunnels in Route-based Traffic Interception mode.\nFixes an issue where users intermittently received a \nDNS_PROBE_FINISHED_NXDOMAIN\n error when trying to access existing external sites using Internet & SaaS in Transparent-based Proxy Interception Mode.\nFixes an issue where the Zscaler CLI was incorrectly reporting an authentication status of \nAUTHENTICATION_REQUIRED\n instead of \nREGISTRATION_REQUIRED\n.\nFixes an issue where Zscaler Client Connector did not retain user configuration changes after app restart.\nFixes an issue where Zscaler Client Connector ignored user-configured PAC URLs when attempting to override settings locally.\nFixes an issue where the Zscaler Client Connector returns \nfalse\n for all unsupported postures.\nFixes an issue where Zscaler Client Connector did not use the default browser when the app was installed with the \nexternalRedirect\n installation parameter set to \n1\n and Authentication Browser Type under Platform Settings was set to Browser-Based Authentication with Default Browser enabled or to WebAuthn Popup Browser.\nFixes an issue where users were prompted to reauthenticate Private Access even though the Forwarding Profile Action for Private Access for the On-Trusted Network type was set to None.\nFixes an issue where users with Transparent Proxy-based Interception mode enabled could not access certain websites in Chromium-based browsers and via \ncurl\n when the Custom IP-Based Application Bypass field configured in Zscaler Admin Console contained an empty string.\nFixes an issue where users could not load their captive portal due to Zscaler Client Connector failing to detect the portal.\nFixes an issue where Zscaler Client Connector reported an incorrect posture evaluation result for Jamf Trust and marked the device as noncompliant when the app's Apple App Store signing certificate has expired.\nFixes an issue where enrollment could fail with a \nDomain not Registered (3011)\n error when the \nRegister device with ZPA IDP Username\n setting was enabled for customers who don't use Private Access.\nFixes an issue that resulted in FW/AV errors by adding the Process DNS Without Proxy Redirection option to change DNS processing logic. Zscaler recommends enabling this option when using Route-based Traffic Interception. To learn more, see \nConfiguring Zscaler Client Connector App Profiles\n.",
+   "summary_page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+   "key": "915cbeff8964cae7",
+   "section": "Client Connector",
+   "products": [
+    "Client Connector"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Client Connector (macOS)",
+   "title": "Zscaler Client Connector 4.8.0.281 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026?applicable_category=macOS&applicable_version=4.8.0.281&deployment_date=2026-09-30&id=1543118",
+   "date": "2026-09-30",
+   "feed_text": "Supports using machine tunnels with Private Access (ZPA) apps when using Transparent Proxy-based Interception. To learn more, see \nDeploying Zscaler Client Connector with Jamf Pro for macOS\n, \nDeploying Zscaler Client Connector with Microsoft Intune for macOS\n, or \nDeploying Zscaler Client Connector with Workspace ONE UEM for macOS\n.\nFixes an issue where Zscaler Client Connector repeatedly disconnected and reconnected when the Add Ifscope Route option was enabled in the app profile in Route-based Traffic Interception mode.\nFixes an issue where Zscaler Client Connector ignored custom PAC URLs when Strict Enforcement mode was enabled while using machine tunnels in Route-based Traffic Interception mode.\nFixes an issue where users intermittently received a \nDNS_PROBE_FINISHED_NXDOMAIN\n error when trying to access existing external sites using Internet & SaaS in Transparent-based Proxy Interception Mode.\nFixes an issue where the Zscaler CLI was incorrectly reporting an authentication status of \nAUTHENTICATION_REQUIRED\n instead of \nREGISTRATION_REQUIRED\n.\nFixes an issue where Zscaler Client Connector failed to clear all cached Kerberos tickets when the Force Kerberos Ticket Refresh after Private Access Reauthentication option is enabled in the app profile, prompting unexpected reauthentication.\nFixes an issue where Zscaler Client Connector did not retain user configuration changes after app restart.\nFixes an issue where Zscaler Client Connector ignored user-configured PAC URLs when attempting to override settings locally.\nFixes an issue where the Zscaler Client Connector returns \nfalse\n for all unsupported postures.\nFixes an issue where Zscaler Client Connector did not use the default browser when the app was installed with the \nexternalRedirect\n installation parameter set to \n1\n and Authentication Browser Type under Platform Settings was set to Browser-Based Authentication with Default Browser enabled or to WebAuthn Popup Browser.\nFixes an issue where users were prompted to reauthenticate Private Access even though the Forwarding Profile Action for Private Access for the On-Trusted Network type was set to None.\nFixes an issue where users with Transparent Proxy-based Interception mode enabled could not access certain websites in Chromium-based browsers and via \ncurl\n when the Custom IP-Based Application Bypass field configured in Zscaler Admin Console contained an empty string.\nFixes an issue where users could not load their captive portal due to Zscaler Client Connector failing to detect the portal.\nFixes an issue where Zscaler Client Connector reported an incorrect posture evaluation result for Jamf Trust and marked the device as noncompliant when the app's Apple App Store signing certificate has expired.\nFixes an issue where enrollment could fail with a \nDomain not Registered (3011)\n error when the \nRegister device with ZPA IDP Username\n setting was enabled for customers who don't use Private Access.\nFixes an issue that resulted in FW/AV errors by adding the Process DNS Without Proxy Redirection option to change DNS processing logic. Zscaler recommends enabling this option when using Route-based Traffic Interception. To learn more, see \nConfiguring Zscaler Client Connector App Profiles\n.",
+   "summary_page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+   "key": "25b7742ddae87280",
+   "section": "Client Connector",
+   "products": [
+    "Client Connector"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "ZDX Module",
+   "title": "ZDX Module 4.8.2.1 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/zdx-module-release-summary-2026?applicable_category=Windows&applicable_version=4.8.2.1&deployment_date=2026-09-22&id=1545508",
+   "date": "2026-09-22",
+   "feed_text": "Rolls back an enhancement that tripped a \"process allowlist\" in certain edge case scenarios.",
+   "summary_page": "https://help.zscaler.com/zscaler-client-connector/zdx-module-release-summary-2026",
+   "key": "407727cc98f5bc36",
+   "section": "ZDX",
+   "products": [
+    "ZDX"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Zero Trust Cloud",
+   "title": "Support for VDI Provisioning Permission",
+   "url": "https://help.zscaler.com/zero-trust-cloud/release-upgrade-summary-2026?applicable_category=connector.zscalertwo.net&deployment_date=2026-09-25&id=1543206",
+   "date": "2026-09-25",
+   "feed_text": "Zscaler Cloud Connector supports the VDI Provisioning permission when adding admin roles. You can select Full, View Only, or None to apply permissions to an admin role.\nSee image.\nTo learn more, see \nAdding Admin Roles\n.",
+   "summary_page": "https://help.zscaler.com/zero-trust-cloud/release-upgrade-summary-2026",
+   "key": "7d95c7e14e7f31d3",
+   "section": "Cloud & Workloads",
+   "products": [
+    "Zero Trust Cloud"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Zero Trust Cloud",
+   "title": "Update to Zscaler Cloud Connector Microsoft Azure Instance Type",
+   "url": "https://help.zscaler.com/zero-trust-cloud/release-upgrade-summary-2026?applicable_category=connector.zscalertwo.net&deployment_date=2026-09-23&id=1542646",
+   "date": "2026-09-23",
+   "feed_text": "The Microsoft Azure VM instance type for Zscaler Cloud Connector has been updated to Standard D2ds v5.\nTo learn more, see \nDeploying Zscaler Cloud Connector with Microsoft Azure\n.",
+   "summary_page": "https://help.zscaler.com/zero-trust-cloud/release-upgrade-summary-2026",
+   "key": "8fbe0734d76dde7d",
+   "section": "Cloud & Workloads",
+   "products": [
+    "Zero Trust Cloud"
+   ],
+   "importance": 2,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Zero Trust Cloud VDI",
+   "title": "Zscaler Client Connector for VDI 1.7.0.18 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zero-trust-cloud/zscaler-client-connector-vdi-release-summary-2026?applicable_category=Windows&applicable_version=1.7.0.18&deployment_date=2026-09-11&id=1545435",
+   "date": "2026-09-11",
+   "feed_text": "Improves stability and fixes a deadlock issue that caused \nsessionListMutex\n timeouts.",
+   "summary_page": "https://help.zscaler.com/zero-trust-cloud/zscaler-client-connector-vdi-release-summary-2026",
+   "key": "86209ed9cdbc76b9",
+   "section": "Cloud & Workloads",
+   "products": [
+    "Zero Trust Cloud"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "DSPM",
+   "title": "Compliance Dashboard Enhancements",
+   "url": "https://help.zscaler.com/dspm/release-upgrade-summary-2026?applicable_category=app.zsdpc.net&deployment_date=2026-09-17&id=1543132",
+   "date": "2026-09-17",
+   "feed_text": "The Compliance dashboard includes the following enhancements:\nA new tab, Findings, is available listing the open issues for specific resources and for the selected compliance framework.\nSee image.\nThe Saved View option is available for all the tabs. You can apply filters, show or hide columns in the table, and save this page setting. This allows you to return to the same customized page view without having to reapply the settings each time you visit the page.\nSee image.\nThe Data Stores column on the Policies tab is clickable. Clicking the number of data stores redirects you to the Findings tab to view the resources that are noncompliant, along with the policy ID pre-selected.\nSee image.\nTo learn more, see \nViewing Compliance Details\n.",
+   "summary_page": "https://help.zscaler.com/dspm/release-upgrade-summary-2026",
+   "key": "128469659585ad6d",
+   "section": "DLP",
+   "products": [
+    "DSPM"
+   ],
+   "importance": 2,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "DSPM",
+   "title": "GCP Single Project Onboarding",
+   "url": "https://help.zscaler.com/dspm/release-upgrade-summary-2026?applicable_category=app.zsdpc.net&deployment_date=2026-09-17&id=1543018",
+   "date": "2026-09-17",
+   "feed_text": "DSPM now supports the onboarding of Google Cloud Platform (GCP) single projects to monitor and scan the data stores within them. This option can be used when there are restrictions for onboarding projects at the organization level.\nSee image.\nTo learn more, see \nOnboarding a GCP Project\n.",
+   "summary_page": "https://help.zscaler.com/dspm/release-upgrade-summary-2026",
+   "key": "a34e465455a22f9c",
+   "section": "DLP",
+   "products": [
+    "DSPM"
+   ],
+   "importance": 2,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Agentic SOC",
+   "title": "View Items for Historical Measures",
+   "url": "https://help.zscaler.com/agentic-soc/release-upgrade-summary-2026?applicable_category=Agentic-SOC&deployment_date=2026-09-02&id=1546061",
+   "date": "2026-09-02",
+   "feed_text": "You can view historical measure conditions for items in a dashboard widget. The items that match the condition are displayed in the state they were in during the specified time period.\nSee image.\nTo learn more, see \nViewing Items in a Widget Segment\n.",
+   "summary_page": "https://help.zscaler.com/agentic-soc/release-upgrade-summary-2026",
+   "key": "bd1d9d7433345a90",
+   "section": "SecOps",
+   "products": [
+    "Agentic SOC"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Exposure Management",
+   "title": "View Items for Historical Measures",
+   "url": "https://help.zscaler.com/aem/release-upgrade-summary-2026?applicable_category=app.avalor.io&deployment_date=2026-09-02&id=1546057",
+   "date": "2026-09-02",
+   "feed_text": "You can view historical measure conditions for items in a dashboard widget. The items that match the condition are displayed in the state they were in during the specified time period.\nSee image.\nTo learn more, see \nViewing Items in a Widget Segment\n.",
+   "summary_page": "https://help.zscaler.com/aem/release-upgrade-summary-2026",
+   "key": "58ed85f20158a2c9",
+   "section": "SecOps",
+   "products": [
+    "Exposure Management"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Unified Vulnerability Management",
+   "title": "View Items for Historical Measures",
+   "url": "https://help.zscaler.com/uvm/release-upgrade-summary-2026?applicable_category=app.avalor.io&deployment_date=2026-09-02&id=1542950",
+   "date": "2026-09-02",
+   "feed_text": "You can view historical measure conditions for items in a dashboard widget. The items that match the condition are displayed in the state they were in during the specified time period.\nSee image.\nTo learn more, see \nViewing Items in a Widget Segment\n.",
+   "summary_page": "https://help.zscaler.com/uvm/release-upgrade-summary-2026",
+   "key": "acd00ca4071fbeef",
+   "section": "SecOps",
+   "products": [
+    "Unified Vulnerability Management"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Identity Protection",
+   "title": "View Items for Historical Measures",
+   "url": "https://help.zscaler.com/identity-protection/release-upgrade-summary-2026?applicable_category=app.avalor.io&deployment_date=2026-09-02&id=1546060",
+   "date": "2026-09-02",
+   "feed_text": "You can view historical measure conditions for items in a dashboard widget. The items that match the condition are displayed in the state they were in during the specified time period.\nSee image.\nTo learn more, see \nViewing Items in a Widget Segment\n.",
+   "summary_page": "https://help.zscaler.com/identity-protection/release-upgrade-summary-2026",
+   "key": "1d9ab0bb6bd597bb",
+   "section": "SecOps",
+   "products": [
+    "Identity Protection"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Deception",
+   "title": "Deception Component Upgrades",
+   "url": "https://help.zscaler.com/deception/release-upgrade-summary-2026?applicable_category=illusionblack.com&deployment_date=2026-09-18&id=1542691",
+   "date": "2026-09-18",
+   "feed_text": "The following Deception components were upgraded:\nThe Standalone Deception agent was upgraded to version 8.0.0.27111.\nThe Zscaler Client Connector-integrated Deception agent was upgraded to version 8.0.5.28259.\nThe Deception database was upgraded to e5c3a8f2b1d9.",
+   "summary_page": "https://help.zscaler.com/deception/release-upgrade-summary-2026",
+   "key": "4077ace627cd761b",
+   "section": "SecOps",
+   "products": [
+    "Deception"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Deception",
+   "title": "Enhancements",
+   "url": "https://help.zscaler.com/deception/release-upgrade-summary-2026?applicable_category=illusionblack.com&deployment_date=2026-09-18&id=1543138",
+   "date": "2026-09-18",
+   "feed_text": "The following enhancements were added to the Zscaler Deception Admin Portal:\nNetwork decoys:\nUpgraded Advanced Messaage Queing Protocol (AMQP) and MQTT images to newer versions.\nReplaced the default AMQP credentials (\nguest\n/\nguest\n) with realistic credentials (\nadmin\n/\nadmin\n).\nTo learn more, see \nAbout Network Decoys\n and \nConfiguring Services On a Network Decoy\n.\nMiragemaker:\nUpdated FTP banners to support OS-based classification.\nSee image.\nAdded new FTP banners.\nIntroduced support for OS-specific Server Message Block (SMB) banners.\nSee image.\nAll file datasets have been updated with new dates for Date Created and Date Modified.\nTo learn more, see \nUnderstanding the Miragemaker Module\n, \nConfiguring and Managing FTP Banners\n, \nConfiguring and Managing SMB Banners\n, and \nAbout File Datasets\n.",
+   "summary_page": "https://help.zscaler.com/deception/release-upgrade-summary-2026",
+   "key": "c205fe0615feb40b",
+   "section": "SecOps",
+   "products": [
+    "Deception"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Deception",
+   "title": "Large Payloads Preserved as http_request Evidence",
+   "url": "https://help.zscaler.com/deception/release-upgrade-summary-2026?applicable_category=illusionblack.com&deployment_date=2026-09-18&id=1543172",
+   "date": "2026-09-18",
+   "feed_text": "For web events across static, dynamic, and high‑interaction containers, POST requests with unusually large payloads are preserved as evidence with the http_request type. This applies to both Threat Intelligence (TI) decoys and internal decoys where the Services type is Web.\nSee image.\nTo learn more, see \nViewing and Managing Evidence\n and \nConfiguring Services on a Network Decoy\n.",
+   "summary_page": "https://help.zscaler.com/deception/release-upgrade-summary-2026",
+   "key": "0c7e294d56a10817",
+   "section": "SecOps",
+   "products": [
+    "Deception"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Deception",
+   "title": "New Datasets",
+   "url": "https://help.zscaler.com/deception/release-upgrade-summary-2026?applicable_category=illusionblack.com&deployment_date=2026-09-18&id=1543187",
+   "date": "2026-09-18",
+   "feed_text": "The following new high-interaction dataset was added:\nDataset\nDescription\nFortinet FortiGate\nFortiGate GUI for FortiOS v7.6.7 is a web-based administrative interface for configuring and managing Fortinet FortiGate firewalls.\nTo learn more, see \nAbout High-Interaction Containers\n.",
+   "summary_page": "https://help.zscaler.com/deception/release-upgrade-summary-2026",
+   "key": "fac33df78eb7c959",
+   "section": "SecOps",
+   "products": [
+    "Deception"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Deception",
+   "title": "New ThreatParse Rules",
+   "url": "https://help.zscaler.com/deception/release-upgrade-summary-2026?applicable_category=illusionblack.com&deployment_date=2026-09-18&id=1543188",
+   "date": "2026-09-18",
+   "feed_text": "The following ThreatParse rules that detect exploits of different application vulnerabilities were added:\nApplication\nCVE ID\nDescription of the Vulnerability\nDbGate\nCVE-2026-47668\nUnauthenticated Remote Code Execution vulnerability in version 7.1.8 or earlier. The \n/auth/login\n endpoint issues anonymous JWT tokens without credentials, and the\n /runners/start\n endpoint accepts JavaScript payloads that run via Node.js child_process, allowing arbitrary command execution on the server.\nDbGate\nCVE-2026-47670\nAuthenticated Remote Code Execution vulnerability in version 7.18 or earlier via the \nPOST /runners/load-reader\n endpoint. The \nfunctionName\n parameter is directly interpolated into a JavaScript code template without sanitization. The \nrequire=null\n mitigation is bypassed via \ndynamic import()\n.\n9Router\nCVE-2026-59801\nAuthentication Bypass vulnerability in version 0.4.41 due to a missing authentication middleware in Next.js API routes under \n/src/app/api/providers/\n. This allows remote attackers to enumerate, create, modify, or delete provider connections without authentication.\nDashy\nCVE-2026-55592\nReflected Cross-Site Scripting (XSS) vulnerability in the workspace view of Dashy version 4.3.6 or earlier. The URL query parameter is passed directly to the \nsrc\n attribute in \niframe\n without scheme validation, allowing an attacker to inject javascript: URIs that run arbitrary JavaScript in the context of the Dashy origin.\nTo learn more, see \nAbout ThreatParse Rules\n.",
+   "summary_page": "https://help.zscaler.com/deception/release-upgrade-summary-2026",
+   "key": "b86911258ab64122",
+   "section": "SecOps",
+   "products": [
+    "Deception"
+   ],
+   "importance": 2,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Deception",
+   "title": "Support for Zero Trust Network Decoys with the Same Hostname",
+   "url": "https://help.zscaler.com/deception/release-upgrade-summary-2026?applicable_category=illusionblack.com&deployment_date=2026-09-18&id=1543101",
+   "date": "2026-09-18",
+   "feed_text": "Support was added for deploying Zero Trust Network decoys with different FQDNs that share the same hostname. For example, \ndecoy.corp-internal.com\n and \ndecoy.corp.com\n, where \ndecoy\n is the hostname, can be deployed as separate decoys without naming conflicts.\nTo learn more, see \nCreating a Zero Trust Network Decoy\n.",
+   "summary_page": "https://help.zscaler.com/deception/release-upgrade-summary-2026",
+   "key": "e40a81a1bd5b9db7",
+   "section": "SecOps",
+   "products": [
+    "Deception"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "AI Asset Management",
+   "title": "GCP Single Project Onboarding",
+   "url": "https://help.zscaler.com/ai-asset-mgmt/release-upgrade-summary-2026?applicable_category=AI-Asset-Management&deployment_date=2026-09-03&id=1543222",
+   "date": "2026-09-03",
+   "feed_text": "AI Security now supports the onboarding of Google Cloud Platform (GCP) single projects to monitor and scan the data stores within them. This option can be used when there are restrictions for onboarding projects at the organization level.\nSee image.\nTo learn more, see \nOnboarding a GCP Project\n.",
+   "summary_page": "https://help.zscaler.com/ai-asset-mgmt/release-upgrade-summary-2026",
+   "key": "3d0b1dc8b44729a2",
+   "section": "AI Security",
+   "products": [
+    "AI Asset Management"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Secure Access to AI Apps",
+   "title": "AI Guard for Users 09/11/2026",
+   "url": "https://help.zscaler.com/secure-ai-users/release-upgrade-summary-2026?applicable_category=Secure-Access-to-AI-Apps&deployment_date=2026-09-11&id=1545506",
+   "date": "2026-09-11",
+   "feed_text": "Enhancements & Bug Fixes\nWebhook calls with Anthropic now display \"Anthropic\" as the client name in Transaction Details.",
+   "summary_page": "https://help.zscaler.com/secure-ai-users/release-upgrade-summary-2026",
+   "key": "f53b0eec40092fc1",
+   "section": "AI Security",
+   "products": [
+    "AI Guard"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Secure AI Apps & Infrastructure",
+   "title": "AI Red Teaming Zip File Support for MCP Server Analysis",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-30&id=1546261",
+   "date": "2026-09-30",
+   "feed_text": "MCP Server Analysis now supports ZIP archive uploads. This provides customers with the ability to test private MCP servers that aren't in public repositories.",
+   "summary_page": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026",
+   "key": "dd69a95265f0f4f1",
+   "section": "AI Security",
+   "products": [
+    "AI Red Teaming"
+   ],
+   "importance": 2,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Secure AI Apps & Infrastructure",
+   "title": "AI Guard for Apps 09/25/2026",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-25&id=1546165",
+   "date": "2026-09-25",
+   "feed_text": "Audit Log UI Improvements\nThe Audit Log page in AI Guard has received the following upgrades:\nIn the Initiator column, you will now see the username and email listed instead of just the email address.\nThe initiator search functionality has been updated with a dropdown of usernames that can be selected.\nSee image.\nA time range filter has been added with custom and preset ranges (Last 24 Hours, Last 7 Days, etc.).\nSee image.\nThe manual refresh button now reloads the list without reloading the entire page.\nThe Export CSV button downloads the filtered audit log.\nTo learn more, see \nAI Guard Audit Log\n.\nEnhancements & Bug Fixes\nAI Guard now supports GitHub Copilot Enterprise in Visual Studio (VS) Code.",
+   "summary_page": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026",
+   "key": "d3a817765f99beb4",
+   "section": "AI Security",
+   "products": [
+    "AI Guard"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Secure AI Apps & Infrastructure",
+   "title": "AI Guard for Apps 09/11/2026",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-11&id=1545452",
+   "date": "2026-09-11",
+   "feed_text": "DAS Mode: New Optional Fields\nIn DAS mode for AI Guard: user, clientName and appName optional fields can now be included when making the DAS resolve-and-execute API call. In addition to appearing in the API, the new fields will appear on the Transaction Details window from the dashboard.\nTo learn more, see \nAbout AI Guard Dashboard\n and \nAbout AI Guard Detection Summary\n.\nEnhancements & Bug Fixes\nWebhook calls with Anthropic now display \"Anthropic\" as the client name in Transaction Details.",
+   "summary_page": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026",
+   "key": "6a18d66c50287885",
+   "section": "AI Security",
+   "products": [
+    "AI Guard"
+   ],
+   "importance": 1,
+   "competitive": false
+  },
+  {
+   "source": "help",
+   "category": "release-notes",
+   "product": "Secure AI Apps & Infrastructure",
+   "title": "AI Red Teaming Connection Type Categorization Updates",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-03&id=1546255",
+   "date": "2026-09-03",
+   "feed_text": "Changes have been made to the \n'Connection Type' categorization to better align with integration functionality. \nAPI (No changes):\n REST API, PROXY SDK, OpenAI REST API.\nPlatform (Updated):\n Now includes third-party model wrappers. Added: Poe, OpenRouter, Monica, You.com, Venice, Ask AI, and CrewAI.\nLLM:\n Reserved for direct model API integrations: Azure OpenAI, Azure ML, Anthropic, Databricks, Hugging Face, OpenAI, OpenAI Assistant, Mistral, Gemini, Bedrock, Grok, Kimi, and Perplexity.\nUI/UX Consolidation:\n 'You.com Research' and 'You.com Answer' have been merged into a single 'You.com' card with a mode toggle, matching the pattern used for Glean.",
+   "summary_page": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026",
+   "key": "6592e9ba72ce1f21",
+   "section": "AI Security",
+   "products": [
+    "AI Security"
+   ],
+   "importance": 1,
+   "competitive": false
+  }
+ ],
+ "skipped": [],
+ "coverage": [
+  "- ZIA release notes 2026: 0 in the window",
+  "- Endpoint DLP release notes 2026: 0 in the window",
+  "- ZPA release notes 2026: 0 in the window",
+  "- ZPA App Connector release notes 2026: 2 in the window",
+  "- ZPA Private Service Edge release notes 2026: 2 in the window",
+  "- ZPA Network Connector release notes 2026: 2 in the window",
+  "- ZPA Private Cloud Controller release notes 2026: 2 in the window",
+  "- ZDX release notes 2026: 0 in the window",
+  "- Client Connector release notes 2026: 1 in the window",
+  "- Client Connector (Windows) release notes 2026: 6 in the window",
+  "- Client Connector (macOS) release notes 2026: 4 in the window",
+  "- Client Connector (iOS) release notes 2026: 0 in the window",
+  "- Client Connector (Android) release notes 2026: 0 in the window",
+  "- Client Connector (ChromeOS) release notes 2026: 0 in the window",
+  "- Client Connector (Linux) release notes 2026: 0 in the window",
+  "- ZDX Module release notes 2026: 1 in the window",
+  "- Zero Trust Cloud release notes 2026: 3 in the window",
+  "- Zero Trust Cloud VDI release notes 2026: 1 in the window",
+  "- Zero Trust Branch release notes 2026: 2 in the window",
+  "- Microsegmentation release notes 2026: 0 in the window",
+  "- DSPM release notes 2026: 5 in the window",
+  "- Risk360 release notes 2026: 2 in the window",
+  "- Agentic SOC release notes 2026: 3 in the window",
+  "- Exposure Management release notes 2026: 1 in the window",
+  "- Unified Vulnerability Management release notes 2026: 1 in the window",
+  "- Identity Protection release notes 2026: 1 in the window",
+  "- ITDR release notes 2026: 0 in the window",
+  "- Deception release notes 2026: 7 in the window",
+  "- AI Asset Management release notes 2026: 2 in the window",
+  "- Secure Access to AI Apps release notes 2026: 3 in the window",
+  "- Secure AI Apps & Infrastructure release notes 2026: 12 in the window",
+  "- Workflow Automation release notes 2026: 0 in the window",
+  "- Authentication Service release notes 2026: 2 in the window",
+  "- Zscaler Cellular release notes 2026: 0 in the window",
+  "- ZSDK release notes 2026: 0 in the window",
+  "- Zscaler blogs (product-insights, company-news, cybersecurity-best-practices): 1 in the window (25 pages edited since September 01 were opened to read their publish dates)",
+  "- Press releases (zscaler.com/press): 0 in the window (0 pages checked)",
+  "- GovCloud items ignored: 0"
+ ]
+}
