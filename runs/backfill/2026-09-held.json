@@ -1,0 +1,36 @@
+{
+ "items": [
+  {
+   "runId": "backfill-2026-09",
+   "title": "Zscaler Client Connector 4.10.0.463 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026?applicable_category=Windows&applicable_version=4.10.0.463&deployment_date=2026-09-15&id=1543257",
+   "published": "2026-09-15",
+   "category": "release-notes",
+   "reason": "Layer 1 check: \"08\" not found on the source page; \"10\" not found on the source page; \"463\" not found on the source page"
+  },
+  {
+   "runId": "backfill-2026-09",
+   "title": "Zscaler Client Connector 5.0 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026?applicable_category=Windows&applicable_version=5.0&deployment_date=2026-09-29&id=1546134",
+   "published": "2026-09-29",
+   "category": "release-notes",
+   "reason": "Layer 1 check: \"08\" not found on the source page"
+  },
+  {
+   "runId": "backfill-2026-09",
+   "title": "Real User Monitoring Enhancements",
+   "url": "https://help.zscaler.com/zdx/release-upgrade-summary-2026?applicable_category=zdxcloud.net&deployment_date=2026-09-28&id=1546046",
+   "published": "2026-09-28",
+   "category": "release-notes",
+   "reason": "Layer 1 check: \"39\" not found on the source page"
+  },
+  {
+   "runId": "backfill-2026-09",
+   "title": "Zscaler Client Connector 4.10.0.36 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026?applicable_category=macOS&applicable_version=4.10.0.36&deployment_date=2026-09-30&id=1543119",
+   "published": "2026-09-30",
+   "category": "release-notes",
+   "reason": "Layer 1 check: \"10\" not found on the source page; \"36\" not found on the source page"
+  }
+ ]
+}
