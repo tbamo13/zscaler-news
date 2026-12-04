@@ -862,8 +862,8 @@ def norm(s: str) -> str:
 def tokens_to_check(text: str) -> list[str]:
     toks = set(re.findall(r"\bCVE-\d{4}-\d{3,}\b", text, re.I))
     toks |= set(re.findall(r"\b\d+(?:\.\d+){1,3}\b", text))                 # versions and decimals
-    # whole numbers (2+ digits), but not the pieces of a version like 4.10.0.463 (the full version is checked above)
-    toks |= set(re.findall(r"\b\d{1,3}(?:,\d{3})+\b|(?<![\d.])\d{2,}(?![\d]|\.\d)", text))
+    # whole numbers (2+ digits), but not pieces of a version (4.10.0.463, checked whole above) or of a name (Risk360, X25519, x86)
+    toks |= set(re.findall(r"\b\d{1,3}(?:,\d{3})+\b|(?<![\w.])\d{2,}(?![\d]|\.\d)", text))
     return sorted(toks)
 
 
