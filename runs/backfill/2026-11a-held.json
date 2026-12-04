@@ -1,0 +1,44 @@
+{
+ "items": [
+  {
+   "runId": "backfill-2026-11a",
+   "title": "API Support for Risk360 Reports",
+   "url": "https://help.zscaler.com/risk360/release-upgrade-summary-2026?applicable_category=zscalerrisk.net&deployment_date=2026-11-05&id=1547216",
+   "published": "2026-11-05",
+   "category": "release-notes",
+   "reason": "Layer 1 check: \"360\" not found on the source page"
+  },
+  {
+   "runId": "backfill-2026-11a",
+   "title": "When Freezers Become Ovens: Why OT Needs Zero Trust Now",
+   "url": "https://www.zscaler.com/blogs/product-insights/when-freezers-become-ovens-why-ot-needs-zero-trust-now",
+   "published": "2026-11-04",
+   "category": "announcements",
+   "reason": "Layer 1 check: \"800\" not found on the source page; \"82\" not found on the source page"
+  },
+  {
+   "runId": "backfill-2026-11a",
+   "title": "Future-Proofing Enterprise Traffic: How to Govern and Inspect Post-Quantum Traffic Without Hardware Refreshes",
+   "url": "https://www.zscaler.com/blogs/product-insights/future-proofing-enterprise-traffic-how-govern-and-inspect-post-quantum",
+   "published": "2026-11-12",
+   "category": "announcements",
+   "reason": "Layer 1 check: \"1024\" not found on the source page; \"25519\" not found on the source page; \"256\" not found on the source page; \"384\" not found on the source page; \"512\" not found on the source page; \"768\" not found on the source page"
+  },
+  {
+   "runId": "backfill-2026-11a",
+   "title": "ZDX Module 4.9.0.51 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/zdx-module-release-summary-2026?applicable_category=Windows&applicable_version=4.9&deployment_date=2026-11-09&id=1545475",
+   "published": "2026-11-09",
+   "category": "release-notes",
+   "reason": "Layer 1 check: \"86\" not found on the source page"
+  },
+  {
+   "runId": "backfill-2026-11a",
+   "title": "SAP November 2026 Patch Day: Four CVSS 10.0 Flaws, and Why Exposure Matters More Than Patch Speed",
+   "url": "https://www.zscaler.com/blogs/product-insights/sap-november-2026-patch-day-four-cvss-10-0-flaws-and-why-exposure-matters",
+   "published": "2026-11-11",
+   "category": "announcements",
+   "reason": "Layer 1 check: \"33\" not found on the source page"
+  }
+ ]
+}
