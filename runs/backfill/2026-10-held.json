@@ -1,0 +1,12 @@
+{
+ "items": [
+  {
+   "runId": "backfill-2026-10",
+   "title": "Zscaler Client Connector 4.2.2 Enhancements and Fixes",
+   "url": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026?applicable_category=Linux&applicable_version=4.2.2&deployment_date=2026-10-01&id=1543271",
+   "published": "2026-10-01",
+   "category": "release-notes",
+   "reason": "Layer 1 check: \"64\" not found on the source page"
+  }
+ ]
+}
