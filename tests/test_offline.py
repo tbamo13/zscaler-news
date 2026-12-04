@@ -295,6 +295,9 @@ def test_unit_rules():
     src = "Title: Zscaler Client Connector 4.10.0.463 Enhancements and Fixes\nThis release adds 39 fixes (previous 4.10). CVE-2026-25684."
     assert refresh.layer1(card, src, "https://help.zscaler.com/x") == [], refresh.layer1(card, src, "https://help.zscaler.com/x")
     assert refresh.layer1("Adds 40 fixes in 4.10.0.464.", src, "https://help.zscaler.com/x"), "wrong numbers must still be caught"
+    src2 = "Risk360 reports now support X25519MLKEM768 and secp384r1 on x86 hosts, with 12 new reports."
+    assert refresh.layer1("Risk360 adds 12 reports for X25519MLKEM768 and secp384r1 on x86.", src2, "https://help.zscaler.com/x") == []
+    assert refresh.layer1("Risk360 adds 13 reports.", src2, "https://help.zscaler.com/x"), "a wrong standalone number is still caught"
     print("unit rules: ok")
 
 
