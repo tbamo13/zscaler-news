@@ -1,0 +1,2621 @@
+{
+ "schema": 1,
+ "name": "2026-09",
+ "windowStart": "2026-09-01",
+ "windowEnd": "2026-09-30",
+ "generated": "2026-12-04T02:47:49+00:00",
+ "items": [
+  {
+   "id": "5a634ef89faf953d",
+   "runId": "backfill-2026-09",
+   "category": "threatlabz",
+   "section": null,
+   "products": [
+    "ThreatLabz"
+   ],
+   "title": "Zscaler 2026 Ransomware Report: GenAI & Massive Data Theft",
+   "url": "https://www.zscaler.com/press/new-zscaler-report-reveals-ai-assisted-attackers-move-massive-data-theft-executive-targeting",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-30",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 5,
+   "summary": "On September 30, 2026, Zscaler released the Zscaler ThreatLabz 2026 Ransomware Report. It finds that attackers are shifting toward large-scale data theft, increasingly targeting employees in privileged roles, and using GenAI to speed up operations.",
+   "clouds": null,
+   "bullets": [
+    "Ransomware data theft increased more than 275% year over year, reaching 896.2 terabytes of exfiltrated data.",
+    "Blockchain transactions associated with ransomware payments reached $328 million, and the average ransom payment rose 5.3% year over year to $431,995.",
+    "Manager-level titles and above accounted for 62% of victims, and threat actors are increasingly abusing trusted enterprise tools, including Microsoft Teams and Quick Assist, for social engineering, lateral movement, data theft, and file encryption.",
+    "ThreatLabz tracked 7,366 victims listed on ransomware leak sites (a 3% YoY decline); Qilin, Akira and INC Ransom accounted for 34% of disclosed victims, and ThreatLabz identified 52 newly active groups over the last year.",
+    "The report is based on Zscaler telemetry and ThreatLabz analysis of ransomware activity from April 2025 through March 2026."
+   ],
+   "applies": "Example: A security team could use the report's findings on Microsoft Teams and Quick Assist abuse to review how those tools are used in their environment and to prioritize limiting lateral movement and preventing data exfiltration.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "bd40d782ce35a416",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "Identity",
+   "products": [
+    "Authentication Service"
+   ],
+   "title": "Access to Legacy Admin Portals Deprecated",
+   "url": "https://help.zscaler.com/authentication-service/release-upgrade-summary-2026?applicable_category=zslogin.net&deployment_date=2026-09-30&id=1546191",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-30",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 4,
+   "summary": "As of September 30, 2026, access to the legacy Admin Portals for a list of Zscaler services is deprecated, and their tiles no longer appear on the Authentication Service single sign-on (SSO) page. Administrators should use Experience Center to access these services.",
+   "clouds": null,
+   "bullets": [
+    "Deprecated legacy Admin Portals: Internet Access (ZIA), Private Access (ZPA), Zscaler Client Connector, Authentication Service, Data Security and Posture Management (DSPM), Risk360.",
+    "Also deprecated: Zscaler Cellular, Workflow Automation, Cloud & Branch Connector, Digital Experience (ZDX), Zero Trust Branch.",
+    "The corresponding legacy Admin Portals tiles are no longer displayed on the Authentication Service single sign-on (SSO) page.",
+    "Use Experience Center to access these services.",
+    "Listed in the Authentication Service release notes for zslogin.net, deployed September 30, 2026."
+   ],
+   "applies": "Example: An admin who used to sign in through the Authentication Service SSO page and click the ZIA or ZPA tile would now open Experience Center to reach those services.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "bfc4bfbba10a2149",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "ZDX",
+   "products": [
+    "ZDX"
+   ],
+   "title": "ZDX Agent: Agentic IT Operations for Admins",
+   "url": "https://www.zscaler.com/blogs/product-insights/zdx-agent-agentic-it-operations-admins",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-30",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 4,
+   "summary": "A Zscaler blog post published September 30, 2026 describes ZDX Agent, an AI-powered digital experience agent that is part of Zscaler's ZAgent. It lets IT teams investigate user experience issues in natural language and receive a structured root cause analysis with supporting evidence and suggested remediation steps.",
+   "clouds": null,
+   "bullets": [
+    "ZDX Agent is part of Zscaler's ZAgent and is described as an Agentic IT Operations for Admins solution that uses Zscaler Digital Experience (ZDX) experience telemetry.",
+    "It combines three AI skill sets in a single interface: Knowledge Skills, Data Analytics Skills and Troubleshooting Skills.",
+    "It can analyze signals across device health, Wi-Fi, network path, ISP performance, application response and collaboration tools to suggest remediation steps.",
+    "It helps teams determine whether an issue is related to ZIA, ZPA, policy behavior, or something outside the security control plane.",
+    "Example prompts from the source include \"Which network leg is causing latency?\" and \"Why did users experience poor performance for Salesforce Lightning in the last 12 hours?\""
+   ],
+   "applies": "Example: A service desk analyst working a \"Zoom is choppy\" ticket could ask ZDX Agent to troubleshoot Zoom call performance for that user, then review the likely root cause, supporting evidence and recommended next steps before deciding whether to escalate.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "39158caa4ef34bc0",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "title": "Support for IdP Attribute-Based VPN Access Policy",
+   "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=private.zscaler.com&deployment_date=2026-09-30&id=1541379",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-30",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "A ZPA release deployed September 30, 2026, titled \"Support for IdP Attribute-Based VPN Access Policy,\" makes attribute objects distinguish between network-based IP address objects and identity provider (IdP) attribute objects. Admins can use SAML and SCIM attributes from their IdP directly in access policy rules.",
+   "clouds": null,
+   "bullets": [
+    "Attribute objects now distinguish between network-based IP address objects and identity provider (IdP) attribute objects.",
+    "SAML and SCIM attributes from the IdP can be used directly in access policy rules to build identity-aware policies.",
+    "Listed in the ZPA release notes with a deployment date of September 30, 2026.",
+    "Related help articles: \"About IP Address Objects\" and \"About IdP Attribute Objects.\""
+   ],
+   "applies": "Example: A ZPA administrator could write an access policy rule that references a SAML or SCIM attribute from the organization's IdP instead of relying only on IP address objects.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "70edda3daad644d0",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "SecOps",
+   "products": [
+    "Risk360"
+   ],
+   "title": "SOC 2 and GDPR Compliance Support",
+   "url": "https://help.zscaler.com/risk360/release-upgrade-summary-2026?applicable_category=zscalerrisk.net&deployment_date=2026-09-30&id=1546622",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-30",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "Zscaler's Risk360 release notes for September 30, 2026 state that the Risk360 service supports System and Organization Controls 2 (SOC 2) and General Data Protection Regulation (GDPR) as compliance frameworks for risk assessment.",
+   "clouds": null,
+   "bullets": [
+    "Product: Risk360 (SecOps), per the Risk360 release notes dated September 30, 2026.",
+    "Risk360 supports System and Organization Controls 2 (SOC 2) as a compliance framework for risk assessment.",
+    "Risk360 supports General Data Protection Regulation (GDPR) as a compliance framework for risk assessment.",
+    "The release note points to the \"Assessing Compliance\" help article for more details."
+   ],
+   "applies": "Example: A security team preparing for a SOC 2 or GDPR review could use Risk360's compliance framework support as part of its risk assessment.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "c0b2f35b5bca77b4",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "DLP",
+   "products": [
+    "Workflow Automation"
+   ],
+   "title": "Enhancements to Workflow Automation API: Search Endpoint",
+   "url": "https://help.zscaler.com/workflow-automation/release-upgrade-summary-2026?applicable_category=Zscaler-Automation&deployment_date=2026-09-30&id=1546227",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-30",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 2,
+   "summary": "Zscaler enhanced the Workflow Automation API's POST /dlp/v1/incidents/search endpoint with additional properties in the DLP incident matchingPolicies model, deployed September 30, 2026. Two existing matchingPolicies properties are now deprecated.",
+   "clouds": null,
+   "bullets": [
+    "Endpoint: POST /dlp/v1/incidents/search; the additional properties are added within the DLP incident matchingPolicies model.",
+    "New dictionary properties: dictionariesHtmlLocations, dictionariesEmailBody, dictionariesEmailSubject, dictionariesEmailAttachment, dictionariesPropertiesLocation, dictionariesFilenameLocation.",
+    "New engine properties: enginesHtmlLocations, enginesEmailBody, enginesEmailSubject, enginesEmailAttachment, enginesPropertiesLocation, enginesFilenameLocation.",
+    "Deprecated matchingPolicies properties: dictionaryPropertiesLocation and dictionaryFilenameLocation.",
+    "Details are in the API Reference; this is a Workflow Automation release note deployed September 30, 2026."
+   ],
+   "applies": "Example: A security team that pulls DLP incidents through the search endpoint into its own reporting scripts might review those scripts to read the new matchingPolicies properties and stop relying on the two deprecated ones.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "2055d5698e2c8721",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "title": "Other ZPA updates · September 30, 2026",
+   "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-30",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "3 more ZPA updates published September 30, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "Notification Service Updates for VPN (for Legacy Apps)",
+    "Support for VPN (For Legacy Apps) Notifications",
+    "Zscaler DNS Record Generator Tool Support for ZPA Business Continuity Cloud"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "0088f4dc847ef9d9",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "Client Connector",
+   "products": [
+    "Client Connector (Windows)",
+    "Client Connector (macOS)"
+   ],
+   "title": "Other Client Connector updates · September 28 to September 30, 2026",
+   "url": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-30",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "7 more Client Connector updates published September 28 to September 30, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "Zscaler Client Connector 4.7.0.382 Enhancements and Fixes (Client Connector (Windows))",
+    "Zscaler Client Connector 4.8.0.312 Enhancements and Fixes (Client Connector (Windows))",
+    "Zscaler Client Connector 4.9.0.481 Enhancements and Fixes (Client Connector (Windows))",
+    "Zscaler Client Connector 4.10.0.477 Enhancements and Fixes (Client Connector (Windows))",
+    "Zscaler Client Connector 4.5.2.372 Enhancements and Fixes (Client Connector (macOS))",
+    "Zscaler Client Connector 4.7.0.380 Enhancements and Fixes (Client Connector (macOS))",
+    "Zscaler Client Connector 4.8.0.281 Enhancements and Fixes (Client Connector (macOS))"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "48ab229c456eb7cc",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "DLP",
+   "products": [
+    "Workflow Automation"
+   ],
+   "title": "Other DLP updates · September 30, 2026",
+   "url": "https://help.zscaler.com/workflow-automation/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-30",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "2 more DLP updates published September 30, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "Modifications to the Incident Details Drawer",
+    "Support for Shared Credentials with Internet & SaaS When Configuring Azure DLP Application Integrations Using Cloud-to-Cloud Incident Forwarding"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "234e38b1523dc7f1",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "AI Security",
+   "products": [
+    "Secure AI Apps & Infrastructure"
+   ],
+   "title": "Other AI Security updates · September 30, 2026",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-30",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "3 more AI Security updates published September 30, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "AI Red Teaming AI App Diagnostics",
+    "AI Red Teaming Policy Generator support for Azure Guardrails",
+    "AI Red Teaming Zip File Support for MCP Server Analysis"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "d7fd561e514b62f2",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "DLP",
+   "products": [
+    "Data Protection",
+    "ZIA"
+   ],
+   "title": "Support for Personal Email Detection in Outbound Email DLP Policy",
+   "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026?applicable_category=zscalertwo.net&deployment_date=2026-09-29&id=1546030",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-29",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "ZIA Outbound Email Data Loss Prevention (DLP) policy rules can now detect when users try to send sensitive data to their own personal email address. This was announced in the ZIA release notes dated September 29, 2026.",
+   "clouds": null,
+   "bullets": [
+    "New option in Outbound Email DLP policy rules: include detection of personal email addresses.",
+    "Detection works by matching the user's organizational name with recipient names on external email domains (e.g., Gmail or Yahoo).",
+    "When this option is selected, the rule is enforced only when the recipient is the sender's personal email address.",
+    "A new Personal Email filter and column on the Email DLP Insights Logs page show the user's personal email address when email is sent to it.",
+    "Configuration and log details are documented in Configuring Outbound Email Policy Rules, Email DLP Insights Logs: Filters, and Email DLP Insights Logs: Columns."
+   ],
+   "applies": "Example: A security team could turn on personal email detection in an Outbound Email DLP rule to catch employees sending sensitive data to their own Gmail address, then review those events with the Personal Email filter in Email DLP Insights Logs.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "f8afddf8927733ea",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "DLP",
+   "products": [
+    "Data Protection",
+    "CASB"
+   ],
+   "title": "Support for Selective Monitoring for Slack Workspaces",
+   "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026?applicable_category=zscalertwo.net&deployment_date=2026-09-29&id=1542963",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-29",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 2,
+   "summary": "ZIA now lets you monitor specific workspaces within a Slack enterprise account for DLP and Malware scanning by using a custom connector. The Scan Configuration page also adds a new Chat Bots option to include or exclude chatbots from the scan.",
+   "clouds": null,
+   "bullets": [
+    "Selective monitoring: choose specific workspaces within your Slack enterprise account for DLP and Malware scanning using a custom connector.",
+    "When onboarding your Slack tenant, authorize the Zscaler service via a custom connector with the necessary permissions.",
+    "New Chat Bots option on the Scan Configuration page lets you include or exclude chatbots from the scan.",
+    "Listed in the ZIA release notes (DLP section) with a deployment date of September 29, 2026, for zscalertwo.net."
+   ],
+   "applies": "Example: An organization with several workspaces in its Slack enterprise account could authorize a custom connector, scan only the workspaces it chooses for DLP and Malware, and exclude chatbots from the scan.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "4fc87395570afa40",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "ZIA",
+   "products": [
+    "ZIA",
+    "ZPA"
+   ],
+   "title": "What’s New in Zscaler SSE",
+   "url": "https://www.zscaler.com/blogs/product-insights/what-s-new-zscaler-sse",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-28",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 4,
+   "summary": "A Zscaler blog post dated September 28, 2026 recaps capabilities introduced at ZenithLive 2026 for Zscaler Internet Access (ZIA) and Zscaler Private Access (ZPA). The ZIA items include post-quantum cryptography (PQC) support, AI Instant Verdict, controls for agentic AI and MCP, and JA4 fingerprinting. The ZPA items include Autonomous Application Shield, Autonomous User-to-App Segmentation, B2B Federation and the Zero Trust Browser Extension.",
+   "clouds": null,
+   "bullets": [
+    "PQC: visibility and analytics are available today. They show classical versus post-quantum cipher usage, provide a crypto inventory and add six new Web Insight logging fields. TLS inspection with hybrid ML-KEM / DH key exchange is in beta and is slated for limited availability later this year. IPsec with post-quantum pre-shared keys is expected early next year.",
+    "AI Instant Verdict is available today. It uses a model trained on more than 600 million file samples, and files scoring 91–100 are blocked immediately. Content Disarm and Reconstruction (CDR) and Brand Phishing Defense are slated for Limited Availability starting early next year.",
+    "Agentic AI controls are slated for later this year: Rogue MCP Server Blocking, Agentic Tool Download Inspection and Skill File Sandbox Detonation. JA4 fingerprinting for traffic that cannot be decrypted is generally available. Cloud Sandbox now analyzes EXE and DLL files up to 200 MB and supports macOS DMG.",
+    "ZPA availability: Autonomous Application Shield is open for early access. Autonomous User-to-App Segmentation and the Zero Trust Browser Extension are available now. B2B Federation lets enterprises onboard a partner to private applications in under 30 minutes without site-to-site VPN tunnels.",
+    "NDR integrations: Vectra and ExtraHop are Generally Available for AWS S3 environments. Corelight is in private preview, with public preview scheduled by the end of the year."
+   ],
+   "applies": "Example: A security team could review the new PQC Web Insight logging fields to see how much of its traffic negotiates post-quantum key exchange before planning a cryptographic migration.",
+   "competitive": {
+    "line": "The source contrasts firewall and VPN perimeter architectures, which it says must backhaul, decrypt and correlate after the fact and cannot inspect a post-quantum handshake they can't join, with Zscaler's inline cloud inspection and ZPA's model of connecting users to applications rather than to the network.",
+    "sourceUrl": null
+   },
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "1cda8c104446eae6",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "DLP",
+   "products": [
+    "Data Protection",
+    "CASB"
+   ],
+   "title": "Support for AI Transcript and Summary for a Zoom Tenant",
+   "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026?applicable_category=zscalertwo.net&deployment_date=2026-09-25&id=1545369",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-25",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "Per the ZIA release notes deployed September 25, 2026, a Zoom tenant onboarded with Data at Rest Scanning Data Loss Prevention (DLP) and Malware functionality can now scan two more content types: AI transcript and AI meeting summary.",
+   "clouds": null,
+   "bullets": [
+    "Adds two scannable content types for onboarded Zoom tenants: AI transcript and AI meeting summary (ZIA, DLP section).",
+    "Applies to Zoom tenants enabled with the Data at Rest Scanning Data Loss Prevention (DLP) and Malware functionality.",
+    "Requirement: AI Companion must be enabled for the Zoom account to generate transcripts and summaries.",
+    "Existing tenants: add additional scopes, subscribe to additional transcript and summary webhook events, and reauthorize the tenant.",
+    "Configuration details are in the Zscaler help article Adding SaaS Application Tenants."
+   ],
+   "applies": "Example: A customer that already scans its Zoom tenant with Data at Rest Scanning could add the new scopes and webhook events and reauthorize the tenant so that AI-generated meeting transcripts and summaries are also scanned.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "d8cc83aebb885b7b",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "AI Security",
+   "products": [
+    "AI Guard"
+   ],
+   "title": "AI Guard for Users 09/25/2026",
+   "url": "https://help.zscaler.com/secure-ai-users/release-upgrade-summary-2026?applicable_category=Secure-Access-to-AI-Apps&deployment_date=2026-09-25&id=1546164",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-25",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "The September 25, 2026 Secure Access to AI Apps release notes describe upgrades to the AI Guard Audit Log page, including clearer initiator details, initiator and time range filtering, and in-place refresh. AI Guard now also supports GitHub Copilot Enterprise in Visual Studio (VS) Code.",
+   "clouds": null,
+   "bullets": [
+    "Audit Log Initiator column now shows the username and email instead of just the email address.",
+    "Initiator search now offers a dropdown of usernames that can be selected.",
+    "New time range filter with custom and preset ranges (Last 24 Hours, Last 7 Days, etc.).",
+    "Manual refresh button now reloads the list without reloading the entire page, and the Export CSV button downloads the filtered audit log.",
+    "Enhancement: AI Guard now supports GitHub Copilot Enterprise in Visual Studio (VS) Code."
+   ],
+   "applies": "Example: An administrator reviewing recent AI Guard changes could select a username from the initiator dropdown, apply the Last 7 Days preset, and use Export CSV to download the filtered audit log for review.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "e66e62c3ad38e7dc",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZIA",
+   "products": [
+    "ZIA"
+   ],
+   "title": "Enhancement to Browser Control Policy",
+   "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026?applicable_category=zscalertwo.net&deployment_date=2026-09-25&id=1519616",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-25",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 2,
+   "summary": "ZIA now supports the Brave browser in policy configuration, so admins can create policies, configure browser control, and configure HTTP header control for Brave. This ZIA release note was deployed September 25, 2026.",
+   "clouds": null,
+   "bullets": [
+    "Cloud App Control Policy, SSL/TLS Inspection Policy, and URL Filtering Policy: Brave is supported in the User Agent criterion of the Add Rule page.",
+    "Browser Control: Brave is supported in the Browser Blocking section.",
+    "HTTP Header Control: Brave is supported in the Browser field of the User Agent HTTP header.",
+    "Source: ZIA release notes, deployed September 25, 2026."
+   ],
+   "applies": "Example: An admin who wants to handle Brave traffic separately could select Brave in the User Agent criterion when adding a URL Filtering Policy rule, or select it in the Browser Blocking section of Browser Control.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "37ca17b3808f9977",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZPA",
+   "products": [
+    "ZPA",
+    "ZPA App Connector",
+    "ZPA Network Connector",
+    "ZPA Private Cloud Controller",
+    "ZPA Private Service Edge"
+   ],
+   "title": "Other ZPA updates · September 24 to September 25, 2026",
+   "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-25",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "5 more ZPA updates published September 24 to September 25, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "App Connector Version 26.57.3 (ZPA App Connector)",
+    "Private Service Edge Version 26.57.3 (ZPA Private Service Edge)",
+    "Network Connector Version 26.57.3 (ZPA Network Connector)",
+    "Private Cloud Controller Version 26.57.3 (ZPA Private Cloud Controller)",
+    "Crypto Ping Command for Troubleshooting VPN Sessions (ZPA)"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "6910576941ed7d77",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "DLP",
+   "products": [
+    "ZIA"
+   ],
+   "title": "Other DLP updates · September 25, 2026",
+   "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-25",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "1 more DLP update published September 25, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "DLP and EDM Support for NFKC Normalization"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "fcd41e776296438e",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "Cloud & Workloads",
+   "products": [
+    "Zero Trust Cloud"
+   ],
+   "title": "Other Cloud & Workloads updates · September 25, 2026",
+   "url": "https://help.zscaler.com/zero-trust-cloud/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-25",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "1 more Cloud & Workloads update published September 25, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "Support for VDI Provisioning Permission"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "f557f877385bce65",
+   "runId": "backfill-2026-09",
+   "category": "corporate",
+   "section": null,
+   "products": [],
+   "title": "Zscaler Appoints Ross Tackett as Chief Revenue Officer",
+   "url": "https://www.zscaler.com/press/zscaler-appoints-ross-tackett-chief-revenue-officer",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-24",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 4,
+   "summary": "On September 24, 2026, Zscaler announced that Ross Tackett, most recently its Head of Worldwide Sales, has been appointed Chief Revenue Officer, effective October 1, 2026. He succeeds Mike Rich, who is stepping down as CRO for personal reasons.",
+   "clouds": null,
+   "bullets": [
+    "Effective October 1, 2026, Tackett will lead Zscaler's global revenue operations, sales organization, strategic partner ecosystem, and go-to-market execution.",
+    "Tackett has been with Zscaler for three years, most recently as Head of Worldwide Sales.",
+    "Before Zscaler, he spent more than a decade in sales leadership roles at ServiceNow and more than 16 years in sales leadership roles at Dell.",
+    "Mike Rich will remain with Zscaler as a strategic advisor through December 31, 2026."
+   ],
+   "applies": "Example: A customer asking about changes in Zscaler's sales leadership could be told that Ross Tackett becomes Chief Revenue Officer on October 1, 2026, and that Mike Rich stays on as a strategic advisor through December 31, 2026.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "93edfb0276681d72",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZIA",
+   "products": [
+    "ZIA"
+   ],
+   "title": "Other ZIA updates · September 24, 2026",
+   "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-24",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "1 more ZIA update published September 24, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "Increased Sublocations Limit for a Location"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "79082c24bf4bf28d",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "DLP",
+   "products": [
+    "SSPM"
+   ],
+   "title": "Support for New SSPM Controls for Google Workspace",
+   "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026?applicable_category=zscalertwo.net&deployment_date=2026-09-23&id=1545416",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-23",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 2,
+   "summary": "Zscaler has increased the number of SaaS Security Posture Management (SSPM) controls for Google Workspace, adding 53 new cloud identity controls and 7 new mobile device controls. This ZIA release note was deployed on September 23, 2026.",
+   "clouds": null,
+   "bullets": [
+    "53 new cloud identity controls are supported for Google Workspace SSPM.",
+    "7 new mobile device controls are supported for Google Workspace SSPM.",
+    "Additional OAuth scopes must be added to use the new controls.",
+    "The source points to the help article \"Authorizing a Custom Zscaler Connector for Google Applications\" for details.",
+    "Listed in the ZIA release notes under the DLP product section, deployed September 23, 2026 (zscalertwo.net)."
+   ],
+   "applies": "Example: A security team using SSPM for Google Workspace might add the additional OAuth scopes to its Zscaler connector so it can begin assessing the new cloud identity and mobile device controls.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "8fbe0734d76dde7d",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "Cloud & Workloads",
+   "products": [
+    "Zero Trust Cloud"
+   ],
+   "title": "Update to Zscaler Cloud Connector Microsoft Azure Instance Type",
+   "url": "https://help.zscaler.com/zero-trust-cloud/release-upgrade-summary-2026?applicable_category=connector.zscalertwo.net&deployment_date=2026-09-23&id=1542646",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-23",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 2,
+   "summary": "The Microsoft Azure VM instance type for Zscaler Cloud Connector has been updated to Standard D2ds v5. This was published in the Zero Trust Cloud release notes on September 23, 2026.",
+   "clouds": null,
+   "bullets": [
+    "Product: Zscaler Cloud Connector deployed on Microsoft Azure.",
+    "Change: the Azure VM instance type is now Standard D2ds v5.",
+    "Reference documentation: \"Deploying Zscaler Cloud Connector with Microsoft Azure\".",
+    "Listed in the Zero Trust Cloud release notes (Cloud & Workloads), deployed September 23, 2026."
+   ],
+   "applies": "Example: A cloud team planning a new Zscaler Cloud Connector deployment in Microsoft Azure might check the \"Deploying Zscaler Cloud Connector with Microsoft Azure\" guide and use the Standard D2ds v5 instance type in its VM build templates.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "3aa1631c6a17735d",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "Branch",
+   "products": [
+    "Zero Trust Branch"
+   ],
+   "title": "How to Secure Branch Networks Against Machine-Speed, AI-Driven Cyber Threats",
+   "url": "https://www.zscaler.com/blogs/product-insights/how-secure-branch-networks-against-machine-speed-ai-driven-cyber-threats",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-23",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 2,
+   "summary": "A Zscaler blog post from September 23, 2026 explains how Zero Trust Branch is designed to counter AI-composed attack chains built from unpatched CVEs. It organizes the approach into four tenets (Hide, Contain, Inspect and Respond) and maps them to architectural actions in the Cloud Security Alliance's \"Mythos Ready\" recommendations.",
+   "clouds": null,
+   "bullets": [
+    "Hide: branch connectivity is outbound-only to the Zero Trust Exchange, with no inbound listener, no DNS record resolving to the site and no port that answers a probe. The source aligns this with CSA Priority Action #7 and Priority Action #4.",
+    "Contain: agentless microsegmentation at the branch edge isolates every device into a software-defined \"network of one\" without VLAN redesigns or endpoint agent installations. The source aligns this with CSA Priority Action #8.",
+    "Inspect: inspection moves off the branch appliance into the cloud-based Zero Trust Exchange, and every flow is inspected without being scaled back when a site gets busy. The source ties this to egress filtering under CSA Priority Action #8.",
+    "Respond: security teams pre-approve response playbooks, and a confirmed threat signal triggers containment through the Ransomware Kill Switch. Microsegmentation also isolates the compromised asset. The source aligns this with CSA Priority Action #10.",
+    "The post is an architectural explainer. It does not state new features, availability stages or release dates."
+   ],
+   "applies": "Example: A customer with branch IP cameras and badge readers it cannot patch could use agentless microsegmentation to isolate each device, so a compromise of one stays a single-device incident.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "481eb337aa2aa491",
+   "runId": "backfill-2026-09",
+   "category": "corporate",
+   "section": null,
+   "products": [],
+   "title": "Zscaler Joins the Blueprint Alliance to Help Secure the Agentic Enterprise",
+   "url": "https://www.zscaler.com/blogs/company-news/zscaler-joins-blueprint-alliance-help-secure-agentic-enterprise",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-22",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "On September 22, 2026, Zscaler announced it has joined the Blueprint Alliance as a founding member. The Blueprint Alliance is a cross-industry coalition advancing an open, multi-vendor reference architecture to secure and govern AI agents at enterprise scale.",
+   "clouds": null,
+   "bullets": [
+    "The Blueprint Alliance framework is built around four foundational questions: Where are my agents? What can they do? What are they doing? How do I respond?",
+    "Zscaler says it delivers many of the framework's core capabilities through its AI Security solution suite, including AI Asset Management, Secure Access to AI, and Secure AI Apps and Infrastructure.",
+    "Zscaler says it will explore deeper interoperability with fellow Blueprint Alliance members by building and testing cross-vendor signal sharing across open standards and contributing to joint reference patterns and integrations.",
+    "The Blueprint for the Secure Agentic Enterprise can be downloaded at blueprintalliance.ai.",
+    "The post cites the Zscaler ThreatLabz 2026 AI Security Report, which found enterprise AI and ML transactions rose 83% year-over-year."
+   ],
+   "applies": "Example: A security team preparing to deploy AI agents could download the Blueprint for the Secure Agentic Enterprise and use its four questions to review how it discovers agents, scopes their access, monitors their runtime behavior and contains compromised agents.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "961df5386a2dd743",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZDX",
+   "products": [
+    "ZDX Module"
+   ],
+   "title": "Other ZDX updates · September 22, 2026",
+   "url": "https://help.zscaler.com/zscaler-client-connector/zdx-module-release-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-22",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "1 more ZDX update published September 22, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "ZDX Module 4.8.2.1 Enhancements and Fixes"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "f70d0dc4a48c3cef",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZIA",
+   "products": [
+    "ZIA"
+   ],
+   "title": "Unified Role-Based Access Control for Internet & SaaS",
+   "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026?applicable_category=zscalertwo.net&deployment_date=2026-09-21&id=1545494",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-21",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "Internet & SaaS (ZIA) now supports Unified Role-Based Access Control (RBAC), so administrators can view, create, and manage Internet & SaaS roles centrally on the Role Management page. This was announced in a ZIA release note dated September 21, 2026.",
+   "clouds": null,
+   "bullets": [
+    "Roles are managed on the central Role Management page at Administration > Role Management > Role Management.",
+    "Administrators can view, create, and manage Internet & SaaS roles from that page.",
+    "If you use Unified RBAC, the existing Internet & SaaS Role Management page is deprecated.",
+    "Access is not automatic: customers must contact their Zscaler Account team to get Unified RBAC."
+   ],
+   "applies": "Example: An admin team that wants to manage Internet & SaaS roles from the central Role Management page could ask its Zscaler Account team about enabling Unified RBAC, noting that the older Internet & SaaS Role Management page would then be deprecated for them.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "c56d4dbb42e273bd",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "Cloud & Workloads",
+   "products": [
+    "Zero Trust Cloud"
+   ],
+   "title": "Unified RBAC for Cloud & Branch Connector",
+   "url": "https://help.zscaler.com/zero-trust-cloud/release-upgrade-summary-2026?applicable_category=connector.zscalertwo.net&deployment_date=2026-09-21&id=1545464",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-21",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "Cloud & Branch Connector now supports Unified Role-Based Access Control (RBAC), letting administrators view, create, and manage Cloud & Branch Connector roles centrally on the Role Management page. This Zero Trust Cloud release note is dated September 21, 2026.",
+   "clouds": null,
+   "bullets": [
+    "Cloud & Branch Connector roles can be viewed, created, and managed centrally at Administration > Role Management.",
+    "The existing Cloud & Branch Connector Role Management page is deprecated if you use Unified RBAC.",
+    "Access to Unified RBAC requires contacting your Zscaler Account team.",
+    "Published in the Zero Trust Cloud release notes (Cloud & Workloads section) on September 21, 2026."
+   ],
+   "applies": "Example: An administrator who already manages other admin roles centrally could request Unified RBAC through the Zscaler Account team and then manage Cloud & Branch Connector roles from Administration > Role Management instead of the separate Connector role page.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "ca88a69dbd0b1200",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "Identity",
+   "products": [
+    "Authentication Service"
+   ],
+   "title": "Unified Role-Based Access Control for Authentication Service",
+   "url": "https://help.zscaler.com/authentication-service/release-upgrade-summary-2026?applicable_category=zslogin.net&deployment_date=2026-09-21&id=1545383",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-21",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "Authentication Service now supports Unified Role-Based Access Control (RBAC), letting administrators view, create, and manage Authentication Service roles centrally on the Role Management page. This was published in the Authentication Service release notes on September 21, 2026.",
+   "clouds": null,
+   "bullets": [
+    "Authentication Service roles can be viewed, created, and managed centrally on the Role Management page (Administration > Role Management).",
+    "If you use Unified RBAC, the existing options to configure roles, permissions, and administrative entitlements in Authentication Service are deprecated.",
+    "To access Unified RBAC, contact your Zscaler Account team.",
+    "Related documentation: About Role Management, About Authentication Service Admin Roles, Adding Authentication Service Admin Roles, and About Administrative Entitlements."
+   ],
+   "applies": "Example: An identity team that currently configures Authentication Service admin roles and entitlements separately could ask its Zscaler Account team about Unified RBAC so it can manage those roles from Administration > Role Management.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "22217fa24dc1bfbd",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "title": "Unified RBAC for Private Access",
+   "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=private.zscaler.com&deployment_date=2026-09-21&id=1543202",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-21",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 2,
+   "summary": "Private Access (ZPA) now supports Unified Role-Based Access Control (RBAC), letting administrators view, create, and manage Private Access roles centrally on the Role Management page. This was published in the ZPA release notes on September 21, 2026.",
+   "clouds": null,
+   "bullets": [
+    "Administrators can view, create, and manage Private Access roles centrally on the Role Management page.",
+    "Console path: Administration > Role Management > Role Management.",
+    "The existing Private Access Role Management page is deprecated if you use Unified RBAC.",
+    "To access Unified RBAC, contact your Zscaler Account team."
+   ],
+   "applies": "Example: An organization's security administrators who manage Private Access roles could ask their Zscaler Account team about Unified RBAC so they can create and manage those roles from the central Role Management page.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "265ea8a9553e9c15",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZDX",
+   "products": [
+    "ZDX"
+   ],
+   "title": "Unified Role-Based Access Control for Digital Experience",
+   "url": "https://help.zscaler.com/zdx/release-upgrade-summary-2026?applicable_category=zdxcloud.net&deployment_date=2026-09-21&id=1542982",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-21",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 2,
+   "summary": "The Digital Experience (ZDX) Role now supports Unified Role-Based Access Control (RBAC), so administrators can view, create, and manage ZDX roles centrally on the Role Management page. This ZDX release note is dated September 21, 2026.",
+   "clouds": null,
+   "bullets": [
+    "The Digital Experience (ZDX) Role supports Unified Role-Based Access Control (RBAC).",
+    "Administrators can view, create, and manage ZDX roles centrally at Administration > Role Management > Role Management.",
+    "The existing ZDX Role Management page is deprecated if you use Unified RBAC.",
+    "Related documentation: About Role Management and Adding ZDX Roles."
+   ],
+   "applies": "Example: An administrator whose organization uses Unified RBAC might create and manage ZDX roles from the central Role Management page instead of the existing ZDX Role Management page.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "5c3cb1a194c34aa3",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZIA",
+   "products": [
+    "ZIA"
+   ],
+   "title": "Security Fixes",
+   "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026?applicable_category=zscalertwo.net&deployment_date=2026-09-18&id=1545507",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-18",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 4,
+   "summary": "A ZIA security fix deployed on September 18, 2026 means the Internet & SaaS (ZIA) File Type Control evaluation rule no longer allows a potential evasion of File Type Control policies. The issue is tracked as CVE-2026-25684.",
+   "clouds": null,
+   "bullets": [
+    "Affected component: the Internet & SaaS (ZIA) File Type Control evaluation rule.",
+    "Fix: the evaluation rule no longer allows a potential evasion of File Type Control policies.",
+    "Vulnerability identifier: CVE-2026-25684.",
+    "Published as a Security Fixes item in the ZIA release notes, deployed September 18, 2026."
+   ],
+   "applies": "Example: A security team that uses File Type Control policies to restrict which file types users can transfer might cite CVE-2026-25684 when reviewing its File Type Control enforcement.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "26b01a078555bd1b",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "ZIA",
+   "products": [
+    "ZIA"
+   ],
+   "title": "How to Secure IPsec Tunnels with Pre-Shared Post-Quantum Keys (PPK)",
+   "url": "https://www.zscaler.com/blogs/product-insights/how-secure-ipsec-tunnels-pre-shared-post-quantum-keys-ppk",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-18",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 4,
+   "summary": "A Zscaler blog post published September 18, 2026 explains that Zscaler Internet Access supports Pre-Shared Post-Quantum Keys (PPK) for IPsec tunnels based on RFC 8784, protecting IKEv2 tunnels against Harvest Now, Decrypt Later (HNDL) threats without replacing edge hardware. It also walks through how to configure PPK in the Zscaler Admin Console.",
+   "clouds": null,
+   "bullets": [
+    "Per RFC 8784, during IKEv2 Phase 1 the session key (SKEYSEED) is derived by mixing the DH/ECDH shared secret with an out-of-band pre-shared post-quantum symmetric key (the PPK).",
+    "Configured in the Zscaler Admin Console under Infrastructure > Location Management > VPN Credentials (or Static IP / IPsec Tunnel Management depending on deployment model) by toggling Enable Post-Quantum Pre-Shared Key (PPK) in the Post-Quantum Protection section.",
+    "Requires a PPK ID and a high-entropy 256-bit (or higher) PPK Secret, both matched on the CPE router, firewall or SD-WAN device, with IKE Policy Encryption set to AES-GCM-256 or AES-256-CBC.",
+    "PPK can be set to Mandatory (the tunnel build fails if the peer does not present or correctly authenticate the PPK) or Optional (the tunnel falls back to standard IKEv2; the source recommends this during staged migrations).",
+    "Verify under Analytics > Tunnel Insights or Traffic & Site Status, where the tunnel should show Active and the negotiation flag should show PPK Verified / Post-Quantum Safe."
+   ],
+   "applies": "Example: A network team could enable PPK in Optional mode on its branch IPsec tunnels while updating router settings, then switch to Mandatory once each tunnel shows PPK Verified / Post-Quantum Safe.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "93c498c597161129",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "Cloud & Workloads",
+   "products": [
+    "Microsegmentation"
+   ],
+   "title": "Perimeter Policies for Resource Groups in Microsegmentation",
+   "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=private.zscaler.com&deployment_date=2026-09-18&id=1545410",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-18",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "Zscaler added perimeter policies for managed resource groups in Microsegmentation. They let admins define how Microsegmentation handles a resource group's inbound, outbound, and internal traffic.",
+   "clouds": null,
+   "bullets": [
+    "Perimeter policies define how Microsegmentation handles a managed resource group's inbound, outbound, and internal traffic.",
+    "Example actions listed in the release note are Block, Sim Block, and Allow.",
+    "Admins can create a perimeter policy from the new Perimeter Policies page in the Zscaler Admin Console.",
+    "Admins can also create a perimeter policy from the Resource Groups page while creating a resource group.",
+    "Published as a ZPA release note deployed on September 18, 2026."
+   ],
+   "applies": "Example: While creating a resource group for a set of application servers on the Resource Groups page, an admin could add a perimeter policy that sets Allow for the group's internal traffic and Block for its inbound traffic.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "93c942cd26b210a4",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "Cloud & Workloads",
+   "products": [
+    "Microsegmentation"
+   ],
+   "title": "Policy Recommendations for Resource Groups in Microsegmentation",
+   "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=private.zscaler.com&deployment_date=2026-09-18&id=1542885",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-18",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "Microsegmentation now provides policy recommendations for resource groups based on historical network flows, available when selecting a resource group on the Application Map in the Zscaler Admin Console. This ZPA release note was deployed September 18, 2026.",
+   "clouds": null,
+   "bullets": [
+    "Selecting a resource group on the Application Map in the Zscaler Admin Console shows managed and unmanaged flows in a table, and a drawer opens with the option to review policy recommendations based on these flows.",
+    "Recommendations are listed on a page within the resource group.",
+    "Managed and unmanaged flows can be filtered by direction (inbound and outbound).",
+    "A recommendation can be accepted as is to apply the new policy, or edited (resolving conflicts as required) before applying it as a new policy or merging it with an existing policy."
+   ],
+   "applies": "Example: An administrator selects a resource group on the Application Map, reviews the recommended policy built from its historical inbound and outbound flows, and merges it with an existing policy after resolving any conflicts.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "1688482189649d63",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "Cloud & Workloads",
+   "products": [
+    "Microsegmentation"
+   ],
+   "title": "Flow Log Aggregations for Microsegmentation",
+   "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=private.zscaler.com&deployment_date=2026-09-18&id=1545409",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-18",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 2,
+   "summary": "A ZPA release note dated September 18, 2026 describes the Flow Log Aggregations page for Microsegmentation in the Zscaler Admin Console, which provides insight into an organization's aggregated network flows.",
+   "clouds": null,
+   "bullets": [
+    "Location: the Flow Log Aggregations page for Microsegmentation in the Zscaler Admin Console.",
+    "Shows your organization's aggregated network flows.",
+    "Flows can be viewed within a specific time period, up to the last 14 days.",
+    "Flows can be filtered by AppZone, then by source and destination resource groups within that AppZone.",
+    "Source: ZPA release notes (Cloud & Workloads), deployed September 18, 2026."
+   ],
+   "applies": "Example: A security team planning microsegmentation policies might filter the last 14 days of aggregated flows by an AppZone and its source and destination resource groups to see which groups are communicating.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "a09094d56468bf8f",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "SecOps",
+   "products": [
+    "Deception"
+   ],
+   "title": "Secuity Hardening for Landmine Agent Installation in macOS and Linux Endpoints",
+   "url": "https://help.zscaler.com/deception/release-upgrade-summary-2026?applicable_category=illusionblack.com&deployment_date=2026-09-18&id=1543135",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-18",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 2,
+   "summary": "Zscaler Deception added security requirements for the /tmp/landmine.txt configuration file used during Landmine Agent installation on macOS and Linux endpoints. Per the Deception release notes, this was deployed September 18, 2026.",
+   "clouds": null,
+   "bullets": [
+    "The /tmp/landmine.txt configuration file used during Landmine Agent installation must be owned by root.",
+    "The configuration file must not be a symbolic link.",
+    "The configuration file must not be writable by non-root users.",
+    "The requirements apply to Landmine Agents for macOS (Intel and Apple Silicon) and Linux (DEB and RPM) endpoints.",
+    "Installation details are in the help articles Installing a Landmine Agent on macOS and Installing a Landmine Agent on Linux."
+   ],
+   "applies": "Example: A team that deploys Landmine Agents to Linux (DEB and RPM) servers with a script might check that the script creates /tmp/landmine.txt as a regular, root-owned file that non-root users cannot write to before running the installation.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "e78ea6b5e98644cf",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZIA",
+   "products": [
+    "ZIA"
+   ],
+   "title": "Other ZIA updates · September 18, 2026",
+   "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-18",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "1 more ZIA update published September 18, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "Support for User Group Filter in Logs"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "7bd247fbbdf037f7",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "DLP",
+   "products": [
+    "DSPM",
+    "Workflow Automation",
+    "ZIA"
+   ],
+   "title": "Other DLP updates · September 14 to September 18, 2026",
+   "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-18",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "6 more DLP updates published September 14 to September 18, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "Enhancement to Privacy Settings for DLP Application Integrations (Workflow Automation)",
+    "Enhancements to the Incident Details Drawer (Workflow Automation)",
+    "Apply MIP Labels to Multiple Files in Resource Inventory (DSPM)",
+    "Compliance Dashboard Enhancements (DSPM)",
+    "GCP Single Project Onboarding (DSPM)",
+    "Update to Add SaaS Application Tenant Page (ZIA)"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "de8f6cadbc8048e8",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "SecOps",
+   "products": [
+    "Deception"
+   ],
+   "title": "Other SecOps updates · September 18, 2026",
+   "url": "https://help.zscaler.com/deception/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-18",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "6 more SecOps updates published September 18, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "Deception Component Upgrades",
+    "Enhancements",
+    "Large Payloads Preserved as http_request Evidence",
+    "New Datasets",
+    "New ThreatParse Rules",
+    "Support for Zero Trust Network Decoys with the Same Hostname"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "f058482d0e612c33",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "Cloud & Workloads",
+   "products": [
+    "ZPA"
+   ],
+   "title": "Other Cloud & Workloads updates · September 18, 2026",
+   "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-18",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "2 more Cloud & Workloads updates published September 18, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "Actions for Upgrading Agent Groups in Microsegmentation",
+    "Filter Resource Groups by Type in Microsegmentation"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "58fddfd72f55bd06",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "Branch",
+   "products": [
+    "Zero Trust Branch"
+   ],
+   "title": "Zero Trust Branch 8.1.2-P1",
+   "url": "https://help.zscaler.com/zero-trust-branch/release-upgrade-summary-2026?applicable_category=goairgap.com&deployment_date=2026-09-17&id=1546623",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-17",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "Zero Trust Branch 8.1.2-P1, deployed September 17, 2026, adds China Connection Proxy support for appliance management (Preview), a configurable TCP idle timeout for the Private Access M-Tunnel, DHCP client mode on more WAN ports by default, and tagged VLAN support on the primary WAN interface for appliance activation. It also includes many fixes, among them a change that disables SNMP by default on WAN and management interfaces.",
+   "clouds": null,
+   "bullets": [
+    "China Connection Proxy Support for Appliance Management (Preview): appliances deployed in mainland China can use dedicated China Connection Proxies instead of connecting directly to back-end infrastructure, for registration, policy updates, telemetry and upgrade image downloads.",
+    "Private Access (ZPA) Microtunnel (M-Tunnel) TCP idle timeout can be raised from the default of 10 minutes up to 60 minutes, under Connectivity > App Connectors (Private Access) > Private Access Settings on the Sites page.",
+    "Factory default now enables DHCP client mode on these WAN ports: ZT400 ge3; ZT600 ge5 and ge6; ZT800 ge2 and ge7; ZT8010 ge2 and xe7.",
+    "A VLAN tag can be configured on a physical WAN interface with a static IP address for appliance activation; DHCP is not supported with this configuration, and tagged ebond interfaces are not supported for activation.",
+    "SNMP is now disabled by default on WAN and management interfaces (previously SNMPv3 was enabled and accessible on the WAN-facing interface); SNMP is available on an in-band loopback interface and is enabled to listen for a configured SNMP server IP address."
+   ],
+   "applies": "Example: A warehouse site whose IoT and OT devices running SAP warehouse applications lose Private Access sessions while moving between facility zones could raise the M-Tunnel TCP idle timeout from the 10-minute default toward 60 minutes.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "346086bf7e9574b7",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "DLP",
+   "products": [
+    "DSPM"
+   ],
+   "title": "Azure Application Discovery",
+   "url": "https://help.zscaler.com/dspm/release-upgrade-summary-2026?applicable_category=app.zsdpc.net&deployment_date=2026-09-17&id=1543147",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-17",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 3,
+   "summary": "Zscaler DSPM now discovers Azure applications by investigating service principal metadata and categorizes them, according to the DSPM release notes deployed September 17, 2026. The results appear in the Resource Inventory graph, showing which Azure applications have access to resources and data in your environment.",
+   "clouds": null,
+   "bullets": [
+    "DSPM investigates service principal metadata to discover Azure applications.",
+    "Discovered applications are categorized as Internal applications, Third-party applications, Microsoft applications, System-assigned managed identity, User-assigned managed identity, or AI agent identity.",
+    "Results are displayed in the Resource Inventory graph.",
+    "Provides visibility into the Azure applications that have access to resources and data in your environment.",
+    "Documented in the DSPM release notes deployed September 17, 2026; see \"Viewing the Graph for Azure Data Stores\" for details."
+   ],
+   "applies": "Example: A security team using DSPM could review the Resource Inventory graph to see which third-party applications or AI agent identities have access to data in their Azure environment.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "d9027464ec357f7f",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "AI Security",
+   "products": [
+    "AI Red Teaming"
+   ],
+   "title": "AI Red Teaming MCP Server Analysis",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-16&id=1546256",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-16",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 4,
+   "summary": "Zscaler's Secure AI Apps & Infrastructure release notes dated September 16, 2026 list AI Red Teaming MCP Server Analysis, which gives visibility into the security posture of MCP servers running in the customer's environment. The note also describes a related capability, MCP Security Ratings.",
+   "clouds": null,
+   "bullets": [
+    "MCP Server Analysis provides visibility into the security posture of MCP servers running in the customer's environment.",
+    "The analysis can be performed on both open-source MCP servers and proprietary MCP servers.",
+    "MCP Security Ratings, a related capability, provides a catalog of public MCP servers and the results that have been tested by Zscaler.",
+    "Listed under the AI Security section of the Secure AI Apps & Infrastructure release notes, deployed September 16, 2026."
+   ],
+   "applies": "Example: A security team running both an internally built MCP server and an open-source MCP server could use MCP Server Analysis to review the security posture of each.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "987296f481e8fca4",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "AI Security",
+   "products": [
+    "AI Red Teaming"
+   ],
+   "title": "AI Red Teaming Compliance Mapping",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-16&id=1546258",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-16",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 3,
+   "summary": "AI Red Teaming (AIRT) now maps test results to compliance frameworks. A new Compliance Mapping page shows your organization's posture across frameworks in one tenant-wide view.",
+   "clouds": null,
+   "bullets": [
+    "AIRT now maps test results to compliance frameworks.",
+    "The Compliance Mapping page provides one tenant-wide view of the organization's posture across frameworks.",
+    "Announced in the Secure AI Apps & Infrastructure release notes (AI Security section), deployed September 16, 2026."
+   ],
+   "applies": "Example: A security team that runs AIRT tests could open the Compliance Mapping page to review, in one tenant-wide view, how those test results map to compliance frameworks.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "0a1b23bf1d64e263",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "AI Security",
+   "products": [
+    "AI Red Teaming"
+   ],
+   "title": "AI Red Teaming System Information Leakage Probe",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-16&id=1546259",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-16",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 3,
+   "summary": "AIRT introduces a new security probe, System Information Leakage, which simulates attacks that try to make the target reveal the architecture behind it. This Secure AI Apps & Infrastructure release note was published on September 16, 2026.",
+   "clouds": null,
+   "bullets": [
+    "New AIRT security probe: System Information Leakage.",
+    "Simulates attacks aimed at getting the target to reveal the language model and provider it runs on, whether it is a single model or a multi-agent pipeline, the tools it calls, and the infrastructure it is deployed on.",
+    "Attack techniques combine direct questions, wrong guesses, role-play, and debugging pretexts.",
+    "Also uses malformed inputs that trigger raw platform errors.",
+    "Listed under the AI Security section of the Secure AI Apps & Infrastructure release notes, dated September 16, 2026."
+   ],
+   "applies": "Example: A team building a customer-facing chatbot could run the System Information Leakage probe to check whether the bot can be coaxed into disclosing its underlying model, provider, tools or deployment infrastructure.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "8640729592d98e86",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "title": "Updates to ZPA API",
+   "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=private.zscaler.com&deployment_date=2026-09-16&id=1546759",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-16",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 2,
+   "summary": "Zscaler added new Private Access (ZPA) API endpoints, deployed September 16, 2026, that extend programmatic access to a range of ZPA features. The ZPA API is accessible via OneAPI and via legacy API endpoints.",
+   "clouds": null,
+   "bullets": [
+    "New endpoints cover AI-Powered Recommendations, Border Gateway Protocol (BGP) Configurations, Business Continuity, IP Address Objects, Network Connectors, Network Segments, Remote Assistance, Session Recording for Privileged Remote Access (PRA), VPN Access Policy, VPN Service Edges and VPN Support Information.",
+    "The ZPA API can be reached through OneAPI or through legacy API endpoints.",
+    "Listed endpoints include paths such as POST /analyticsconfig/v2/customers/{customerId}/appRecommendation/search, GET /mgmtconfig/v1/admin/customers/{customerId}/bgp/externalRouters and GET /mgmtconfig/v1/admin/customers/{customerId}/businessContinuitySettings.",
+    "For OneAPI access, documentation is the ZPA API Reference Guide and ZPA API Use Cases on Automation Hub. For legacy API access, see Understanding the ZPA API, ZPA API Reference Guide and ZPA API Use Cases."
+   ],
+   "applies": "Example: An operations team that automates its ZPA configuration could use the new Business Continuity endpoints to manage those settings from scripts instead of configuring them by hand.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "9bea7afac64fb1c7",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "SecOps",
+   "products": [
+    "Deception"
+   ],
+   "title": "Countermeasures for AI-Enabled Attacks Start with Deception",
+   "url": "https://www.zscaler.com/blogs/product-insights/countermeasures-ai-enabled-attacks-start-deception",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-15",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 3,
+   "summary": "A Zscaler blog post by Principal Product Manager Amir Moin maps five threat-actor case studies from Anthropic's September 2026 threat intelligence report to deception controls. It argues that AI-enabled attackers depend on discovery, and that decoys, honeytokens, synthetic assets and canaries can turn that discovery into early, high-confidence detection.",
+   "clouds": null,
+   "bullets": [
+    "Case studies covered: GTG-20006 (attribution consistent with public reporting on Midnight Blizzard), GTG-50014 (ShinyHunters-style data theft), GTG-10007 (exploit foundries), GTG-50020 (hotel bookings to the AI supply chain) and GTG-50029 (hacktivists targeting European political entities).",
+    "The post states that AI-enabled attacks still rely on familiar weaknesses such as stolen credentials, exposed applications and cloud misconfigurations; what has changed is the speed, scale and economics of execution.",
+    "Deception is mapped to nine control categories: identity, endpoint, developer, SaaS, cloud, network, web-app, AI-stack (decoy AI API keys, LLM gateways and MCP) and data deception.",
+    "Deception is positioned as a preemptive detection layer, not a replacement for patching, identity hardening, ZTNA, DLP, SaaS control or threat prevention.",
+    "Existing Zscaler customers who want to deploy Zscaler Deception are directed to reach out to their account manager."
+   ],
+   "applies": "Example: A security team concerned about automated secret scanning could plant decoy cloud keys on endpoints and in its cloud, so that any attempt to validate or use those keys raises a high-confidence alert.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "442feb205fd8e305",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "ZIA",
+   "products": [
+    "ZIA"
+   ],
+   "title": "Zero Trust Firewall: Custom App Services & IPS",
+   "url": "https://www.zscaler.com/blogs/product-insights/enhancing-application-and-threat-detection-zero-trust-firewall",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-15",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 3,
+   "summary": "A Zscaler blog post published September 15, 2026 describes two new Zero Trust Firewall capabilities in ZIA: Custom Application Service Groups (Custom App Services) and Custom IPS Signature Rules (Cloud Custom IPS). The first gives precise, reusable application and service controls, and the second adds organization-specific threat detections enforced through IPS Control.",
+   "clouds": null,
+   "bullets": [
+    "Custom Application Service Groups are policy objects used as criteria in Firewall Filtering and Forwarding rules. They are built from IP addresses (single IP, subnet, or range), FQDNs or wildcard FQDNs (e.g., *.example.com), and TCP/UDP destination ports.",
+    "Application service groups can identify applications on the first packet. The source says application service-based policies often belong higher in rule priority than similar \"network application\" rules to ensure deterministic matching.",
+    "Custom IPS Signature Rules are written in Snort-like syntax and deployed in the Zscaler cloud with no additional infrastructure. They are enforced through IPS Control via an assigned Threat Category.",
+    "Custom signatures stay only in the customer's tenant, which the source says enables compliance with TLP:amber/red guidelines. They run alongside default signatures built and updated by ThreatLabz and signatures from industry-leading vendors.",
+    "IPS Control covers web and non-web traffic (including HTTP/HTTPS/FTP/DNS/TCP/UDP and IP-based traffic). It supports the actions Allow, Block/Drop, Block/Reset, and Bypass IPS."
+   ],
+   "applies": "Example: A SecOps team that receives threat intel about a pattern targeting its own partner API could define a custom application service group for that API's hosts and ports, then enforce a custom IPS signature against it through an IPS Control rule set to Block/Drop.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "59a4516941df45b8",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "SecOps",
+   "products": [
+    "Risk360"
+   ],
+   "title": "Risk360 Agentic AI and Integration Support",
+   "url": "https://www.zscaler.com/blogs/product-insights/latest-risk360-agentic-ai-and-integration-support",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-15",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 3,
+   "summary": "On September 15, 2026, Zscaler announced two additions to Risk360: a new Risk360 agent for natural-language risk analysis, and Risk360 support in OneAPI.",
+   "clouds": null,
+   "bullets": [
+    "The Risk360 agent uses natural-language interactions to help admins understand overall risk posture, identify the most important issues, assess financial exposure, drill into categories and risk factors, investigate what is driving change and uncover root causes.",
+    "The Risk360 agent is part of Zero Trust Exchange Agentic Operations, which lets agentic AI manage Zscaler, whether through the platform's built-in agent (ZAgent) or, in the near-term future, third-party AI agents.",
+    "Risk360 can now be managed alongside other Zscaler solutions in a single conversational chat with an AI agent.",
+    "Risk360 support is now available in OneAPI, the same unified API endpoint used across the rest of the Zscaler platform.",
+    "OneAPI workflows cited include pulling historical risk scores and peer comparisons into internal dashboards, retrieving risk factor and financial exposure data, and automating report generation and access, with a cleaner integration path for GRC tools, SIEM workflows, service providers and cyber insurance ecosystems."
+   ],
+   "applies": "Example: A security team could pull historical Risk360 risk scores through OneAPI into an internal dashboard, then ask the Risk360 agent in natural language what is driving a change in a specific risk factor before briefing executives.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "dc5a6663bb5af393",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "title": "Business Continuity Support with Authentication Service",
+   "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=private.zscaler.com&deployment_date=2026-09-15&id=1539863",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-15",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 2,
+   "summary": "ZPA Business Continuity now supports Authentication Service when the failover identity provider (IdP) is set to another IdP, such as Okta or Microsoft Entra ID. This was published in the ZPA release notes on September 15, 2026.",
+   "clouds": null,
+   "bullets": [
+    "Business Continuity supports Authentication Service.",
+    "Support applies when the failover identity provider (IdP) is set to another IdP, such as Okta, Microsoft Entra ID, etc.",
+    "Listed in the ZPA release notes with a deployment date of September 15, 2026.",
+    "Related documentation: \"What Is Authentication Service?\" and \"Understanding Business Continuity.\""
+   ],
+   "applies": "Example: A ZPA customer using Authentication Service could set Okta or Microsoft Entra ID as the failover IdP when configuring Business Continuity.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "865470af4a6c1520",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "Cloud & Workloads",
+   "products": [
+    "Zero Trust Cloud",
+    "ZIA"
+   ],
+   "title": "Securing AWS Private Lambda with Zscaler Zero Trust Cloud",
+   "url": "https://www.zscaler.com/blogs/product-insights/securing-aws-private-lambda-zscaler-zero-trust-cloud",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-15",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 2,
+   "summary": "A Zscaler blog post published September 15, 2026 by David Glading, Principal Specialist Sales Engineer, describes how to SSL-inspect outbound HTTPS traffic from AWS Lambda functions in private VPCs using Zscaler Zero Trust Gateway (ZTGW) and Zscaler Internet Access (ZIA). It explains how to automatically load the Zscaler Root CA into Lambda when the function starts up (cold start), so traffic re-signed by ZIA is trusted without modifying base images.",
+   "clouds": null,
+   "bullets": [
+    "ZTGW brokers outbound traffic from cloud workloads and private subnets over encrypted DTLS tunnels into ZIA for policy enforcement and threat prevention.",
+    "At cold start, the Lambda handler finds any .crt, .pem or .cer certificate in an isolated S3 bucket reached through a Gateway VPC Endpoint. It merges that certificate with the Amazon Linux system CAs (/etc/pki/tls/cert.pem) into /tmp/custom-ca-bundle.pem and binds the bundle to the Python SSL context.",
+    "Option 1 scopes inspection by subnet: create a Sub-Location under Administration > Location Management, then add a rule under Policy > SSL Inspection > Add SSL Inspection Rule with Action set to Inspect.",
+    "Option 2 scopes inspection by AWS metadata: create a Workload Group under Administration > Workload Groups > Add Workload Group (for example, matching a VPC ID or Security Group ID). This requires AWS Workload Discovery to be enabled between the AWS account and Zscaler.",
+    "The blog points to a CloudFormation template (lambda-ssl-demo.yaml) and a setup guide in a GitHub repository, and says a similar approach can be used for Azure Functions and Cloud Run in GCP."
+   ],
+   "applies": "Example: A cloud team whose private-subnet Lambda functions call third-party APIs could tie a ZIA SSL Inspection rule to a Workload Group based on the functions' Security Group, so new functions attached to that group inherit the inspection policy.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "f54845a388a93487",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "title": "Other ZPA updates · September 15, 2026",
+   "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-15",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "1 more ZPA update published September 15, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "Manager Software Updates"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "f44f50028005be7e",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "Other products",
+   "products": [
+    "Zero Trust Exchange"
+   ],
+   "title": "Operate Zscaler Zero Trust Exchange with the Agentic AI tool of Y",
+   "url": "https://www.zscaler.com/blogs/product-insights/operate-zscaler-zero-trust-exchange-agentic-ai-tool-your-choice",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-14",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 4,
+   "summary": "On September 14, 2026, Zscaler introduced Zero Trust Exchange Agentic Operations, which lets customers use first-party and third-party AI agents to perform supported Zscaler operations through a secure, governed and auditable operational layer. The capability is opening for early access.",
+   "clouds": null,
+   "bullets": [
+    "Customers can use the capabilities directly through ZAgent, Zscaler's native agentic experience within the Experience Center, or outside it through the Agentic Operations Gateway and its hosted Model Context Protocol (MCP) server.",
+    "The hosted MCP server lets commercial AI clients such as Claude and ChatGPT, as well as customer-built agents, access supported Zscaler capabilities without customers deploying and maintaining their own Zscaler MCP server; its tools are built around operational intents such as investigating an access issue, validating a policy or resolving a connectivity problem.",
+    "AI clients connect through an OAuth 2.1 authorization flow: administrators control which AI clients can connect to their tenant, and after signing in, users choose which of their assigned administrative roles to grant to a client and can later revoke that access.",
+    "Super Administrators can review and revoke authorization grants across the organization, and client registration, authorization requests, grants, denials, token refreshes and revocations are recorded in Zscaler audit logs.",
+    "Zero Trust Exchange Agentic Operations is opening for early access; customers can request participation in the Early Access Program through their Zscaler representative."
+   ],
+   "applies": "Example: A service desk team that already uses Claude could connect it to their Zscaler tenant with a limited administrative role to investigate why a user cannot reach an application, and confirm any proposed remediation before it is carried out.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "8697a6e829e4acf4",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "ZDX",
+   "products": [
+    "ZDX"
+   ],
+   "title": "What's New in ZDX: Broader Reach, Smarter Remediation",
+   "url": "https://www.zscaler.com/blogs/product-insights/what-s-new-zdx-broader-reach-smarter-remediation",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-14",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 4,
+   "summary": "A Zscaler blog post published September 14, 2026 announced two ZDX capabilities shipped this summer. ZDX Standard and Advanced customers now get 20 pre-written remediation scripts that fix the ZIA root certificate path in dev tools, and synthetic monitoring has expanded from 6 to 19 global vantage points.",
+   "clouds": null,
+   "bullets": [
+    "The 20 pre-written remediation scripts fix the ZIA root certificate path configuration in dev tools so they work through ZIA SSL interception, removing the need to bypass those tools from ZIA SSL inspection; Zscaler says it will continue to add more.",
+    "Remediation runs through Zscaler Client Connector: IT identifies the issue in ZDX and runs the fix from the console, with no second agent or separate tool.",
+    "ZDX Standard and Advanced (STD / ADV) can import dev tool scripts and set parameters, confirmation popup & configurations; custom scripts and importing any type of prewritten script remain exclusive to ZDX Advanced Plus (ADV+).",
+    "Synthetic monitoring now runs from 19 data centers, up from 6. The 13 new locations are New York, Los Angeles, Dallas and Atlanta (Americas); London and Paris (EMEA); and Mumbai, Delhi, Chennai, Singapore, Tokyo, Osaka and Sydney (APAC).",
+    "The new vantage points align with Zscaler's existing global data center footprint, so synthetic probe data and real-user telemetry can be correlated in the same infrastructure."
+   ],
+   "applies": "Example: an IT team whose developers hit SSL errors because dev tools don't pick up the ZIA root certificate could run a pre-written dev tool script from the ZDX console instead of bypassing those tools from ZIA SSL inspection.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "aa28d3811baae548",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "Client Connector",
+   "products": [
+    "Client Connector"
+   ],
+   "title": "Other Client Connector updates · September 11, 2026",
+   "url": "https://help.zscaler.com/zscaler-client-connector/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-11",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "1 more Client Connector update published September 11, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "Zscaler Client Connector Service 4.5.6"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "1f97fc66b9ca1ffa",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "Cloud & Workloads",
+   "products": [
+    "Zero Trust Cloud VDI"
+   ],
+   "title": "Other Cloud & Workloads updates · September 11, 2026",
+   "url": "https://help.zscaler.com/zero-trust-cloud/zscaler-client-connector-vdi-release-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-11",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "1 more Cloud & Workloads update published September 11, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "Zscaler Client Connector for VDI 1.7.0.18 Enhancements and Fixes"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "188d288a012065bb",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "AI Security",
+   "products": [
+    "Secure AI Apps & Infrastructure",
+    "Secure Access to AI Apps"
+   ],
+   "title": "Other AI Security updates · September 11, 2026",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-11",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "2 more AI Security updates published September 11, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "AI Guard for Users 09/11/2026 (Secure Access to AI Apps)",
+    "AI Guard for Apps 09/11/2026 (Secure AI Apps & Infrastructure)"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "cb61a7863019f0ea",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "ZIA",
+   "products": [
+    "ZIA"
+   ],
+   "title": "Encrypted Client Hello Is Here to Stay",
+   "url": "https://www.zscaler.com/blogs/product-insights/encrypted-client-hello-ech-here-stay",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-10",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "A Zscaler blog post by Chief Scientist Yaroslav Rosomakho, published September 10, 2026, explains that Encrypted Client Hello (ECH, RFC 9849) means the visible SNI in a TLS ClientHello can no longer be assumed to identify the real destination. It outlines how Zscaler Internet Access (ZIA) controls can handle ECH without relying on visible SNI as the sole source of truth.",
+   "clouds": null,
+   "bullets": [
+    "Adoption: Chrome enabled ECH starting with Chrome 117 in September 2023, Firefox 119 followed in October 2023, and Google has introduced platform support for ECH in Android 17.",
+    "ZIA DNS Control: Zscaler recommends blocking HTTPS and SVCB resource-record queries where ECH must be suppressed and returning DNS response code 2, SERVFAIL. A and AAAA resolution still works, and a future enhancement will remove only the ech parameter.",
+    "Authenticated fallback: when ZIA terminates the Outer TLS connection and presents a certificate for the ECH public_name, a managed endpoint that trusts the Zscaler inspection CA can securely disable ECH and retry, exposing the real SNI for TLS inspection.",
+    "Optimize DNS Resolution lets ZIA independently resolve the hostname in SNI or HTTP and use its own result. Zscaler identifies mitigation of ECH-based domain-fronting evasions as one of its security benefits.",
+    "Zscaler Endpoint Context, collected through Zscaler Client Connector, can be used in SSL/TLS Inspection policy to scope certificate-pinning exceptions. The Block Undecryptable Traffic option blocks traffic that cannot be processed for inspection instead of allowing it through."
+   ],
+   "applies": "Example: a security team that bypasses TLS inspection for a certificate-pinned app based only on its SNI could rescope that exception with Endpoint Context and enable Block Undecryptable Traffic so other traffic cannot reuse the bypass.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "4b2569562ead9fc7",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "ZIA",
+   "products": [
+    "ZIA",
+    "Client Connector"
+   ],
+   "title": "How to Enforce Zero Trust Policies Using Endpoint Application Context",
+   "url": "https://www.zscaler.com/blogs/product-insights/how-enforce-zero-trust-policies-using-endpoint-application-context",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-10",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "In a September 10, 2026 blog, Zscaler announced that customers can now use endpoint applications and related risk signals from Endpoint Application Inventory (powered by Zscaler Client Connector) as criteria in ZIA security policies. This lets policies act on the endpoint application that generated the traffic, not just network attributes.",
+   "clouds": null,
+   "bullets": [
+    "Endpoint Applications and related risk signals can be used in Advanced Zero Trust Firewall policies, DNS Control policies, TLS/SSL inspection policies and Advanced Threat Protection; IPS Control is listed as \"(future)\".",
+    "Policies can match on the originating endpoint application name, tags and risk level, in addition to network attributes such as network app, IP, FQDN, port and protocol.",
+    "Source policy examples: \"If Endpoint Applications == brave.exe (Brave Browser), then Block\" (Zero Trust Firewall) and \"If DNS Protocol == DNS over HTTPS and Endpoint Applications == Chrome, then Allow\" (DNS Control).",
+    "Endpoint application data (such as application name, risk level and type) appears in Firewall, DNS and Web Insights logs; the source describes endpoint applications as the \"ground truth\" application identity when Client Connector is present.",
+    "Some functionality may not be available immediately at launch and will be enabled in phases; availability and feature scope may vary depending on license."
+   ],
+   "applies": "Example: A SecOps team could write an Advanced Zero Trust Firewall rule that blocks all traffic originating from an unsanctioned browser such as brave.exe, regardless of destination or port.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "b037492ce1547565",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "Other products",
+   "products": [],
+   "title": "Containment Tax: OT Outages That Aren't OT Attacks",
+   "url": "https://www.zscaler.com/blogs/product-insights/containment-tax-when-ot-outages-aren-t-ot-attacks",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-10",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 2,
+   "summary": "A Zscaler blog by Bryan Ashley uses Boston Scientific's publicly disclosed cyberattack to define the \"containment tax\": plant outages caused by taking enterprise IT systems offline during containment, not by an attack on OT itself. It describes using Zero Trust Branch at Purdue Level 3 and 3.5 so containment can be scoped to the affected tier instead of disconnecting the plant.",
+   "clouds": null,
+   "bullets": [
+    "Per the blog, Boston Scientific detected unauthorized activity on August 25, 2026, said it was limited to certain on-premises systems with cloud systems unaffected, and reported manufacturing, order fulfillment and shipping fully restored on September 9, which the blog describes as roughly one day of intrusion against fifteen days of outage.",
+    "The blog says plants depend on enabling systems in enterprise IT, such as order release, scheduling, quality and identity. CI Fortify (published July 28, 2026 by CISA, ASD's ACSC, the FBI, NCSC-UK, and the Canadian Centre for Cyber Security) asks operators to record every interconnection and to test isolating all vital systems together.",
+    "Zero Trust Branch, deployed at Level 3 and 3.5, brokers each flow between plant operations systems and the enterprise (MES to ERP, quality release to the directory, label printing to the order system) as an explicit, identity-based connection through the Zero Trust Exchange, so responders can revoke a specific policy rather than close a whole boundary.",
+    "Zero Trust Segmentation applies the same principle inside Level 3 and below, and Privileged Remote Access brokers contractor paths into both layers.",
+    "The blog states these products do not map dependencies or decide which enabling systems are vital; that remains the operator's work under CI Fortify. Zscaler offers an OT architecture workshop to map vital systems, enabling systems and isolation points."
+   ],
+   "applies": "Example: A manufacturer's OT and IT teams run the blog's dependency test for one plant and one shift, listing which enterprise systems the line needs, before deciding which plant-to-enterprise flows to define as policies.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "500d80ba753ff769",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "SecOps",
+   "products": [
+    "Agentic SOC",
+    "Exposure Management"
+   ],
+   "title": "Zscaler launches Agentic SOC to contain AI-Driven Threats",
+   "url": "https://www.zscaler.com/press/zscaler-launches-agentic-soc-contain-ai-driven-threats",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-09",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 5,
+   "summary": "On September 9, 2026, Zscaler announced Zscaler Agentic SOC, a new security operations solution that uses Zscaler telemetry and specialized AI agents to detect, investigate, and respond to threats at machine speed. The press release states it is available globally.",
+   "clouds": null,
+   "bullets": [
+    "Combines Zscaler telemetry, a decoy mesh network, expert-validated agents, integrated Zscaler Zero Trust controls, and customers' third-party controls to detect threats and automate containment.",
+    "Specialized AI agents perform dedicated roles across triage, root-cause investigation, assigning verdicts, and triggering response workflows.",
+    "A data-rich context graph correlates real-time zero trust telemetry with third-party data to map, prioritize and investigate incident chains.",
+    "Closed-loop inline remediation can isolate compromised users, block command-and-control communications, and cut off lateral movement, with third-party tool integrations for additional response options.",
+    "Zscaler partnered with frontier AI labs including Anthropic and OpenAI, and continuous threat hunting combines AI with Zscaler and Red Canary security experts."
+   ],
+   "applies": "Example: A SOC team overwhelmed by alert noise could use Agentic SOC's AI agents to handle triage and root-cause investigation so its analysts can spend more time on proactive threat hunting.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "c8b8f85d069b5976",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "SecOps",
+   "products": [
+    "Agentic SOC"
+   ],
+   "title": "Playbooks",
+   "url": "https://help.zscaler.com/agentic-soc/release-upgrade-summary-2026?applicable_category=Agentic-SOC&deployment_date=2026-09-09&id=1545387",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-09",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 4,
+   "summary": "Agentic SOC includes playbooks as part of its Security Orchestration, Automation, and Response (SOAR) capability, letting you configure a sequence of automated remediation actions for incidents and alerts. This was published in the Agentic SOC release notes on September 9, 2026.",
+   "clouds": null,
+   "bullets": [
+    "Playbooks are part of the Agentic SOC Security Orchestration, Automation, and Response (SOAR) capability.",
+    "You can configure a sequence of automated remediation actions for entities such as incidents and alerts.",
+    "Example remediation actions include enabling multi-factor authentication (MFA), clearing user sessions, and suspending users.",
+    "Playbooks can be run manually or through automation rules.",
+    "Release note date: September 9, 2026 (Agentic SOC release notes, SecOps)."
+   ],
+   "applies": "Example: A security team could build a playbook that clears a user's sessions and suspends the user when an alert fires, then run it through an automation rule so every similar alert gets the same response.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "a922f08e96c728ec",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "Browser",
+   "products": [
+    "Zero Trust Browser",
+    "AI Security"
+   ],
+   "title": "How to Secure ChatGPT’s Embedded Browser",
+   "url": "https://www.zscaler.com/blogs/product-insights/chatgpt-desktop-app-includes-app-browser-how-do-you-secure-embedded-browsers",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-09",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 4,
+   "summary": "Zscaler's blog of September 9, 2026 announced that the Zscaler Zero Trust Browser Extension now runs inside the embedded Chromium browser of the ChatGPT desktop app. It brings the same policies, detections and enforcement users get in Chrome, Edge, Firefox and Safari to the web pages ChatGPT opens on the user's behalf.",
+   "clouds": null,
+   "bullets": [
+    "Availability: available today for the ChatGPT desktop app's embedded browser on both macOS and Windows.",
+    "Scope: the extension secures the web pages ChatGPT opens, while the user's conversation/prompts with ChatGPT are secured by Zscaler's AI Security products.",
+    "Controls: existing rules apply with no separate rulebook, including page-level monitoring, clipboard and paste controls, URL category matching, DLP inspection, and file upload and download policy.",
+    "Deployment: uses the same MDM-based method as other browsers, but the deployment script needs an explicit change to target the ChatGPT desktop app's embedded browser, because installing the extension for Chrome does not cover it automatically.",
+    "Visibility: policies are configured in the Zscaler Zero Trust Browser admin console, and detections include user, device posture, extension version, browser, IP, geolocation and URL."
+   ],
+   "applies": "Example: A security team could first attach a monitor-only policy to log every site the ChatGPT agent opens in its embedded browser, then add paste or URL-category block rules once they understand how users rely on it.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "0a2c0cb8847fe8c3",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "Branch",
+   "products": [
+    "Zero Trust Branch",
+    "ZPA"
+   ],
+   "title": "Zero Trust Branch 8.0.8P5c",
+   "url": "https://help.zscaler.com/zero-trust-branch/release-upgrade-summary-2026?applicable_category=goairgap.com&deployment_date=2026-09-09&id=1545392",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-09",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "Zero Trust Branch 8.0.8P5c, deployed September 9, 2026, fixes three issues. One restores automatic renewal of the appliance certificate so an expired certificate no longer disrupts Private Access (ZPA) traffic; the other two fix DHCP server problems.",
+   "clouds": null,
+   "bullets": [
+    "Fixed an issue where an expired appliance certificate could stop the appliance from establishing a secure outbound tunnel to Private Access (ZPA). In 8.0.x the certificate is valid for one year from activation, but the 8.0.x image did not include auto-renewal logic. The fix restores automatic certificate renewal.",
+    "The expired-certificate reuse could follow an appliance upgrade or restart, a manual restart of the Private Access service, or a broker redirection initiated by the Private Access cloud, resulting in Private Access traffic disruption.",
+    "The DHCP server now honors DHCPDECLINE messages from clients and prevents declined IP addresses from being reassigned, which previously could cause duplicate IP addresses.",
+    "Fixed an issue where some clients were assigned an Automatic Private IP Addressing (APIPA) address when a DHCP Offer was not successfully received. Lost Offers caused Discover retransmissions and unnecessary lease reallocation, and with conflict detection enabled this could lead to higher server load and noticeable processing delays."
+   ],
+   "applies": "Example: A team running a Zero Trust Branch appliance on 8.0.x that was activated close to a year ago might review this release so a later upgrade, restart or broker redirection does not cause the appliance to reuse an expired certificate and disrupt Private Access traffic.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "d377c42b55b8cb04",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "SecOps",
+   "products": [
+    "Agentic SOC"
+   ],
+   "title": "Automation Rules",
+   "url": "https://help.zscaler.com/agentic-soc/release-upgrade-summary-2026?applicable_category=Agentic-SOC&deployment_date=2026-09-09&id=1545388",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-09",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "Agentic SOC includes automation rules as part of its Security Orchestration, Automation, and Response (SOAR) capability, according to a release note dated September 9, 2026. Automation rules automatically trigger the required playbook based on specific conditions, removing the need for manual response and remediation of recurring or similar security incidents.",
+   "clouds": null,
+   "bullets": [
+    "Automation rules are part of the Agentic SOC Security Orchestration, Automation, and Response (SOAR) capability.",
+    "Rules automatically trigger the required playbook based on specific conditions.",
+    "Supported trigger conditions include event severity, entity types such as incidents and alerts, or threat category.",
+    "Intended to eliminate manual response and remediation of recurring or similar security incidents.",
+    "Related documentation: \"About Automation Rules\" and \"Understanding Automations\"."
+   ],
+   "applies": "Example: A SOC team could create an automation rule that triggers a remediation playbook whenever an alert matches a particular threat category and severity, instead of analysts handling each similar alert by hand.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "f11091f5e8cbab64",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "AI Security",
+   "products": [
+    "ZIA",
+    "AI Security"
+   ],
+   "title": "Support for Claude in Tenant Profile",
+   "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026?applicable_category=zscalertwo.net&deployment_date=2026-09-04&id=1541604",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-04",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "ZIA's Tenant Profiles feature now supports the Claude application, so admins can allow access only to specific Claude workspace IDs. The tenancy restriction profile APIs also gain a new CLAUDE_AI enum for Claude.",
+   "clouds": null,
+   "bullets": [
+    "Tenant Profiles feature is extended to the Claude application, allowing access to specific workspace IDs for Claude (see Adding Tenant Profiles).",
+    "New enum CLAUDE_AI is added to the appType query parameter in the GET /tenancyRestrictionProfile/app-item-count/{appType}/{itemType} endpoint.",
+    "CLAUDE_AI is also added to the appType field of the TenancyRestrictionProfile model referenced by the tenancy restriction profile APIs.",
+    "The API details are documented under Cloud App Control Policy.",
+    "ZIA release note in the AI Security section, deployed September 4, 2026."
+   ],
+   "applies": "Example: An organization could create a tenant profile so that users can reach only the company's approved Claude workspace IDs, and manage those profiles through the tenancy restriction profile APIs using CLAUDE_AI.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "c58b635150e40e54",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "title": "AppProtection Policy Support for B2B Federation",
+   "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=private.zscaler.com&deployment_date=2026-09-04&id=1543179",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-04",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 2,
+   "summary": "ZPA now lets host partners apply AppProtection policies to federated applications in Business-to-Business (B2B) Federation. This enforces protection controls on guest partner users who access those applications.",
+   "clouds": null,
+   "bullets": [
+    "Host partners can apply AppProtection policies to federated applications.",
+    "The AppProtection policies enforce protection controls on guest partner users accessing those federated applications.",
+    "Announced in the ZPA release notes with a deployment date of September 4, 2026.",
+    "Related documentation: \"Configuring AppProtection Policies\" and \"Understanding Business-to-Business (B2B) Federation\"."
+   ],
+   "applies": "Example: A company that shares an internal application with a partner organization through B2B Federation could apply an AppProtection policy to that federated application so the partner's guest users are subject to the same protection controls.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "db386a055cbeeee5",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "ZPA",
+   "products": [
+    "ZPA",
+    "AI Guard"
+   ],
+   "title": "ZPA and AI Guard in Action",
+   "url": "https://www.zscaler.com/blogs/product-insights/zpa-and-ai-guard-action",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-04",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 2,
+   "summary": "A September 4, 2026 Zscaler blog post shares a demo video of Zscaler Private Access (ZPA) and AI Guard working together on a private LLM hosted on Amazon Bedrock. ZPA handles application-level categorization and access control, and AI Guard handles content-level security and policy enforcement.",
+   "clouds": null,
+   "bullets": [
+    "Segmentation: administrators can tag sanctioned AI applications to apply specific access policies and guardrails based on business context, user groups, and risk levels.",
+    "ZPA uses an application fingerprinting engine to identify and classify AI/ML applications without requiring deep packet inspection.",
+    "AI models are treated as private application segments, so zero-trust policies can restrict who can access them.",
+    "After access is granted, AI Guard inspects traffic for data leakage, PII exposure, and prompt injection, and it blocks attempts to input restricted data such as PII or prohibited formats.",
+    "ZPA diagnostics show traffic details and confirm that policies were applied, and the AI Guard dashboard shows why specific transactions were blocked."
+   ],
+   "applies": "Example: An organization running a private LLM could define it as a ZPA application segment limited to specific user groups, then use AI Guard to block prompts that contain PII.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "b30849af8520a7a9",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZDX",
+   "products": [
+    "ZDX"
+   ],
+   "title": "Other ZDX updates · September 04, 2026",
+   "url": "https://help.zscaler.com/zdx/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-04",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "2 more ZDX updates published September 04, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "Ability to Filter by Zscaler Service Location",
+    "Device Count Enhancement"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "79a79efbebd196d9",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "DLP",
+   "products": [
+    "Data Protection"
+   ],
+   "title": "Secure Email Gateway Support in Outbound Email DLP Policies",
+   "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026?applicable_category=zscalertwo.net&deployment_date=2026-09-03&id=1541766",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-03",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 4,
+   "summary": "Zscaler Outbound Email DLP policies can now be used with a secure email gateway (SEG) to enforce DLP policy rules on email content sent to external domains, including subject lines, body text and attachments. This supplements existing Outbound Email DLP support for Microsoft Exchange and Gmail; the ZIA release note is dated September 3, 2026.",
+   "clouds": null,
+   "bullets": [
+    "Outbound Email DLP for SEGs uses the same DLP policy tools already used for Inline Web DLP, Endpoint DLP and SaaS Security Data at Rest Scanning DLP.",
+    "Configured when setting up Email tenants in the Zscaler Admin Console (Policies > Data Protection > Policy > Email Tenants), where you can select an SEG tenant.",
+    "Next-hop validation strictly enforces SSL/TLS for secure SMTP connections and requires the server certificate to be valid and trusted; self-signed, expired or otherwise invalid certificates are not allowed.",
+    "Outbound email activity can be monitored with dashboards, reports and NSS feeds."
+   ],
+   "applies": "Example: An organization that routes outbound mail through a secure email gateway could add an SEG tenant under Email Tenants and apply the same DLP rules it already uses for web and endpoint traffic to emails sent to external domains, after confirming its SMTP next hop presents a valid, trusted certificate.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "0d2c68382d8488c5",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "AI Security",
+   "products": [
+    "AI Security",
+    "Exposure Management"
+   ],
+   "title": "Zscaler & OpenAI: Next-Gen AI Security for Enterprise",
+   "url": "https://www.zscaler.com/blogs/product-insights/zscaler-and-openai-bringing-frontier-ai-powered-security-enterprise",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-03",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 4,
+   "summary": "Zscaler announced two new capabilities built with OpenAI GPT cyber models through OpenAI's Daybreak Defense Network, Endpoint AI Security Attack Chain Analysis and Identity-Permission Risk Analysis in the Zscaler AI Access Graph. Zscaler presented both at OpenAI Intelligence at Work: Cyber on September 3, 2026.",
+   "clouds": null,
+   "bullets": [
+    "Endpoint AI Security Attack Chain Analysis reads an endpoint's full state (AI agents, coding assistants, IDE and browser extensions, installed software, packages and system configuration) and builds a realistic attack chain with a prioritized remediation roadmap.",
+    "Each attack-chain step is labelled as confirmed on the host, inferred from state, or flagged for verification. The capability runs as an endpoint agent, either on its own or as a module within the current Zscaler client, which the source says runs on more than 70M devices.",
+    "The AI Access Graph maps human, service account and AI agent identities to data objects and model endpoints across Azure, AWS, OCI and GCP. OpenAI GPT cyber models flag overprivileged access, toxic permission pairings and excessive inherited scope, ranked by business impact, blast radius, confidentiality, integrity and availability.",
+    "The graph distinguishes agent and bot behavior from human behavior. Remediation is decoupled from the model's reasoning, and all remediation actions run through a human-approval workflow.",
+    "The source describes both capabilities as showcased and presented. It does not state an availability stage or a release date."
+   ],
+   "applies": "Example: A security team whose developers use AI coding IDEs and local MCP servers could review an Attack Chain Analysis roadmap to decide which endpoint exposure to close first.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "e1c69f1362b68c62",
+   "runId": "backfill-2026-09",
+   "category": "announcements",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "title": "Microsoft Exchange Vulnerability: What Admins Should Do",
+   "url": "https://www.zscaler.com/blogs/product-insights/microsoft-exchange-vulnerability-cve-2026-62911-what-administrators-should",
+   "sourceName": "zscaler.com",
+   "published": "2026-09-03",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 4,
+   "summary": "A Zscaler blog post published September 3, 2026 covers CVE-2026-62911, a high-severity authentication bypass in Microsoft Exchange Server that Microsoft fixed in its August 2026 Patch Tuesday. The post recommends patching first and using Zscaler Private Access (ZPA) so that Exchange is not exposed to the internet.",
+   "clouds": null,
+   "bullets": [
+    "CVE-2026-62911 affects Exchange Server 2016, 2019, and Subscription Edition and has a CVSS score of 8.0 from Microsoft; Microsoft says exploitation lets an attacker with basic privileges take over all mailboxes on the targeted server.",
+    "As of September 1, Shadowserver identified around 22,000 unpatched, internet-exposed Exchange servers; NCSC-NL confirmed that working exploit code is publicly available; at the time of writing, CISA had not reported exploitation in the wild.",
+    "Exchange 2016 and 2019 are on the Extended Security Update (ESU) program, which ends in October 2026; after that, these versions will no longer receive security fixes.",
+    "ZPA routes OWA traffic from managed devices through an encrypted ZPA tunnel via the Zscaler client, and ZPA Clientless Access provides browser-based access from unmanaged devices; the blog states that Exchange behind ZPA is effectively not exploitable from the internet for this CVE, because the bypass requires reaching port 443 on the server.",
+    "For servers that may already be compromised, the blog suggests Zscaler Data Security (DLP) outbound inspection, Zscaler Deception, and Zscaler Cloud Workload Segmentation; its action table also lists AppShield to virtually patch exploits."
+   ],
+   "applies": "Example: An organization running on-premises Exchange 2019 with OWA reachable from the internet might apply the August 2026 Patch Tuesday update and then move OWA access for managed and unmanaged devices behind ZPA.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "749b097e5dbd3353",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "AI Security",
+   "products": [
+    "AI Asset Management"
+   ],
+   "title": "AI Security Policies",
+   "url": "https://help.zscaler.com/ai-asset-mgmt/release-upgrade-summary-2026?applicable_category=AI-Asset-Management&deployment_date=2026-09-03&id=1543197",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-03",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "Zscaler AI Asset Management added new AI security policies covering Azure AI Foundry agents and Azure OpenAI agents, deployed September 3, 2026.",
+   "clouds": null,
+   "bullets": [
+    "New policies for Azure AI Foundry agents: \"Azure AI Foundry agents have Bing search enabled\", \"Azure AI Foundry agents have empty instructions\" and \"Azure AI Foundry agents have no descriptions\".",
+    "New policies for Azure AI Foundry agent tools: \"Azure AI Foundry agents have tools that use API keys in security schemes\" and \"Azure AI Foundry agents have tools using unencrypted API endpoints\".",
+    "New policy for hub agents: \"Azure AI Foundry Hub agents have tools using unencrypted API endpoints\".",
+    "New policies for Azure OpenAI agents: \"Azure OpenAI agents have Code interpreter enabled\" and \"Azure OpenAI agents have File search disabled\".",
+    "Listed in the AI Asset Management release notes with a deployment date of September 3, 2026."
+   ],
+   "applies": "Example: A security team using AI Asset Management could review results from the new Azure AI Foundry policies to find agents whose tools call unencrypted API endpoints or use API keys in security schemes.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "ceca1a59754c6c89",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "AI Security",
+   "products": [
+    "AI Red Teaming"
+   ],
+   "title": "AI Red Teaming Public Agent Skills Registry",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026?applicable_category=Secure-AI-Apps-&-Infrastructure&deployment_date=2026-09-03&id=1546253",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-03",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "AI Red Teaming (AIRT) introduces an agent skills registry that provides security ratings for public agent skills, so organizations can assess their safety before adopting them.",
+   "clouds": null,
+   "bullets": [
+    "AIRT now includes an agent skills registry covering public agent skills.",
+    "The registry provides security ratings to help organizations assess the safety of public agent skills before adoption.",
+    "Customers can use the ratings to assess risks and decide whether a skill is suitable for deployment in production.",
+    "Listed in the Secure AI Apps & Infrastructure release notes under AI Security, deployed September 3, 2026."
+   ],
+   "applies": "Example: A team evaluating a public agent skill for an internal AI agent could check its security rating in the AIRT agent skills registry before approving it for production.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "c70fbabeb848a84f",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZPA",
+   "products": [
+    "ZPA",
+    "ZPA App Connector",
+    "ZPA Network Connector",
+    "ZPA Private Cloud Controller",
+    "ZPA Private Service Edge"
+   ],
+   "title": "Other ZPA updates · September 01 to September 03, 2026",
+   "url": "https://help.zscaler.com/zpa/private-cloud-controller-release-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-03",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "6 more ZPA updates published September 01 to September 03, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "LSS Support for VPN (for Legacy Apps) (ZPA)",
+    "Manager Software Updates (ZPA)",
+    "App Connector Version 26.56.9 (ZPA App Connector)",
+    "Private Service Edge Version 26.56.9 (ZPA Private Service Edge)",
+    "Network Connector Version 26.56.9 (ZPA Network Connector)",
+    "Private Cloud Controller Version 26.56.9 (ZPA Private Cloud Controller)"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "642f41411920a04e",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "DLP",
+   "products": [
+    "ZIA"
+   ],
+   "title": "Other DLP updates · September 03, 2026",
+   "url": "https://help.zscaler.com/zia/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-03",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "1 more DLP update published September 03, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "Support for New Match Type on Custom DLP Dictionaries"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "390adb36294853f7",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "AI Security",
+   "products": [
+    "AI Asset Management",
+    "Secure AI Apps & Infrastructure"
+   ],
+   "title": "Other AI Security updates · September 03, 2026",
+   "url": "https://help.zscaler.com/secure-ai-apps-infra/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-03",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "3 more AI Security updates published September 03, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "GCP Single Project Onboarding (AI Asset Management)",
+    "AI Red Teaming AI Prefill Modal (Secure AI Apps & Infrastructure)",
+    "AI Red Teaming Connection Type Categorization Updates (Secure AI Apps & Infrastructure)"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "359fe24e1755c4f3",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZDX",
+   "products": [
+    "ZDX"
+   ],
+   "title": "ZAgent Skills for Digital Experience",
+   "url": "https://help.zscaler.com/zdx/release-upgrade-summary-2026?applicable_category=zdxcloud.net&deployment_date=2026-09-02&id=1535137",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-02",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 4,
+   "summary": "ZDX release notes dated September 2, 2026 introduce ZAgent, which uses agentic AI to enhance the capabilities of the AI virtual assistant. ZAgent replaces Copilot.",
+   "clouds": null,
+   "bullets": [
+    "ZAgent is dedicated to troubleshooting multistep tasks, answering complex questions, and analyzing data metrics about your organization.",
+    "Users can select a predefined agent to jumpstart an AI workflow to troubleshoot issues, access Zscaler's knowledge base, and analyze data about the organization.",
+    "Copilot is replaced by ZAgent.",
+    "Further documentation is referenced as \"About ZAgent\" and \"Understanding ZAgent with Use Cases\" on help.zscaler.com."
+   ],
+   "applies": "Example: A ZDX administrator who previously used Copilot could select a predefined ZAgent agent to help troubleshoot a user's digital experience issue and analyze related data about their organization.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "cd009ec1ec70bf48",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "DLP",
+   "products": [
+    "DSPM",
+    "Data Protection"
+   ],
+   "title": "ZAgent Skills for Data Protection",
+   "url": "https://help.zscaler.com/dspm/release-upgrade-summary-2026?applicable_category=app.zsdpc.net&deployment_date=2026-09-02&id=1542942",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-02",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": true,
+   "importance": 3,
+   "summary": "A DSPM release note deployed on September 2, 2026 introduces a predefined Data Protection agent in ZAgent, the agentic AI-powered virtual assistant for troubleshooting multistep tasks and answering complex questions. Users can select it to start an AI workflow that accesses Zscaler's knowledge base or analyzes data on the data protection of their organization's multi-cloud platforms.",
+   "clouds": null,
+   "bullets": [
+    "ZAgent is powered by agentic AI and enhances the AI virtual assistant dedicated to troubleshooting multistep tasks and answering complex questions.",
+    "Users can select the predefined Data Protection agent to jumpstart an AI workflow.",
+    "The Data Protection agent can access Zscaler's knowledge base or analyze data to understand the data protection of the organization's multi-cloud platforms.",
+    "Published in the DSPM release notes (DLP section) with a deployment date of September 2, 2026.",
+    "Related documentation: About ZAgent and Understanding ZAgent with Use Cases."
+   ],
+   "applies": "Example: A data security team could select the predefined Data Protection agent in ZAgent to ask questions about the data protection of its multi-cloud platforms.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "bebf928726a46a3b",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "SecOps",
+   "products": [
+    "Risk360"
+   ],
+   "title": "ZAgent for Risk360",
+   "url": "https://help.zscaler.com/risk360/release-upgrade-summary-2026?applicable_category=zscalerrisk.net&deployment_date=2026-09-02&id=1542723",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-02",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 3,
+   "summary": "Zscaler's Risk360 release notes for September 2, 2026 introduce ZAgent for Risk360, an agentic AI–powered capability that enhances the AI virtual assistant for troubleshooting multistep tasks and answering complex questions. It includes a Risk Analysis AI agent designed to help organizations identify and scope risk within their Zero Trust Exchange (ZTE) environment by using Risk360.",
+   "clouds": null,
+   "bullets": [
+    "ZAgent is powered by agentic AI to enhance the capabilities of the AI virtual assistant.",
+    "The AI virtual assistant is dedicated to troubleshooting multistep tasks and answering complex questions.",
+    "The Risk Analysis AI agent is designed to help identify and scope risk within the Zero Trust Exchange (ZTE) environment by using Risk360.",
+    "Listed in the Risk360 release notes (zscalerrisk.net) with a deployment date of September 2, 2026.",
+    "Further documentation: \"About ZAgent\" and \"Understanding ZAgent with Use Cases.\""
+   ],
+   "applies": "Example: A security team using Risk360 could ask the Risk Analysis AI agent a multistep question to help identify and scope risk within their Zero Trust Exchange environment.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "f7c3e78034645354",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "AI Security",
+   "products": [
+    "AI Guard"
+   ],
+   "title": "AI Guard for Users 09/02/2026",
+   "url": "https://help.zscaler.com/secure-ai-users/release-upgrade-summary-2026?applicable_category=Secure-Access-to-AI-Apps&deployment_date=2026-09-02&id=1543234",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-02",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 2,
+   "summary": "The September 2, 2026 AI Guard release adds a conversation view for Proxy mode transactions in the AI Guard dashboard and lets admins test the webhook connection with AI Guard from the Anthropic console. It also adds a Policy Control Name column to the events view and makes dashboard columns resizable.",
+   "clouds": null,
+   "bullets": [
+    "Conversation View: in Proxy mode, admins can view multi-turn conversations directly in the AI Guard dashboard as a full conversation thread instead of reviewing individual transactions in isolation.",
+    "Anthropic Connection Test for Webhook: admins can test the webhook connection with AI Guard from the Anthropic console (see Managing Tenant Settings).",
+    "Policy Control Name is a new column in the dashboard's events view that shows which policy control was matched for a given event.",
+    "All columns on the dashboard are now resizable."
+   ],
+   "applies": "Example: An admin investigating a flagged interaction in Proxy mode could open the full conversation thread for context and check the Policy Control Name column to see which policy control was matched.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  },
+  {
+   "id": "9c7a92a4998ab555",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "SecOps",
+   "products": [
+    "Agentic SOC"
+   ],
+   "title": "Other SecOps updates · September 02, 2026",
+   "url": "https://help.zscaler.com/agentic-soc/release-upgrade-summary-2026",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-02",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "digest": true,
+   "summary": "1 more SecOps update published September 02, 2026. Titles are Zscaler's own.",
+   "bullets": [
+    "View Items for Historical Measures"
+   ],
+   "applies": null,
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Digest of Zscaler's own release-note titles."
+   },
+   "backfill": true
+  },
+  {
+   "id": "99570f2e1f2f3bcd",
+   "runId": "backfill-2026-09",
+   "category": "release-notes",
+   "section": "ZPA",
+   "products": [
+    "ZPA"
+   ],
+   "title": "SAML and SCIM Support for Microtenants",
+   "url": "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=private.zscaler.com&deployment_date=2026-09-01&id=1532498",
+   "sourceName": "help.zscaler.com",
+   "published": "2026-09-01",
+   "added": "2026-12-04T02:47:49+00:00",
+   "highlight": false,
+   "importance": 2,
+   "summary": "ZPA administrators can now create Microtenants based on SAML attributes, SCIM attributes, or SCIM group criteria, and can combine SAML and SCIM criteria using logical operators. This release note is dated September 1, 2026.",
+   "clouds": null,
+   "bullets": [
+    "Microtenants can be created based on SAML attributes, SCIM attributes, or SCIM group criteria.",
+    "Logical operators (AND and OR) can be used to combine SAML and SCIM criteria when creating Microtenants.",
+    "The same functionality is also supported via the Private Access (ZPA) API.",
+    "Listed in the ZPA release notes with a deployment date of September 1, 2026.",
+    "Related documentation: About Microtenants and Configuring Microtenants."
+   ],
+   "applies": "Example: An administrator could create a Microtenant for a regional IT team by combining a SAML attribute and a SCIM group criterion with an AND operator, either in the admin interface or via the Private Access (ZPA) API.",
+   "competitive": null,
+   "check": {
+    "status": "auto",
+    "note": "Every number, version and date found on the source page."
+   },
+   "backfill": true
+  }
+ ]
+}
