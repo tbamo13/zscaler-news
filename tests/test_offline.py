@@ -290,6 +290,11 @@ def test_unit_rules():
     refresh.assign_highlights(items, [{"highlight": True, "published": "2026-12-02"}])
     assert sum(1 for i in items if i.get("highlight")) == refresh.HIGHLIGHTS_PER_WEEK - 1
     assert min(i["importance"] for i in items if i.get("highlight")) >= max(i["importance"] for i in items if not i.get("highlight"))
+    # the code check compares whole version numbers, not their pieces (Sept 2026 backfill held 4 good cards over this)
+    card = "Zscaler Client Connector 4.10.0.463 for Windows adds 39 fixes, up from 4.10. CVE-2026-25684 is fixed."
+    src = "Title: Zscaler Client Connector 4.10.0.463 Enhancements and Fixes\nThis release adds 39 fixes (previous 4.10). CVE-2026-25684."
+    assert refresh.layer1(card, src, "https://help.zscaler.com/x") == [], refresh.layer1(card, src, "https://help.zscaler.com/x")
+    assert refresh.layer1("Adds 40 fixes in 4.10.0.464.", src, "https://help.zscaler.com/x"), "wrong numbers must still be caught"
     print("unit rules: ok")
 
 
